@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "mw4-player-report-v1",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:15Z",
+      "sources": [
+        {
+          "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/main/README.md",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        }
+      ],
+      "title": "MW4 Player Report",
+      "kind": "stats",
+      "url": "https://github.com/bush-ai/mw4-player-report-v1",
+      "summary": "Competitive player profiles, event and mode filters, and comparisons."
+    },
+    {
+      "id": "bush-recon",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:15Z",
+      "sources": [
+        {
+          "url": "https://github.com/bush-ai/bush-recon/blob/main/index.html",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        }
+      ],
+      "title": "Bush AI Recon",
+      "kind": "stats",
+      "url": "https://github.com/bush-ai/bush-recon",
+      "summary": "Interactive tactical match-review prototype using timestamped minimap observations."
+    },
+    {
+      "id": "big-lazy-grind",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:15Z",
+      "sources": [
+        {
+          "url": "https://github.com/bush-ai/big-lazy-grind/blob/main/index.html",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        }
+      ],
+      "title": "Big Lazy: The Grind",
+      "kind": "game",
+      "url": "https://github.com/bush-ai/big-lazy-grind",
+      "summary": "BushAI precision platformer."
+    },
+    {
+      "id": "jace-beer-run",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:15Z",
+      "sources": [
+        {
+          "url": "https://github.com/bush-ai/jace-beerRun/blob/main/README.md",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        }
+      ],
+      "title": "Jace Beer Run",
+      "kind": "game",
+      "url": "https://github.com/bush-ai/jace-beerRun",
+      "summary": "Browser arcade featuring Jace collecting beers and avoiding obstacles."
+    },
+    {
+      "id": "mw4-showcase",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:15Z",
+      "sources": [
+        {
+          "url": "https://github.com/bush-ai/mw4-showcase/blob/main/README.md",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        }
+      ],
+      "title": "MW4 Showcase",
+      "kind": "stats",
+      "url": "https://github.com/bush-ai/mw4-showcase",
+      "summary": "Player statistics and comparisons from the showcase dataset."
+    },
+    {
+      "id": "mw3-stats",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:15Z",
+      "sources": [
+        {
+          "url": "https://github.com/bush-ai/mw3-stats/blob/main/README.md",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        },
+        {
+          "url": "https://bush-ai.github.io/mw3-stats/",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        }
+      ],
+      "title": "MW3 Challengers Player Analytics",
+      "kind": "stats",
+      "url": "https://bush-ai.github.io/mw3-stats/",
+      "summary": "Scouting dashboard for the 2024 MW3 Challengers dataset."
+    },
+    {
+      "id": "report-major3",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:15Z",
+      "sources": [
+        {
+          "url": "https://github.com/bush-ai/report-major3/blob/main/README.md",
+          "checkedAt": "2026-12-23T03:55:15Z"
+        }
+      ],
+      "title": "BushAI Championship Sunday Report",
+      "kind": "stats",
+      "url": "https://github.com/bush-ai/report-major3",
+      "summary": "Tournament recap featuring player and team rankings and awards."
+    }
+  ]
+}

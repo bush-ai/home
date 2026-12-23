@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "x-2133267980251516948",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2133267980251516948",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "The new Bush roster",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2133267980251516948",
+      "publishedOn": "2026-12-16",
+      "summary": "Capsidal, cWadz, Wrecks and oJohnny announced alongside staff Robstro, Rayless and Sweggy.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2133267980251516948",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 153359,
+          "likes": 770
+        }
+      ]
+    },
+    {
+      "id": "x-2135302408519495711",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135302408519495711",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "OMiT Brooklyn wins the Bush $5K Cup",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135302408519495711",
+      "publishedOn": "2026-12-22",
+      "summary": "The official Bush account congratulates OMiT on winning the invitational.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135302408519495711",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 18192,
+          "likes": 238
+        }
+      ]
+    },
+    {
+      "id": "x-2135254755668533635",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "Bush finishes top four at the $5K Cup",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135254755668533635",
+      "publishedOn": "2026-12-22",
+      "summary": "Bush confirms a 2–3 defeat to OMiT Brooklyn.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 12210,
+          "likes": 130
+        }
+      ]
+    },
+    {
+      "id": "x-2135189223938625821",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135189223938625821",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "Captain Cap keeps the Bush alive",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135189223938625821",
+      "publishedOn": "2026-12-22",
+      "summary": "Capsidal's three-piece helped Bush win a Hardpoint 250–249 and force Game 5.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 23202,
+          "likes": 272
+        }
+      ]
+    },
+    {
+      "id": "x-2135210418222383188",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135210418222383188",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "cWadz clutches Round 11",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135210418222383188",
+      "publishedOn": "2026-12-22",
+      "summary": "A round-winning Search play against Arcitys.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135210418222383188",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 87998,
+          "likes": 334
+        }
+      ]
+    },
+    {
+      "id": "x-2135302505366176132",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/Caster_Graff/status/2135302505366176132",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "OMiT’s 12-map championship streak",
+      "platform": "x",
+      "url": "https://x.com/Caster_Graff/status/2135302505366176132",
+      "publishedOn": "2026-12-22",
+      "summary": "Caster Graff reports OMiT won 12 consecutive maps to take the Bush invitational.",
+      "author": "Caster_Graff",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/Caster_Graff/status/2135302505366176132",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 8846,
+          "likes": 26
+        }
+      ]
+    },
+    {
+      "id": "x-2056040057752940801",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2056040057752940801",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "Bush sweeps FaZe Falcons at Major III",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2056040057752940801",
+      "publishedOn": "2026-05-17",
+      "summary": "Bush secures top four with a 3–0 win.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2056040057752940801",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 2407500,
+          "likes": 9658
+        }
+      ]
+    },
+    {
+      "id": "x-2056102509341511743",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2056102509341511743",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        }
+      ],
+      "title": "Bush wins Major III Challengers",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2056102509341511743",
+      "publishedOn": "2026-05-17",
+      "summary": "The organization celebrates its championship.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2056102509341511743",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 738090,
+          "likes": 4221
+        }
+      ]
+    }
+  ]
+}

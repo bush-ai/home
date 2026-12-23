@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "bo7-cup3-cap-johnny-rivals",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 Bush roster graphic"
+        }
+      ],
+      "title": "Cap vs. Johnny, a year before teaming up",
+      "text": "On December 21, 2025, Capsidal's Bush beat oJohnny's NexT Threat Black 3–2 earlier in the NA Challengers Cup 3 and 4–2 in the grand final. Both were announced on the new Bush roster on December 16, 2026.",
+      "kind": "anniversary",
+      "occurredOn": "2025-12-21"
+    },
+    {
+      "id": "mw4-cup3-wrecks-torn",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-173/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "title": "Wrecks went +44 against Torn",
+      "text": "Across Bush’s two 2–3 losses to Torn Paradox at MW4 NA Cup 3, Wrecks went 197–153 (1.29 K/D). He was the only Bush player positive in both series.",
+      "kind": "fact",
+      "occurredOn": null
+    },
+    {
+      "id": "mw4-cup3-torn-double-round11",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "title": "Two Round 11s in one series",
+      "text": "In the MW4 Cup 3 rematch with Torn Paradox, Bush won Lotus Search and Destroy 6–5 but lost Silkworm Search and Destroy 5–6 to end the series.",
+      "kind": "fact",
+      "occurredOn": null
+    },
+    {
+      "id": "mw4-cup3-both-bush-top6",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-180/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "title": "Two Bush squads made top six",
+      "text": "At MW4 NA Challengers Cup 3, Telluride Bush Gaming finished third and Bush B finished tied fifth–sixth. They met during the bracket; the main squad won 3–0.",
+      "kind": "fact",
+      "occurredOn": null
+    },
+    {
+      "id": "mw4-cup2-cwadz-lotus-91",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-107/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "title": "cWadz put up 91 data points",
+      "text": "In Cup 2 against Gentle Mates Pink, cWadz recorded 33 kills, 27 deaths and 91 data points with two dunks on Lotus Hijack, helping Bush B win the map 190–159.",
+      "kind": "fact",
+      "occurredOn": null
+    },
+    {
+      "id": "mw4-cup3-johnny-lotus-13-5",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:58:27Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:58:27Z"
+        }
+      ],
+      "title": "oJohnny’s Round 11 Search",
+      "text": "In the MW4 Cup 3 Torn rematch, oJohnny went 13–5 (2.60 K/D) with four first bloods on Lotus Search and Destroy. Bush won the map 6–5.",
+      "kind": "fact",
+      "occurredOn": null
+    },
+    {
+      "id": "bush-5k-2026-omit-twelve-map-streak",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
+          "checkedAt": "2026-12-23T03:55:31Z"
+        },
+        {
+          "url": "https://www.nitter.gq/Caster_Graff/status/2135302505366176132",
+          "checkedAt": "2026-12-23T03:55:31Z"
+        },
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135302408519495711",
+          "checkedAt": "2026-12-23T03:55:31Z"
+        }
+      ],
+      "title": "Twelve straight maps to the trophy",
+      "text": "Caster Graff reported that OMiT Brooklyn won twelve consecutive maps to win the 2026 Bush $5K Cup. Bush lost 2–3 to the eventual champions.",
+      "kind": "fact",
+      "occurredOn": null
+    },
+    {
+      "id": "bush-5k-2026-cap-one-point",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:55:31Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135189223938625821",
+          "checkedAt": "2026-12-23T03:55:31Z"
+        }
+      ],
+      "title": "One point and a three-piece",
+      "text": "In the 2026 Bush $5K Cup, Capsidal's three-piece helped Bush take a Hardpoint 250–249 and force Game 5.",
+      "kind": "fact",
+      "occurredOn": null
+    },
+    {
+      "id": "mw4-cups-1-4-round-11",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:58:27Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:58:27Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-172/",
+          "checkedAt": "2026-12-23T03:58:27Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-130/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-128/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/faceit/1-7c7982bb-173b-4cc5-8774-78cb0384ccbb/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-083/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/faceit/1-3e32b89e-fa2e-4a55-ad80-86b2afbeca1f/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "title": "Bush lost all three verified Game 5 Round 11s",
+      "text": "In the eight verified Round 11 Search and Destroy maps for the main Bush in MW4 NA Cups 1–4, Bush went 2–6. All three verified Game 5 Round 11s were losses. The exact Cup 2 Silkworm score against TizBoomba remains unavailable.",
+      "kind": "fact",
+      "occurredOn": null
+    }
+  ]
+}

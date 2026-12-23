@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "capsidal",
+      "handle": "Capsidal",
+      "aliases": [
+        "Cap",
+        "Capsidal_"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Capsidal_"
+        },
+        {
+          "label": "OMiT stats",
+          "url": "https://stats.omit.gg/players/Capsidal/"
+        }
+      ]
+    },
+    {
+      "id": "cwadz",
+      "handle": "cWadz",
+      "aliases": [
+        "cWadz_"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/players/cWadz/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-170/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/cWadz_"
+        },
+        {
+          "label": "OMiT stats",
+          "url": "https://stats.omit.gg/players/cWadz/"
+        }
+      ]
+    },
+    {
+      "id": "ojohnny",
+      "handle": "oJohnny",
+      "aliases": [
+        "oJohnnyGian",
+        "Johnny"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/players/oJohnny/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/oJohnnyGian"
+        },
+        {
+          "label": "OMiT stats",
+          "url": "https://stats.omit.gg/players/oJohnny/"
+        }
+      ]
+    },
+    {
+      "id": "wrecks",
+      "handle": "Wrecks",
+      "aliases": [
+        "WrecksDS"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Wrecks/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/WrecksDS"
+        },
+        {
+          "label": "OMiT stats",
+          "url": "https://stats.omit.gg/players/Wrecks/"
+        }
+      ]
+    },
+    {
+      "id": "robstro",
+      "handle": "Robstro",
+      "aliases": [
+        "Robstro_"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Robstro_"
+        }
+      ]
+    },
+    {
+      "id": "rayless",
+      "handle": "Rayless",
+      "aliases": [
+        "Rayless_AK"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Rayless_AK"
+        }
+      ]
+    },
+    {
+      "id": "sweggy",
+      "handle": "Sweggy",
+      "aliases": [
+        "SweggyCOD"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/SweggyCOD"
+        }
+      ]
+    },
+    {
+      "id": "aspekt",
+      "handle": "Aspekt",
+      "aliases": [
+        "Aspektt",
+        "Aspekttt_"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://www.barstoolsports.com/podcast-episode/T2s2x6DN0UqoKnpOIYWzjLtt",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://podscan.fm/podcasts/telluride-bush-gaming/episodes/bush-roster-reveal-owners-meeting-57",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-new-roster-prolute-departs",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-083/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Aspekttt_"
+        },
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/Aspekt/"
+        }
+      ]
+    },
+    {
+      "id": "skil",
+      "handle": "SkiL",
+      "aliases": [
+        "5SkiL"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://www.barstoolsports.com/podcast-episode/T2s2x6DN0UqoKnpOIYWzjLtt",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://podscan.fm/podcasts/telluride-bush-gaming/episodes/bush-roster-reveal-owners-meeting-57",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-new-roster-prolute-departs",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-083/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/5SkiL"
+        },
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/SkiL/"
+        }
+      ]
+    },
+    {
+      "id": "exceed",
+      "handle": "Exceed",
+      "aliases": [
+        "ExceedLbX",
+        "Xceed"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://www.barstoolsports.com/podcast-episode/T2s2x6DN0UqoKnpOIYWzjLtt",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://podscan.fm/podcasts/telluride-bush-gaming/episodes/bush-roster-reveal-owners-meeting-57",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-new-roster-prolute-departs",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/ExceedLbX"
+        },
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/Exceed/"
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "handle": "Fear",
+      "aliases": [
+        "Lu",
+        "_fearr"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://www.barstoolsports.com/shows/28238096/telluride-warlords/podcasts",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-roster-changes-challengers-cup-2",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HXWGmJ3W8AASN_P.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-175/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/_fearr"
+        },
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/Fear/"
+        }
+      ]
+    },
+    {
+      "id": "nekra",
+      "handle": "nekra",
+      "aliases": [
+        "nekra67"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HVcTmegXoAA6Qyk.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-b-roster-announced",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/teams/Telluride%20Bush%20B/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/nekra67"
+        }
+      ]
+    },
+    {
+      "id": "ezra",
+      "handle": "Ezra",
+      "aliases": [
+        "Ezra0t7"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HVcTmegXoAA6Qyk.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-b-roster-announced",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/teams/Telluride%20Bush%20B/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Ezra0t7"
+        }
+      ]
+    },
+    {
+      "id": "rspi",
+      "handle": "Rspi",
+      "aliases": [
+        "Rspiii"
+      ],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HVcTmegXoAA6Qyk.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-b-roster-announced",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/teams/Telluride%20Bush%20B/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/matches/MW4-170/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "links": [
+        {
+          "label": "X",
+          "url": "https://x.com/Rspiii"
+        },
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/Rspi/"
+        }
+      ]
+    },
+    {
+      "id": "andi",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-170/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "handle": "Andi",
+      "aliases": [],
+      "links": [
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/Andi/"
+        }
+      ]
+    },
+    {
+      "id": "darksived",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-129/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "handle": "Darksived",
+      "aliases": [],
+      "links": [
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/Darksived/"
+        }
+      ]
+    },
+    {
+      "id": "veilleux",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:28Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/matches/MW4-129/",
+          "checkedAt": "2026-12-23T03:56:28Z"
+        }
+      ],
+      "handle": "Veilleux",
+      "aliases": [],
+      "links": [
+        {
+          "label": "OMiT player stats",
+          "url": "https://stats.omit.gg/players/Veilleux/"
+        }
+      ]
+    }
+  ]
+}
