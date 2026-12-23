@@ -542,6 +542,410 @@
         "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
         "verifiedAt": "2026-12-23T17:33:28Z"
       }
+    },
+    {
+      "id": "youtube-l8fyhq6iulk",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:41:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/l8FyHq6iuLk/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube thumbnail for this video ID"
+        }
+      ],
+      "title": "Telluride Bush VS OMiT Brooklyn | BUSH 5K Cup - Losers Semifinals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "observedAt": "2026-12-23T19:41:15Z",
+          "views": 19
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/l8FyHq6iuLk/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+        "verifiedAt": "2026-12-23T19:41:15Z"
+      }
+    },
+    {
+      "id": "youtube-nacpj3rmuk",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:41:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/NQacPJ3RMuk/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube thumbnail for this video ID"
+        }
+      ],
+      "title": "BUSH x Activision 5K Cup",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+      "publishedOn": "2026-12-23",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+          "observedAt": "2026-12-23T19:41:15Z",
+          "views": 4
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/NQacPJ3RMuk/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+        "verifiedAt": "2026-12-23T19:41:15Z"
+      }
+    },
+    {
+      "id": "youtube-osdf7rptzr4",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:41:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/oSDF7rPTzR4/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube thumbnail for this video ID"
+        }
+      ],
+      "title": "Stallions VS OMiT Brooklyn | BUSH 5K Cup - Grand Finals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+      "publishedOn": "2026-12-23",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+          "observedAt": "2026-12-23T19:41:15Z",
+          "views": 14
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/oSDF7rPTzR4/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+        "verifiedAt": "2026-12-23T19:41:15Z"
+      }
+    },
+    {
+      "id": "x-2135226375766217183",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:40:48Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushClippr/status/2135226375766217183",
+          "checkedAt": "2026-12-23T19:38:34Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135226091589492736/img/fb6GIV_IJoL1lOFO.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        }
+      ],
+      "title": "This challengers team is gonna be the end of Jerry",
+      "platform": "x",
+      "url": "https://x.com/BushClippr/status/2135226375766217183",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushClippr/status/2135226375766217183",
+          "observedAt": "2026-12-23T19:38:34Z",
+          "views": 6676,
+          "likes": 53,
+          "reposts": 3,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135226091589492736/img/fb6GIV_IJoL1lOFO.jpg",
+        "sourceUrl": "https://x.com/BushClippr/status/2135226375766217183",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "x-2135280925218877660",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:40:48Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushClippr/status/2135280925218877660",
+          "checkedAt": "2026-12-23T19:38:34Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135280675460685824/img/jzhaASUXhmB8_3xF.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        }
+      ],
+      "title": "BUSH Cup has not gone to plan",
+      "platform": "x",
+      "url": "https://x.com/BushClippr/status/2135280925218877660",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushClippr/status/2135280925218877660",
+          "observedAt": "2026-12-23T19:38:34Z",
+          "views": 6601,
+          "likes": 37,
+          "reposts": 2,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135280675460685824/img/jzhaASUXhmB8_3xF.jpg",
+        "sourceUrl": "https://x.com/BushClippr/status/2135280925218877660",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "youtube-7vwhwxg7ex0",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:40Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+          "checkedAt": "2026-12-23T19:44:40Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7VwhWxg7EX0/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:40Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Huntsmen VS OMiT Brooklyn | BUSH 5K Cup - Losers Finals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+          "observedAt": "2026-12-23T19:44:40Z",
+          "views": 94
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/7VwhWxg7EX0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+        "verifiedAt": "2026-12-23T19:44:40Z"
+      }
+    },
+    {
+      "id": "youtube-buji006fbmy",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:41Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=bUji006fBmY",
+          "checkedAt": "2026-12-23T19:44:41Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/bUji006fBmY/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:41Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Stallions VS Huntsmen | BUSH 5K Cup - Winners Finals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=bUji006fBmY",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=bUji006fBmY",
+          "observedAt": "2026-12-23T19:44:41Z",
+          "views": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/bUji006fBmY/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=bUji006fBmY",
+        "verifiedAt": "2026-12-23T19:44:41Z"
+      }
+    },
+    {
+      "id": "youtube-e720ks4-jq4",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+          "checkedAt": "2026-12-23T19:44:42Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/E720Ks4-JQ4/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:42Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Torn X Paradox VS Huntsmen | BUSH 5K Cup - Winners Semifinals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+          "observedAt": "2026-12-23T19:44:42Z",
+          "views": 5
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/E720Ks4-JQ4/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+        "verifiedAt": "2026-12-23T19:44:42Z"
+      }
+    },
+    {
+      "id": "youtube-kgx1p5jokxs",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:43Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/KgX1P5JokXs/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Team Unlimited VS Huntsmen | BUSH 5K Cup - Winners Round 2",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+          "observedAt": "2026-12-23T19:44:43Z",
+          "views": 6
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/KgX1P5JokXs/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+        "verifiedAt": "2026-12-23T19:44:43Z"
+      }
+    },
+    {
+      "id": "youtube-8vkkjy21ltk",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:43Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/8vKKJy21Ltk/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "OMNiA VS Huntsmen | BUSH 5K Cup - Winners Round 1",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+          "observedAt": "2026-12-23T19:44:43Z",
+          "views": 9
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/8vKKJy21Ltk/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+        "verifiedAt": "2026-12-23T19:44:43Z"
+      }
+    },
+    {
+      "id": "twitch-fairspinelesstardigradesobayed-ecxxguzq1rqdzz7j",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:53:44Z",
+      "sources": [
+        {
+          "url": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Twitch-Tools public clip listing, title and view count"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/FairSpinelessTardigradeSoBayed-eCxXGUZq1RQdZz7j",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Direct Twitch clip title and canonical link"
+        }
+      ],
+      "title": "JJ Jacky Call",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/FairSpinelessTardigradeSoBayed-eCxXGUZq1RQdZz7j",
+      "publishedOn": null,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "observedAt": "2026-12-23T19:53:44Z",
+          "views": 68
+        }
+      ]
+    },
+    {
+      "id": "twitch-smallspikyhumankappa-9emptu2jpfesvpem",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:53:44Z",
+      "sources": [
+        {
+          "url": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Twitch-Tools public clip listing, title and view count"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/SmallSpikyHumanKappa-9eMptU2JpfeSvPeM",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Direct Twitch clip title and canonical link"
+        }
+      ],
+      "title": "Rico called (post Jack call)",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/SmallSpikyHumanKappa-9eMptU2JpfeSvPeM",
+      "publishedOn": null,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "observedAt": "2026-12-23T19:53:44Z",
+          "views": 49
+        }
+      ]
     }
   ]
 }

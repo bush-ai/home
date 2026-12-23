@@ -46,7 +46,7 @@
     {
       "id": "x-2135302408519495711",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T17:34:10Z",
+      "verifiedAt": "2026-12-23T19:38:16Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135302408519495711",
@@ -62,6 +62,11 @@
           "url": "https://pbs.twimg.com/media/HaIeOT4WcAANOma.jpg?name=orig",
           "checkedAt": "2026-12-23T17:34:10Z",
           "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135302408519495711",
+          "checkedAt": "2026-12-23T19:38:16Z",
+          "label": "X post read via X API"
         }
       ],
       "title": "OMiT Brooklyn wins the Bush $5K Cup",
@@ -76,6 +81,14 @@
           "observedAt": "2026-12-23T03:55:31Z",
           "views": 18192,
           "likes": 238
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135302408519495711",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 20234,
+          "likes": 249,
+          "reposts": 1,
+          "replies": 9
         }
       ],
       "thumbnail": {
@@ -88,12 +101,17 @@
     {
       "id": "x-2135254755668533635",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T19:38:16Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135254755668533635",
+          "checkedAt": "2026-12-23T19:38:16Z",
+          "label": "X post read via X API"
         }
       ],
       "title": "Bush finishes top four at the $5K Cup",
@@ -108,13 +126,21 @@
           "observedAt": "2026-12-23T03:55:31Z",
           "views": 12210,
           "likes": 130
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135254755668533635",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 13397,
+          "likes": 134,
+          "reposts": 1,
+          "replies": 5
         }
       ]
     },
     {
       "id": "x-2135189223938625821",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T17:34:10Z",
+      "verifiedAt": "2026-12-23T19:38:16Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135189223938625821",
@@ -130,6 +156,11 @@
           "url": "https://pbs.twimg.com/amplify_video_thumb/2135189156141596672/img/XVn_Q6d25ZH6BCxo.jpg",
           "checkedAt": "2026-12-23T17:34:10Z",
           "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135189223938625821",
+          "checkedAt": "2026-12-23T19:38:16Z",
+          "label": "X post read via X API"
         }
       ],
       "title": "Captain Cap keeps the Bush alive",
@@ -144,6 +175,14 @@
           "observedAt": "2026-12-23T03:55:31Z",
           "views": 23202,
           "likes": 272
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 23732,
+          "likes": 275,
+          "reposts": 10,
+          "replies": 11
         }
       ],
       "thumbnail": {
@@ -155,7 +194,7 @@
     {
       "id": "x-2135210418222383188",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T17:34:10Z",
+      "verifiedAt": "2026-12-23T19:38:16Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135210418222383188",
@@ -171,6 +210,11 @@
           "url": "https://pbs.twimg.com/amplify_video_thumb/2135210342502273024/img/Kh4FVwFzLmrfSyGu.jpg",
           "checkedAt": "2026-12-23T17:34:10Z",
           "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135210418222383188",
+          "checkedAt": "2026-12-23T19:38:16Z",
+          "label": "X post read via X API"
         }
       ],
       "title": "cWadz clutches Round 11",
@@ -185,6 +229,14 @@
           "observedAt": "2026-12-23T03:55:31Z",
           "views": 87998,
           "likes": 334
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135210418222383188",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 97869,
+          "likes": 367,
+          "reposts": 7,
+          "replies": 4
         }
       ],
       "thumbnail": {
@@ -196,12 +248,17 @@
     {
       "id": "x-2135302505366176132",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T19:38:44Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/Caster_Graff/status/2135302505366176132",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://x.com/Caster_Graff/status/2135302505366176132",
+          "checkedAt": "2026-12-23T19:38:44Z",
+          "label": "X post read via X API"
         }
       ],
       "title": "OMiT’s 12-map championship streak",
@@ -216,6 +273,14 @@
           "observedAt": "2026-12-23T03:55:31Z",
           "views": 8846,
           "likes": 26
+        },
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135302505366176132",
+          "observedAt": "2026-12-23T19:38:44Z",
+          "views": 9487,
+          "likes": 27,
+          "reposts": 1,
+          "replies": 0
         }
       ]
     },
@@ -300,6 +365,157 @@
         "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2056102509341511743",
         "verifiedAt": "2026-12-23T17:34:10Z"
       }
+    },
+    {
+      "id": "x-2135242408455491861",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:40:48Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2135242408455491861",
+          "checkedAt": "2026-12-23T19:38:16Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135242245263486976/img/Yeup5arc6oGCDeBU.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        }
+      ],
+      "title": "Mook gets a noise complaint after 130 gifted subs",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135242408455491861",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-22",
+      "summary": "Official Bush video post: Mook got so hyped after being gifted 130 subs that he got a noise complaint.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135242408455491861",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 53167,
+          "likes": 531,
+          "reposts": 7,
+          "replies": 17
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135242245263486976/img/Yeup5arc6oGCDeBU.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2135242408455491861",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "x-2135460395083071804",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:40:48Z",
+      "sources": [
+        {
+          "url": "https://x.com/Caster_Graff/status/2135460395083071804",
+          "checkedAt": "2026-12-23T19:38:44Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135460114454687744/img/vQ7vK7K9PvoAnoRL.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        }
+      ],
+      "title": "Data spike glitch forces a reset at the Bush 5K Cup",
+      "platform": "x",
+      "url": "https://x.com/Caster_Graff/status/2135460395083071804",
+      "author": "Caster_Graff",
+      "publishedOn": "2026-12-22",
+      "summary": "Caster Graff shares a clip of AidenIconZ throwing a data spike that goes through the floor and across the map, causing a reset, and asks whether it cost Bush against OMiT Brooklyn.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135460395083071804",
+          "observedAt": "2026-12-23T19:38:44Z",
+          "views": 5171,
+          "likes": 21,
+          "reposts": 1,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135460114454687744/img/vQ7vK7K9PvoAnoRL.jpg",
+        "sourceUrl": "https://x.com/Caster_Graff/status/2135460395083071804",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "x-2135774659693990065",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:38:44Z",
+      "sources": [
+        {
+          "url": "https://x.com/Caster_Graff/status/2135774659693990065",
+          "checkedAt": "2026-12-23T19:38:44Z",
+          "label": "X post read via X API"
+        }
+      ],
+      "title": "Graff posts Bush 5K Cup VODs and match edits on YouTube",
+      "platform": "x",
+      "url": "https://x.com/Caster_Graff/status/2135774659693990065",
+      "author": "Caster_Graff",
+      "publishedOn": "2026-12-23",
+      "summary": "Caster Graff announces that the VOD and edited individual matches from the Bush x Activision 5K Cup Invitational are on his YouTube channel.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135774659693990065",
+          "observedAt": "2026-12-23T19:38:44Z",
+          "views": 556,
+          "likes": 23,
+          "reposts": 2,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2135526306045731021",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:38:34Z",
+      "sources": [
+        {
+          "url": "https://x.com/CDCIntel/status/2135526306045731021",
+          "checkedAt": "2026-12-23T19:38:34Z",
+          "label": "X post read via X API"
+        }
+      ],
+      "title": "Former Bush players Fear and SkiL join Carolina Reapers Gaming",
+      "platform": "x",
+      "url": "https://x.com/CDCIntel/status/2135526306045731021",
+      "author": "CDCIntel",
+      "publishedOn": "2026-12-23",
+      "summary": "Challengers Intel reports that former Bush members Fear and SkiL formed a new team under Carolina Reapers Gaming with DerekTheGoat and OMiT youngster Leib, listed as the #10 NA Challengers seed. This is not a Bush roster announcement.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/CDCIntel/status/2135526306045731021",
+          "observedAt": "2026-12-23T19:38:34Z",
+          "views": 22764,
+          "likes": 261,
+          "reposts": 9,
+          "replies": 5
+        }
+      ]
+    },
+    {
+      "id": "reddit-1ymhdrx",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:53:44Z",
+      "sources": [
+        {
+          "url": "https://www.reddit.com/r/TBushGaming/comments/1ymhdrx/new_bush_roster/",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Public Reddit thread; author and post verified"
+        }
+      ],
+      "title": "Fans react to the new Bush roster",
+      "platform": "reddit",
+      "url": "https://redd.it/1ymhdrx",
+      "author": "Catamount90",
+      "publishedOn": "2026-12-16",
+      "summary": "Fans discuss the announced Capsidal, cWadz, oJohnny and Wrecks roster in r/TBushGaming. Community discussion, not an official team announcement.",
+      "snapshots": []
     }
   ]
 }
