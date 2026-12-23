@@ -32,7 +32,7 @@ const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='cur
   <div class="eyebrow" style="margin-top:28px">BushAI / Profile</div>
   <div class="profile-intro"><div class="profile-portrait"><Portrait id={player.id} name={player.handle} /></div><div><h1>{player.handle}<span class="accent">.</span></h1>
   {currentRoles.length>0&&<p class="person-role">{currentRoles.join(' · ')}</p>}
-  {player.bio&&<p>{player.bio}</p>}{player.aliases.length>0&&<p class="muted">Also known as {player.aliases.join(', ')}</p>}
+  {player.bio ? <p>{player.bio}</p> : currentRoles.includes('coach') && <p>Coach for Telluride Bush Gaming. More information coming soon.</p>}{player.aliases.length>0&&<p class="muted">Also known as {player.aliases.join(', ')}</p>}
   <p>{player.links.map(l=><> <ExternalLink href={l.url}>{l.label} ↗</ExternalLink> </>)}</p>
   <p><SourceLinks sources={player.sources} /> · Verified {player.verifiedAt.slice(0,10)}</p>
   </div></div>
