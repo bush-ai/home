@@ -14,7 +14,7 @@ Recreate the approved homepage hierarchy using reusable components. Copy only pr
 
 ## 3. Complete coverage and verify
 
-Finish media, community, history and projects. Check deep links, route generation, source and snapshot labels, empty collections, unknown times, partial map coverage, and real zero values. Test that a repeated social observation is deduplicated and a partial update preserves earlier verified fields and timestamps. Test keyboard use, reduced motion, persistence and storage failure, long content, both themes, and layouts around 320, 760 and 1050 px plus wide desktop. Validate a clean build from the lockfile. Confirm the local reference tree and fixtures are absent from the published output.
+Finish media and community. Keep History and Projects out of public navigation and static routes; retain their data for potential future use. Check deep links, route generation, source and snapshot labels, empty collections, unknown times, partial map coverage, and real zero values. Test that a repeated social observation is deduplicated and a partial update preserves earlier verified fields and timestamps. Test keyboard use, reduced motion, persistence and storage failure, long content, both themes, and layouts around 320, 760 and 1050 px plus wide desktop. Validate a clean build from the lockfile. Confirm the local reference tree and fixtures are absent from the published output.
 
 ## 4. Wire delivery when authorized
 
