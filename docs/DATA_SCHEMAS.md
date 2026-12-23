@@ -15,7 +15,7 @@ Version 1 reflects Dot's confirmed source audit. The examples are illustrative.
 
 Access is best effort and requires no new API keys or paid services. Preserve previously verified data when a source is inaccessible, incomplete, or temporarily absent.
 
-Store the nine UTF-8 files in `data/`. Every file has the exact envelope `{"schemaVersion":1,"records":[]}`, with `records` an array of its type below. This document specifies the contracts for implementation as JSON Schema Draft 2020-12 plus cross-file checks. Dot should preserve the existing version unless a coordinated migration is made.
+Store the ten UTF-8 files in `data/`. Every file has the exact envelope `{"schemaVersion":1,"records":[]}`, with `records` an array of its type below. This document specifies the contracts for implementation as JSON Schema Draft 2020-12 plus cross-file checks. Dot should preserve the existing version unless a coordinated migration is made.
 
 ## Notation and common fields
 
@@ -49,6 +49,7 @@ Snapshot = {sourceUrl: URL, observedAt: Timestamp, views?: Count, likes?: Count,
 | `bushai-media.json` | `title:String, kind:"video"\|"story", platform:"x", url:URL, publishedOn:Date\|null, summary?:String, snapshots:[Snapshot]` |
 | `fun-facts.json` | `title:String, text:String, kind:"fact"\|"anniversary"\|"record", occurredOn:Date\|null, recordScope?:String` |
 | `projects.json` | `title:String, kind:"stats"\|"game"\|"directory", url:URL, summary?:String` |
+| `player-matches.json` | Player match history across teams, with match and event IDs, player, team, opponent, score, outcome, maps, stat rows and sources. See `schemas/player-matches.schema.json` for the full contract. |
 
 Clips, community posts and BushAI media may also contain `thumbnail?:Thumbnail`. Store a verified public still image or video poster that is matched to the exact post or clip identity, not an avatar, generic placeholder or guessed URL.
 

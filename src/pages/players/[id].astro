@@ -4,6 +4,7 @@ import SourceLinks from '../../components/SourceLinks.astro';
 import Layout from '../../layouts/Layout.astro';
 import Portrait from '../../components/Portrait.astro';
 import PlayerReport from '../../components/PlayerReport.astro';
+import PlayerMatchHistory from '../../components/PlayerMatchHistory.astro';
 import {data,seasonForResult} from '../../data.js';
 export function getStaticPaths(){return data.players.map(player=>({params:{id:player.id},props:{player}}))}
 const {player}=Astro.props;
@@ -19,4 +20,5 @@ const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='cur
   <p><SourceLinks sources={player.sources} /> · Verified {player.verifiedAt.slice(0,10)}</p>
   </div></div>
   {reportGroups.length ? reportGroups.map(group => <PlayerReport playerId={player.id} name={player.handle} results={group.results} season={group.label} />) : <PlayerReport playerId={player.id} name={player.handle} results={[]} />}
+  <PlayerMatchHistory matches={data.playerMatches.filter(match => match.playerId === player.id)} />
 </Layout>
