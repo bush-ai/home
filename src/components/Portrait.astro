@@ -1,12 +1,12 @@
 ---
-import { sitePath } from '../base.js';
+import { assetPath } from '../asset-path.js';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 
 const { id, name } = Astro.props;
 const extensions = ['webp', 'jpg', 'png'];
 const extension = extensions.find(ext => existsSync(join(process.cwd(), 'public', 'portraits', `${id}.${ext}`)));
-const portrait = extension ? sitePath(`portraits/${id}.${extension}`) : sitePath('portraits/default.jpeg');
+const portrait = extension ? assetPath(`portraits/${id}.${extension}`) : assetPath('portraits/default.jpeg');
 ---
 <div class:list={['portrait', { 'portrait-fallback': !extension }]}>
   <img src={portrait} alt={extension ? `Portrait of ${name}` : ''} loading="lazy" />

@@ -1,5 +1,5 @@
 ---
-import { sitePath } from '../base.js';
+import { assetPath } from '../asset-path.js';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import ExternalLink from './ExternalLink.astro';
@@ -10,5 +10,5 @@ const category = project.kind === 'game' ? 'Game' : project.kind === 'stats' ? '
 ---
 <ExternalLink class="thumbnail-link project-thumbnail" href={project.url} aria-label={`Visit ${project.title}`}>
   <span class="thumbnail-fallback" aria-hidden="true"><ContentIcon type={project.kind} /></span>
-  {hasImage && <img src={sitePath(`project-thumbnails/${project.id}.webp`)} alt="" loading="lazy" onerror="this.hidden = true" />}
+  {hasImage && <img src={assetPath(`project-thumbnails/${project.id}.webp`)} alt="" loading="lazy" onerror="this.hidden = true" />}
 </ExternalLink>

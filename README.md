@@ -13,3 +13,5 @@ If no individual file exists at build time, the site uses `public/portraits/defa
 ## Deployment base path
 
 GitHub Pages builds with `SITE_BASE=/home/`. Local builds default to `/`. When the custom domain serves the site at its root, change `SITE_BASE` in `.github/workflows/pages.yml` to `/` and configure the domain in GitHub Pages settings.
+
+Images stored in `public/portraits/` and `public/project-thumbnails/`, as well as the site logo and banner, use content-based URL versions generated at build time. Replacing an image and deploying a new build gives it a new URL automatically.
