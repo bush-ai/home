@@ -68,7 +68,9 @@
           "platform": {
             "enum": [
               "twitch",
-              "x"
+              "x",
+              "youtube",
+              "reddit"
             ]
           },
           "url": {

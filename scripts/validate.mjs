@@ -1,4 +1,5 @@
 ﻿import fs from 'node:fs';
+import { socialIdentity, isCanonicalSocialUrl } from '../src/social-identity.js';
 import Ajv from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 const ajv=new Ajv({allErrors:true,strict:false});addFormats(ajv);
@@ -21,6 +22,6 @@ if(Object.keys(files).length===names.length){
  for(const r of files.events){if(r.startDate&&r.endDate&&r.startDate>r.endDate)fail('events',r.id,'endDate','before start');if(r.startsAt&&(!r.startDate||!r.timeZone))fail('events',r.id,'startsAt','requires date and time zone');if(r.timeZone){try{const formatted=new Intl.DateTimeFormat('en-CA',{timeZone:r.timeZone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(r.startsAt));if(r.startsAt&&formatted!==r.startDate)fail('events',r.id,'startsAt','does not match local date')}catch{fail('events',r.id,'timeZone','invalid time zone')}}}
  for(const r of files.clips)for(const id of r.playerIds)if(!has('players',id))fail('clips',r.id,'playerIds','missing player');
  for(const r of files['fun-facts']){if(r.kind==='anniversary'&&!r.occurredOn)fail('fun-facts',r.id,'occurredOn','required for anniversary');if(r.kind==='record'&&!r.recordScope)fail('fun-facts',r.id,'recordScope','required for record')}
- for(const name of ['clips','community-posts','bushai-media']){const seen=new Set();for(const r of files[name]){const u=new URL(r.url);const host=u.hostname.toLowerCase();const match=r.platform==='x'?u.pathname.match(/\/status\/(\d+)/):u.pathname.match(/\/clip\/([^/]+)/)|| (host==='clips.twitch.tv'&&u.pathname.match(/^\/([^/]+)/));if(!match||!(r.platform==='x'?['x.com','twitter.com','www.x.com','www.twitter.com'].includes(host):['twitch.tv','www.twitch.tv','clips.twitch.tv'].includes(host)))fail(name,r.id,'url','invalid platform URL');else{const key=r.platform+'|'+match[1].toLowerCase();if(seen.has(key))fail(name,r.id,'url','duplicate social identity');seen.add(key)}if(u.search||u.hash||u.username||u.password)fail(name,r.id,'url','must be canonical without query, fragment or credentials')}}
+ for(const name of ['clips','community-posts','bushai-media']){const seen=new Set();for(const r of files[name]){const key=socialIdentity(r.platform,r.url);if(!key)fail(name,r.id,'url','invalid platform URL');else if(!isCanonicalSocialUrl(r.platform,r.url))fail(name,r.id,'url','must use the canonical platform URL');else if(seen.has(key))fail(name,r.id,'url','duplicate social identity');if(key)seen.add(key)}}
 }
 if(errors){console.error(`${errors} validation error(s).`);process.exitCode=1}else console.log('All ten data files passed schema and semantic validation.');

@@ -1,6 +1,7 @@
 ---
 import { sitePath } from '../base.js';
 import ExternalLink from '../components/ExternalLink.astro';
+import { socialIdentity } from '../social-identity.js';
 import SourceLinks from '../components/SourceLinks.astro';
 import EventCalendar from '../components/EventCalendar.astro';
 import Thumbnail from '../components/Thumbnail.astro';
@@ -12,9 +13,9 @@ import {data,player,event,recent,snapshot,seasonForResult} from '../data.js';
 export function getStaticPaths(){return ['events','roster','stats','media','community','projects'].map(page=>({params:{page}}))}
 const {page}=Astro.params;
 const titles={events:'Events & results',roster:'The roster',stats:'Player statistics',media:'BushAI media',community:'Community',projects:'Projects'};
-const socialIdentity = (item) => item.platform === 'x' ? item.url.match(/\/status\/(\d+)/)?.[1] : item.url.match(/\/clip\/([^/?]+)/)?.[1] || item.url.match(/clips\.twitch\.tv\/([^/?]+)/)?.[1];
-const unique = (items) => [...new Map(recent(items).map(item => [socialIdentity(item) || item.url, item])).values()];
-const clipIdentities = new Set(data.clips.map(socialIdentity).filter(Boolean));
+
+const unique = (items) => [...new Map(recent(items).map(item => [socialIdentity(item.platform, item.url) || item.url, item])).values()];
+const clipIdentities = new Set(data.clips.map(item => socialIdentity(item.platform, item.url)).filter(Boolean));
 const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(url => ({
   url,
   rows: rows.filter(row => row.sourceUrl === url)
@@ -72,7 +73,7 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
     </article>)}</div><p id="filter-empty" hidden>No media in this category.</p>
     <script is:inline>document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.media').forEach(x=>x.hidden=b.dataset.filter!=='all'&&x.dataset.kind!==b.dataset.filter);document.querySelector('#filter-empty').hidden=!!document.querySelector('.media:not([hidden])')}))</script>
   </>}
-  {page === 'community' && <>{[['Clips',data.clips],['Posts',data.community.filter(item=>!clipIdentities.has(socialIdentity(item)))]].map(([title,items], index)=><section class="section"><h2>{title}</h2>{index === 0 && <ViewSwitch />}<div class="grid">
+  {page === 'community' && <>{[['Clips',data.clips],['Posts',data.community.filter(item=>!clipIdentities.has(socialIdentity(item.platform, item.url)))]].map(([title,items], index)=><section class="section"><h2>{title}</h2>{index === 0 && <ViewSwitch />}<div class="grid">
     {unique(items).map(c=><article class="item"><Thumbnail item={c} type={title === 'Clips' ? 'clip' : 'post'} /><span class="tag">{c.platform} · {c.publishedOn||'Date unavailable'}</span><h3><ExternalLink class="title" href={c.url}>{c.title} ↗</ExternalLink></h3><p>{c.summary}</p>
       {snapshot(c)?.views!=null&&<small>{snapshot(c).views.toLocaleString()} views · snapshot {snapshot(c).observedAt.slice(0,10)}</small>}
     </article>)}</div></section>)}</>}

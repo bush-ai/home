@@ -7,6 +7,8 @@ export function sourceLabel(url, label) {
     return `X post via ${host}`;
   }
   if (host === 'x.com' || host === 'twitter.com' || host === 'pbs.twimg.com') platform = 'X';
+  else if (host === 'youtube.com' || host === 'youtu.be') platform = 'YouTube';
+  else if (host === 'reddit.com' || host === 'redd.it') platform = 'Reddit';
   else if (host.endsWith('twitch.tv')) platform = 'Twitch';
   else if (host.endsWith('faceit.com')) platform = 'FACEIT';
   else if (host.endsWith('omit.gg')) platform = 'OMiT';

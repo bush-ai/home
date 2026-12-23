@@ -4,11 +4,6 @@ import { buildPlayerReport } from '../player-report.js';
 
 const { playerId, results, season } = Astro.props;
 const reportId = `report-${results[0]?.eventId || 'empty'}`;
-const mapOnly = results.flatMap(result => {
-  const rows = result.playerStats.filter(row => row.playerId === playerId && row.mapId && row.status === 'confirmed');
-  const hasSeries = result.playerStats.some(row => row.playerId === playerId && !row.mapId && row.status === 'confirmed');
-  return rows.length && !hasSeries ? [{result, rows}] : [];
-});
 const { axes, series } = buildPlayerReport(results, playerId);
 const complete = series.filter(({metrics}) => metrics.kills && metrics.deaths);
 const kills = complete.reduce((sum, item) => sum + item.metrics.kills.value, 0);
@@ -27,13 +22,13 @@ const valuesPolygon = axes.map((axis, index) => point(index, axis.value / 100).j
   <div class="report-heading"><div><span class="eyebrow">{season || 'Performance report'}</span><h2 id={reportId}>Inside the numbers<span class="accent">.</span></h2></div>
     {series.length>0 && <p class="muted">Based on {series.length} recorded {series.length===1?'series':'series'} with player statistics. Coverage is incomplete.</p>}
   </div>
-  {series.length === 0 ? (mapOnly.length === 0 && <p class="report-empty">No recorded Bush series statistics are available for {Astro.props.name} yet. Check the player links above for available external stats.</p>) : <>
+  {series.length === 0 ? <p class="report-empty">No recorded Bush series statistics are available for {Astro.props.name} yet.</p> : <>
     <div class="report-summary">
-      <div><span class="report-label">Recorded series</span><strong>{series.length}</strong><small>With confirmed series statistics</small></div>
-      {ratio && <div><span class="report-label">Overall K/D</span><strong>{ratio}</strong><small>{kills.toLocaleString()} kills / {deaths.toLocaleString()} deaths · {complete.length} series</small></div>}
+      <div><span class="report-label">Recorded series</span><strong>{series.length}</strong><small>With confirmed series statistics across teams</small></div>
+      {ratio && <div><span class="report-label">Recorded K/D</span><strong>{ratio}</strong><small>{kills.toLocaleString()} kills / {deaths.toLocaleString()} deaths · {complete.length} series</small></div>}
       {highlights.length>0 && <div><span class="report-label">Best series K/D</span><strong>{highlights[0].metrics.kd.value.toFixed(2)}</strong><small>vs. {highlights[0].result.opponent || 'opponent not recorded'}</small><SourceLinks sources={[{url:highlights[0].metrics.kd.url}]} /></div>}
     </div>
-    {ratio && <details class="report-sources"><summary>Overall K/D sources</summary><SourceLinks sources={ratioSources} /></details>}
+    {ratio && <details class="report-sources"><summary>Recorded K/D sources</summary><SourceLinks sources={ratioSources} /></details>}
     {axes.length>=3 ? <div class="report-breakdown">
       <div class="radar-panel">
         <div class="report-panel-header"><span class="eyebrow">Bush lineup comparison</span><h3>Performance profile</h3></div>
@@ -68,5 +63,5 @@ const valuesPolygon = axes.map((axis, index) => point(index, axis.value / 100).j
       </article>)}</div>
     </section>}
   </>}
-  {mapOnly.map(({result, rows}) => <section class="map-only-stats"><h3>Map statistics - {result.opponent ? 'vs. ' + result.opponent : 'Opponent unavailable'}</h3><p class="muted">Series statistics are unavailable for this match. {result.note}</p><div class="table-wrap"><table><thead><tr><th>Map</th><th>Kills</th><th>Deaths</th><th>Damage</th><th>Source</th></tr></thead><tbody>{rows.map(row => <tr><td>{result.maps.find(map => map.id === row.mapId)?.name || row.mapId}</td><td>{row.metrics.kills ?? 'Unavailable'}</td><td>{row.metrics.deaths ?? 'Unavailable'}</td><td>{row.metrics.damage ?? 'Unavailable'}</td><td><SourceLinks sources={[{url:row.sourceUrl}]} /></td></tr>)}</tbody></table></div></section>)}
+
 </section>

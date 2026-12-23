@@ -67,7 +67,9 @@
           },
           "platform": {
             "enum": [
-              "x"
+              "x",
+              "youtube",
+              "reddit"
             ]
           },
           "url": {

@@ -6,7 +6,7 @@ const category = type || (item.kind === 'video' ? 'video' : item.kind === 'story
 const labels = { clip: 'Community clip', video: 'Video', story: 'Story', post: 'Community post' };
 const label = labels[category] || 'Bush update';
 ---
-<ExternalLink class={`thumbnail-link thumbnail-${category}`} href={item.url} aria-label={`View ${item.title} on ${item.platform === 'twitch' ? 'Twitch' : 'X'}`}>
-  <span class="thumbnail-fallback" aria-hidden="true"><ContentIcon type={category} /></span>
+<ExternalLink class={`thumbnail-link thumbnail-${category}`} href={item.url} aria-label={`View ${item.title} on ${({twitch:'Twitch', x:'X', youtube:'YouTube', reddit:'Reddit'})[item.platform] || item.platform}`}>
+  <span class="thumbnail-fallback" aria-hidden="true"><ContentIcon type={item.platform === 'youtube' || item.platform === 'reddit' ? item.platform : category} /></span>
   {item.thumbnail && <img src={item.thumbnail.url} alt={item.thumbnail.alt || ''} loading="lazy" onerror="this.hidden = true" />}
 </ExternalLink>

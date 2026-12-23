@@ -8,7 +8,24 @@ import PlayerMatchHistory from '../../components/PlayerMatchHistory.astro';
 import {data,seasonForResult} from '../../data.js';
 export function getStaticPaths(){return data.players.map(player=>({params:{id:player.id},props:{player}}))}
 const {player}=Astro.props;
-const reportGroups = [...new Set(data.results.filter(r => r.playerStats.some(s => s.playerId === player.id)).map(seasonForResult))].map(label => ({label, results: data.results.filter(r => seasonForResult(r) === label)}));
+const ownMatches = data.playerMatches.filter(match => match.playerId === player.id);
+const reportResults = data.results.filter(result => seasonForResult(result) === 'MW4 - current season').map(result => ({...result, playerStats: [...result.playerStats]}));
+for (const match of ownMatches) {
+  let result = match.team.startsWith('Telluride Bush') ? reportResults.find(item => item.id.toLowerCase() === match.matchId.toLowerCase()) : undefined;
+  if (!result) {
+    result = { id: match.matchId, eventId: match.eventId, opponent: match.opponent, team: match.team, maps: match.maps, playerStats: [] };
+    reportResults.push(result);
+  }
+  for (const row of match.statRows) {
+    if (!result.playerStats.some(existing => existing.playerId === player.id && existing.mapId === row.mapId)) {
+      result.playerStats.push({...row, playerId: player.id});
+      if (row.mapId && !result.maps.some(map => map.id === row.mapId)) result.maps = [...result.maps, ...match.maps.filter(map => map.id === row.mapId)];
+    }
+  }
+}
+
+const hasSeries = reportResults.some(result => result.playerStats.some(row => row.playerId === player.id && row.mapId === null && row.status === 'confirmed'));
+
 const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='current').flatMap(roster=>roster.members.filter(member=>member.playerId===player.id).map(member=>member.role)))];
 ---
 <Layout title={player.handle}>
@@ -19,6 +36,6 @@ const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='cur
   <p>{player.links.map(l=><> <ExternalLink href={l.url}>{l.label} ↗</ExternalLink> </>)}</p>
   <p><SourceLinks sources={player.sources} /> · Verified {player.verifiedAt.slice(0,10)}</p>
   </div></div>
-  {reportGroups.length ? reportGroups.map(group => <PlayerReport playerId={player.id} name={player.handle} results={group.results} season={group.label} />) : <PlayerReport playerId={player.id} name={player.handle} results={[]} />}
-  <PlayerMatchHistory matches={data.playerMatches.filter(match => match.playerId === player.id)} />
+  {hasSeries && <PlayerReport playerId={player.id} name={player.handle} results={reportResults} season="MW4 - current season" />}
+  <PlayerMatchHistory matches={ownMatches} />
 </Layout>

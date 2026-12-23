@@ -4,6 +4,7 @@ const nullable=s=>({anyOf:[s,{type:'null'}]});const array=(items,extra={})=>({ty
 const object=(properties,required=Object.keys(properties))=>({type:'object',properties,required,additionalProperties:false});
 const source=object({url,checkedAt:timestamp,label:text},['url','checkedAt']);
 const snapshot=object({sourceUrl:url,observedAt:timestamp,views:count,likes:count,reposts:count,replies:count},['sourceUrl','observedAt']);snapshot.anyOf=['views','likes','reposts','replies'].map(key=>({required:[key]}));
+const thumbnail=object({url,sourceUrl:url,verifiedAt:timestamp,alt:text},['url','sourceUrl','verifiedAt']);
 const metrics=object({kills:count,deaths:count,assists:count,damage:count,kd:ratio,firstBloods:count,hillSeconds:count},[]);metrics.minProperties=1;
 const score=object({bush:count,opponent:count});
 const map=object({id,number:{type:'integer',minimum:1},name:nullable(text),mode:nullable(text),score:nullable(score)});
@@ -15,10 +16,10 @@ const definitions={
  'results':[{eventId:id,rosterId:id,opponent:nullable(text),playedOn:nullable(date),outcome:choice('win','loss','draw','forfeit-win','forfeit-loss','unknown'),score:nullable(score),maps:array(map),playerStats:array(playerStat),...eventDetails},['eventId','opponent','playedOn','outcome','score','maps','playerStats']],
  'players':[{handle:text,aliases:array(text,{uniqueItems:true}),bio:text,links:array(object({label:text,url}))},['handle','aliases','links']],
  'rosters':[{teamName:text,season:text,state:choice('current','former','unknown'),startedOn:nullable(date),endedOn:nullable(date),members:array(object({playerId:id,role:choice('player','substitute','coach')}))},['teamName','season','state','startedOn','endedOn','members']],
- 'clips':[{title:text,platform:choice('twitch','x'),url,publishedOn:nullable(date),playerIds:array(id,{uniqueItems:true}),snapshots:array(snapshot)},['title','platform','url','publishedOn','playerIds','snapshots']],
- 'community-posts':[{title:text,platform:choice('x'),url,author:text,publishedOn:nullable(date),summary:text,snapshots:array(snapshot)},['title','platform','url','author','publishedOn','snapshots']],
+ 'clips':[{title:text,platform:choice('twitch','x','youtube','reddit'),url,publishedOn:nullable(date),playerIds:array(id,{uniqueItems:true}),snapshots:array(snapshot)},['title','platform','url','publishedOn','playerIds','snapshots']],
+ 'community-posts':[{title:text,platform:choice('x','youtube','reddit'),url,author:text,publishedOn:nullable(date),summary:text,snapshots:array(snapshot)},['title','platform','url','author','publishedOn','snapshots']],
  'bushai-media':[{title:text,kind:choice('video','story'),platform:choice('x'),url,publishedOn:nullable(date),summary:text,snapshots:array(snapshot)},['title','kind','platform','url','publishedOn','snapshots']],
  'fun-facts':[{title:text,text,kind:choice('fact','anniversary','record'),occurredOn:nullable(date),recordScope:text},['title','text','kind','occurredOn']],
  'projects':[{title:text,kind:choice('stats','game','directory'),url,summary:text},['title','kind','url']]
 };
-for(const [name,[fields,required]] of Object.entries(definitions)){const record=object({...common,...fields},['id','status','verifiedAt','sources',...required]);record.allOf=[{if:{properties:{status:{const:'incomplete'}}},then:{required:['note']}}];const schema={$schema:'https://json-schema.org/draft/2020-12/schema',title:name,...object({schemaVersion:{const:1},records:array(record)})};fs.writeFileSync(`schemas/${name}.schema.json`,JSON.stringify(schema,null,2)+'\n')}
+for(const [name,[fields,required]] of Object.entries(definitions)){const record=object({...common,...fields,...(['clips','community-posts','bushai-media'].includes(name)?{thumbnail}:{})},['id','status','verifiedAt','sources',...required]);record.allOf=[{if:{properties:{status:{const:'incomplete'}}},then:{required:['note']}}];const schema={$schema:'https://json-schema.org/draft/2020-12/schema',title:name,...object({schemaVersion:{const:1},records:array(record)})};fs.writeFileSync(`schemas/${name}.schema.json`,JSON.stringify(schema,null,2)+'\n')}
