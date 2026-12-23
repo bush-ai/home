@@ -11,7 +11,7 @@ Version 1 reflects Dot's confirmed source audit. The examples are illustrative.
 | Players and rosters | Official Bush roster announcements establish membership and changes. OMiT and existing GitHub stats can corroborate identities and aliases. A match lineup alone cannot establish the current roster. |
 | Clips and community posts | Public Twitch clip listings and public X posts, with engagement recorded as dated snapshots. X access is inconsistent. |
 | BushAI media | Verified posts from @BushIntel1A. Keep original post URLs and use the community feed for other accounts. |
-| Facts and projects | Verify historical claims against original evidence. Use canonical GitHub project URLs or verified game destinations. |
+| Facts and projects | Verify historical claims against original evidence. Use verified deployed HTML application URLs for project records; keep GitHub repository links only in sources. Do not publish a repository link as a project destination. |
 
 Access is best effort and requires no new API keys or paid services. Preserve previously verified data when a source is inaccessible, incomplete, or temporarily absent.
 

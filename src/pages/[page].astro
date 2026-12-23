@@ -5,9 +5,9 @@ import EventCalendar from '../components/EventCalendar.astro';
 import RosterGroup from '../components/RosterGroup.astro';
 import Layout from '../layouts/Layout.astro';
 import {data,player,event,recent,snapshot} from '../data.js';
-export function getStaticPaths(){return ['events','roster','stats','media','community'].map(page=>({params:{page}}))}
+export function getStaticPaths(){return ['events','roster','stats','media','community','projects'].map(page=>({params:{page}}))}
 const {page}=Astro.params;
-const titles={events:'Events & results',roster:'The roster',stats:'Player statistics',media:'BushAI media',community:'Community'};
+const titles={events:'Events & results',roster:'The roster',stats:'Player statistics',media:'BushAI media',community:'Community',projects:'Projects'};
 const socialIdentity = (item) => item.platform === 'x' ? item.url.match(/\/status\/(\d+)/)?.[1] : item.url.match(/\/clip\/([^/?]+)/)?.[1] || item.url.match(/clips\.twitch\.tv\/([^/?]+)/)?.[1];
 const unique = (items) => [...new Map(recent(items).map(item => [socialIdentity(item) || item.url, item])).values()];
 const clipIdentities = new Set(data.clips.map(socialIdentity).filter(Boolean));
@@ -65,4 +65,5 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
     {unique(items).map(c=><article class="item"><span class="tag">{c.platform} · {c.publishedOn||'Date unavailable'}</span><h3><ExternalLink class="title" href={c.url}>{c.title} ↗</ExternalLink></h3><p>{c.summary}</p>
       {snapshot(c)?.views!=null&&<small>{snapshot(c).views.toLocaleString()} views · snapshot {snapshot(c).observedAt.slice(0,10)}</small>}
     </article>)}</div></section>)}</>}
+  {page === 'projects' && <div class="grid">{data.projects.filter(p=>new URL(p.url).hostname !== 'github.com').map(p=><article class="item"><span class="tag">{p.kind}</span><h3><ExternalLink class="title" href={p.url}>{p.title} ↗</ExternalLink></h3><p>{p.summary}</p></article>)}</div>}
 </Layout>

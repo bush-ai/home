@@ -14,12 +14,13 @@ Dot's audit confirmed public Challengers and FACEIT schedules, official Bush ros
 
 | Route | Content |
 | --- | --- |
-| `/` | Curated lead, upcoming event strip and schedule, recent media, verified fun fact, Bush roster and stats spotlight, and community clips. |
+| `/` | Curated lead, upcoming event strip and schedule, recent media, verified fun fact, Bush roster and stats spotlight, community clips and published projects. |
 | `/events/` | Upcoming dates and tournament archive with results. Label general Challengers events separately from confirmed Bush entries. Use an agenda list as the calendar; add another view only if justified. |
 | `/roster/`, `/players/[id]/` | Current published roster, historical lineups where sourced, player profiles, and links to individual stats. |
 | `/stats/` | Bush-player series and map stats where published, with scope, source and coverage notes. Opponent names and match scores provide context. |
 | `/media/` | BushAI's X gallery with All media, Videos and Stories filters. |
 | `/community/` | Selected community posts, popular tweets with dated engagement snapshots, and Twitch or X clips. |
+| `/projects/` | Verified live BushAI statistics tools and browser games; link to the rendered site, not the source repository. |
 
 Use a maintainer-selected lead from existing content by stable ID. If that item is unavailable, use the latest verified eligible BushAI media or omit the lead. Show a date-only event without a guessed time, retain known cancellations and postponements, and hide empty homepage modules where appropriate. On dedicated pages, explain what coverage is missing. When reporting popularity, compare the same observable metric within a platform and show the observation date.
 
