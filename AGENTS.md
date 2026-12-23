@@ -1,0 +1,12 @@
+# Working on BushAI
+
+This repository is the unofficial Bush Call of Duty Challengers fan and media hub for tbushai.com. Read [PROJECT](docs/PROJECT.md), [DESIGN](docs/DESIGN.md), [DATA_SCHEMAS](docs/DATA_SCHEMAS.md), and [IMPLEMENTATION_PLAN](docs/IMPLEMENTATION_PLAN.md) before changing the site or data.
+
+- Dot maintains source-backed JSON in `data/`. Terra builds the site after Dot's initial data handoff. Keep venue schedules, Bush participation, match results, and social engagement distinct.
+- Use the audited public sources in the data contract. Keep previously verified values, evidence and timestamps when a source fails or returns only partial coverage. Never guess missing values, use zero as a fallback, or use prototype examples as production records.
+- Keep rendering static and use plain CSS and small, focused browser scripts. Avoid runtime API calls, client frameworks, paid dependencies, and unrelated refactors. Keep schema and validation changes in sync with readers and examples.
+- Use semantic HTML, keyboard controls, visible focus, responsive layouts, and accessible colors in both themes. Use Inter and the approved editorial design.
+- The reference prototype is outside this repository at `../assets/bushai-prototype-v2/`. Keep that reference tree out of Git. Copy only approved files used in production, with applicable licenses and credits.
+- Validate data and build locally after the implementation introduces those commands. For UI changes, verify narrow and wide layouts, both themes, and relevant keyboard interactions. Report checks you could not run.
+
+The planning handoff is complete. Dot supplies the initial data before Terra starts implementation. Deployment waits for separate authorization.
