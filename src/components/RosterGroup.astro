@@ -1,4 +1,5 @@
 ---
+import { sitePath } from '../base.js';
 import Portrait from './Portrait.astro';
 import { player } from '../data.js';
 
@@ -10,7 +11,7 @@ const { title, members } = Astro.props;
     {members.map(member => {
       const person = player(member.playerId);
       const name = person?.handle || member.playerId;
-      return <a class="person-card" href={'/players/' + member.playerId + '/'}>
+      return <a class="person-card" href={sitePath('players/' + member.playerId + '/')}>
         <Portrait id={member.playerId} name={name} />
         <span class="person-name">{name}</span>
         <span class="person-role">{member.role}</span>

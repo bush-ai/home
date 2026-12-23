@@ -9,3 +9,7 @@ This Windows environment blocks Astro's native compiler. The project includes As
 Place a portrait in `public/portraits/`, named with the person's stable ID from `data/players.json`, such as `capsidal.webp`. Supported extensions are `.webp`, `.jpg`, and `.png`, in that order of precedence. Use one file per person, and remove an older file with a higher-precedence extension when changing formats. The same image appears on roster cards and that person's profile. A centered portrait with a 4:5 crop works best.
 
 If no individual file exists at build time, the site uses `public/portraits/default.jpeg`, the shared Bush-branded image. Add or replace images before running the build; the data files do not need to change. Use images you have permission to publish.
+
+## Deployment base path
+
+GitHub Pages builds with `SITE_BASE=/home/`. Local builds default to `/`. When the custom domain serves the site at its root, change `SITE_BASE` in `.github/workflows/pages.yml` to `/` and configure the domain in GitHub Pages settings.

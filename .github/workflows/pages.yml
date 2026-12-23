@@ -25,6 +25,8 @@ jobs:
           cache: npm
       - run: npm ci --force
       - run: npm run build
+        env:
+          SITE_BASE: /home/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

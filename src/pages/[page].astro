@@ -1,4 +1,5 @@
 ---
+import { sitePath } from '../base.js';
 import ExternalLink from '../components/ExternalLink.astro';
 import SourceLinks from '../components/SourceLinks.astro';
 import EventCalendar from '../components/EventCalendar.astro';
@@ -54,7 +55,7 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
       <div class="stats-detail"><p class="muted">{r.note}</p>
       {statsBySource(r.playerStats).map(group=><div class="stat-source-group">
         <div class="table-wrap"><table><thead><tr><th>Player</th><th>Scope</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Damage</th></tr></thead>
-          <tbody>{group.rows.map(s=><tr><td><a href={'/players/'+s.playerId+'/'}>{player(s.playerId)?.handle||s.playerId}</a></td>
+          <tbody>{group.rows.map(s=><tr><td><a href={sitePath('players/'+s.playerId+'/')}>{player(s.playerId)?.handle||s.playerId}</a></td>
             <td>{s.mapId?(r.maps.find(m=>m.id===s.mapId)?.name||s.mapId):'Series'}</td><td>{s.metrics.kills??'Unavailable'}</td><td>{s.metrics.deaths??'Unavailable'}</td><td>{s.metrics.kd??'Unavailable'}</td><td>{s.metrics.damage??'Unavailable'}</td></tr>)}</tbody>
         </table></div>
         <SourceLinks sources={[{url:group.url}]} />

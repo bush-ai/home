@@ -1,4 +1,5 @@
 ---
+import { sitePath } from '../base.js';
 import ExternalLink from '../components/ExternalLink.astro';
 import EventCalendar from '../components/EventCalendar.astro';
 import Thumbnail from '../components/Thumbnail.astro';
@@ -11,16 +12,16 @@ const upcoming = data.events.filter(e => e.state === 'scheduled' && (e.endDate |
 <Layout title="Home">
   <div class="home-intro">
     <div><span class="eyebrow">Independent coverage - Call of Duty Challengers</span><h1>THE BUSH<span class="accent">.</span></h1><p class="home-deck">The schedule, results and latest from the Bush community.</p></div>
-    <a class="home-intro-link" href="/events/">Events &amp; results</a>
+    <a class="home-intro-link" href={sitePath("events/")}>Events &amp; results</a>
   </div>
   <section class="section home-updates" aria-labelledby="updates-heading">
-    <div class="home-section-heading"><div><span class="eyebrow">Around the Bush</span><h2 id="updates-heading">Latest updates<span class="accent">.</span></h2></div><a href="/community/">More from the community</a></div>
+    <div class="home-section-heading"><div><span class="eyebrow">Around the Bush</span><h2 id="updates-heading">Latest updates<span class="accent">.</span></h2></div><a href={sitePath("community/")}>More from the community</a></div>
     {updates.length ? <div class="grid">{updates.slice(0,3).map(item => <article class="card update-card"><Thumbnail item={item} /><span class="tag">@{item.author} - {item.publishedOn || 'Date unavailable'}</span><h3><ExternalLink class="title" href={item.url}>{item.title}</ExternalLink></h3><p>{item.summary}</p></article>)}</div> : <p class="muted">No updates available yet.</p>}
   </section>
   <EventCalendar />
   <section class="section home-agenda" aria-labelledby="upcoming-heading">
-    <div class="home-section-heading"><h2 id="upcoming-heading">Upcoming dates<span class="accent">.</span></h2><a href="/events/">Full schedule &amp; results</a></div>
+    <div class="home-section-heading"><h2 id="upcoming-heading">Upcoming dates<span class="accent">.</span></h2><a href={sitePath("events/")}>Full schedule &amp; results</a></div>
     {upcoming.length ? <div class="grid">{upcoming.slice(0,3).map(e => <article class="item"><span class="tag">{e.startDate}{e.endDate && e.endDate !== e.startDate && ` - ${e.endDate}`}</span><h3><ExternalLink class="title" href={e.sources[0].url}>{e.title}</ExternalLink></h3><p class="muted">Bush participation: {e.bushParticipation}</p></article>)}</div> : <p class="muted">No upcoming dates currently available. Browse the calendar or full schedule for recorded events.</p>}
   </section>
-  <section class="section home-explore"><div><span class="eyebrow">Go deeper</span><h2>Follow the team<span class="accent">.</span></h2></div><div class="home-explore-links"><a href="/roster/">Meet the roster</a><a href="/stats/">Explore player stats</a><a href="/community/">Community clips &amp; posts</a></div></section>
+  <section class="section home-explore"><div><span class="eyebrow">Go deeper</span><h2>Follow the team<span class="accent">.</span></h2></div><div class="home-explore-links"><a href={sitePath("roster/")}>Meet the roster</a><a href={sitePath("stats/")}>Explore player stats</a><a href={sitePath("community/")}>Community clips &amp; posts</a></div></section>
 </Layout>
