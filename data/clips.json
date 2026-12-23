@@ -4,7 +4,7 @@
     {
       "id": "twitch-boredsarcasticyakpogchamp-vowg-qldqccwxdgv",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/connormook",
@@ -15,6 +15,11 @@
           "url": "https://castaccord.com/stats/twitch/connormook",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8968c39a-9eed-41de-9cc0-22a8c64e14ac/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Mook getting banned for Jace",
@@ -33,12 +38,17 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 245
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8968c39a-9eed-41de-9cc0-22a8c64e14ac/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-soliddirtysnakewow-ry9hi9jv5j4uw8y2",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/connormook",
@@ -49,6 +59,11 @@
           "url": "https://castaccord.com/stats/twitch/connormook",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d27b6e48-b6cc-4f45-8f23-a6099ac63ef0/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "what has happened to twitch?",
@@ -67,12 +82,17 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 112
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d27b6e48-b6cc-4f45-8f23-a6099ac63ef0/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-impossiblemodernjellyfishrulefive-ylq-raw7tcgpbk8i",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/connormook",
@@ -83,6 +103,11 @@
           "url": "https://castaccord.com/stats/twitch/connormook",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4230233f-7cc4-47b8-8dc4-aa179d371070/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "lu geen",
@@ -101,12 +126,17 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 64
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4230233f-7cc4-47b8-8dc4-aa179d371070/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-vivacioussteamyudonoptimizeprime-affx-isqo-bs3qft",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/connormook",
@@ -117,6 +147,11 @@
           "url": "https://castaccord.com/stats/twitch/connormook",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0921f896-e4ad-4679-bfaf-18f44308093b/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Sweggys Him",
@@ -135,22 +170,32 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 43
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0921f896-e4ad-4679-bfaf-18f44308093b/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-abrasiveproudlarkkappa-hsnr5tbnxhaoaixv",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/jerseyjerry",
-          "checkedAt": "2026-12-23T03:55:21Z",
+          "checkedAt": "2026-12-23T17:31:46Z",
           "label": "Public clip listing"
         },
         {
           "url": "https://castaccord.com/stats/twitch/jerseyjerry",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/def9c245-f97b-43f8-86e2-ca1c7e9e73bc/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "cbarbie",
@@ -169,22 +214,32 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 89
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/def9c245-f97b-43f8-86e2-ca1c7e9e73bc/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-shortexpensivecookiecoolstorybob-qlul1uvpd5ozt7n",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:33:28Z",
       "sources": [
         {
           "url": "https://clipradar.tv/jerseyjerry",
-          "checkedAt": "2026-12-23T03:55:21Z",
+          "checkedAt": "2026-12-23T17:31:46Z",
           "label": "Public clip listing"
         },
         {
           "url": "https://castaccord.com/stats/twitch/jerseyjerry",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f37dfd27-c775-4810-bef8-485d79327cbb/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "best team in challengers",
@@ -203,22 +258,32 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 76
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f37dfd27-c775-4810-bef8-485d79327cbb/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:33:28Z"
+      }
     },
     {
       "id": "twitch-peacefulalertgoose4head-2ilo8hb-oyiwzn8r",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/jerseyjerry",
-          "checkedAt": "2026-12-23T03:55:21Z",
+          "checkedAt": "2026-12-23T17:31:46Z",
           "label": "Public clip listing"
         },
         {
           "url": "https://castaccord.com/stats/twitch/jerseyjerry",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b87dea2d-fb77-4b87-ba9d-fa3d3f593ff8/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "20v1",
@@ -237,22 +302,32 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 54
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b87dea2d-fb77-4b87-ba9d-fa3d3f593ff8/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-spicyhypersalsifyampenergycherry-ccbn-axi46ppsv",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/jerseyjerry",
-          "checkedAt": "2026-12-23T03:55:21Z",
+          "checkedAt": "2026-12-23T17:31:46Z",
           "label": "Public clip listing"
         },
         {
           "url": "https://castaccord.com/stats/twitch/jerseyjerry",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bafcbe72-11a7-4f16-ab5b-dc4a9a1422af/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "backdoor lu",
@@ -271,22 +346,32 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 48
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bafcbe72-11a7-4f16-ab5b-dc4a9a1422af/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-fairhelplesschinchillakappapride-wqkaxu0evle1d66l",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/jerseyjerry",
-          "checkedAt": "2026-12-23T03:55:21Z",
+          "checkedAt": "2026-12-23T17:31:46Z",
           "label": "Public clip listing"
         },
         {
           "url": "https://castaccord.com/stats/twitch/jerseyjerry",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8e8e5d25-61da-4ccb-89dc-9fde6d955cd9/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "cap",
@@ -305,17 +390,32 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 35
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8e8e5d25-61da-4ccb-89dc-9fde6d955cd9/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-giftedamazinghornetimglitch-8ucz5xonxjakdybb",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:33:50Z",
       "sources": [
         {
           "url": "https://castaccord.com/stats/twitch/jerseyjerry",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Historical clip listing"
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry",
+          "checkedAt": "2026-12-23T17:33:50Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8a9325c0-32a0-4c65-88b9-33ba92865bd3/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:50Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Johhny Scam",
@@ -329,18 +429,28 @@
           "observedAt": "2026-12-22T08:50:00Z",
           "views": 27
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8a9325c0-32a0-4c65-88b9-33ba92865bd3/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:33:50Z"
+      }
     },
     {
       "id": "twitch-pricklydrabhamburgergrammarking-iam57jd3typ64d0a",
       "status": "incomplete",
       "note": "Exact publication date unavailable; view count observed on a public listing.",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:31:46Z",
       "sources": [
         {
           "url": "https://clipradar.tv/ojohnnyg",
           "checkedAt": "2026-12-23T03:55:21Z",
           "label": "Public clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ef58ae6-a224-41eb-94d0-c382cb68d68d/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Johnny streaking",
@@ -356,18 +466,28 @@
           "observedAt": "2026-12-23T03:55:21Z",
           "views": 14
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ef58ae6-a224-41eb-94d0-c382cb68d68d/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/ojohnnyg",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
     },
     {
       "id": "twitch-spikysuaveanacondaomgscoots-og27kjgb2wgjviwb",
       "status": "incomplete",
       "note": "Exact publication date unavailable; view count observed on a public listing.",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:33:28Z",
       "sources": [
         {
           "url": "https://twitch-tools.panda-core.net/channel/connormook",
-          "checkedAt": "2026-12-23T03:55:21Z",
+          "checkedAt": "2026-12-23T17:33:28Z",
           "label": "Public clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5bbe5585-d809-4342-81d4-0f0dca180a4d/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Picked 3 piece",
@@ -381,18 +501,28 @@
           "observedAt": "2026-12-23T03:55:21Z",
           "views": 35
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5bbe5585-d809-4342-81d4-0f0dca180a4d/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://twitch-tools.panda-core.net/channel/connormook",
+        "verifiedAt": "2026-12-23T17:33:28Z"
+      }
     },
     {
       "id": "twitch-relatedincreduloussparrowkappawealth-irthrmiccuy9lhjt",
       "status": "incomplete",
       "note": "Exact publication date unavailable; view count observed on a public listing.",
-      "verifiedAt": "2026-12-23T03:55:21Z",
+      "verifiedAt": "2026-12-23T17:33:28Z",
       "sources": [
         {
           "url": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
-          "checkedAt": "2026-12-23T03:55:21Z",
+          "checkedAt": "2026-12-23T17:33:28Z",
           "label": "Public clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/756d2f19-621d-4bb7-aaa5-4b4f3c644055/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "SKIL",
@@ -406,7 +536,12 @@
           "observedAt": "2026-12-23T03:55:21Z",
           "views": 50
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/756d2f19-621d-4bb7-aaa5-4b4f3c644055/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:33:28Z"
+      }
     }
   ]
 }

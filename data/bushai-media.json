@@ -4,12 +4,22 @@
     {
       "id": "x-2134862725540970759",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2134862725540970759",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2134862725540970759",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaCN3lNXQAEeC1r.jpg?name=orig",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "One year later",
@@ -25,17 +35,32 @@
           "views": 11215,
           "likes": 38
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HaCN3lNXQAEeC1r.jpg?name=orig",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2134862725540970759",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2135487239606182246",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2135487239606182246",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2135487239606182246",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135486876286877696/img/4qz5spzQMCiaab-V.jpg",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "I didn’t hear no bell",
@@ -51,17 +76,32 @@
           "views": 373,
           "likes": 6
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135486876286877696/img/4qz5spzQMCiaab-V.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135487239606182246",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2135074280882716714",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2135074280882716714",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2135074280882716714",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaFOvezW4AAicRK.jpg?name=orig",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Buckle up",
@@ -77,17 +117,32 @@
           "views": 465,
           "likes": 11
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HaFOvezW4AAicRK.jpg?name=orig",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135074280882716714",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2133886513137983709",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2133886513137983709",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2133886513137983709",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2133886424554356736/img/bubOaFe5EfmCx3yB.jpg",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "The toes match",
@@ -103,17 +158,32 @@
           "views": 40789,
           "likes": 301
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133886424554356736/img/bubOaFe5EfmCx3yB.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2133886513137983709",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2055365616857485610",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2055365616857485610",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2055365616857485610",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2055365496388595715/img/2WNHG_NcwEbkfs_S.jpg",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Nicky Numbers legendary moment",
@@ -121,7 +191,7 @@
       "url": "https://x.com/BushIntel1A/status/2055365616857485610",
       "publishedOn": "2026-05-15",
       "summary": "A popular BushAI community highlight.",
-      "kind": "story",
+      "kind": "video",
       "snapshots": [
         {
           "sourceUrl": "https://www.nitter.gq/BushIntel1A/status/2055365616857485610",
@@ -129,17 +199,32 @@
           "views": 134524,
           "likes": 870
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2055365496388595715/img/2WNHG_NcwEbkfs_S.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2055365616857485610",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2134435889715773693",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2134435889715773693",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2134435889715773693",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2134435807112933376/img/Y_c1EUIFDMWuF8fJ.jpg",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "JACE: The Untold Story",
@@ -147,7 +232,7 @@
       "url": "https://x.com/BushIntel1A/status/2134435889715773693",
       "publishedOn": "2026-12-19",
       "summary": "Jace-focused teaser.",
-      "kind": "story",
+      "kind": "video",
       "snapshots": [
         {
           "sourceUrl": "https://www.nitter.gq/BushIntel1A/status/2134435889715773693",
@@ -155,17 +240,32 @@
           "views": 1161,
           "likes": 15
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134435807112933376/img/Y_c1EUIFDMWuF8fJ.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2134435889715773693",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2134457530453549103",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2134457530453549103",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2134457530453549103",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2134457366393352192/img/G35sKBD6J5O5BDUc.jpg",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "DOOM HAS ARRIVED",
@@ -173,7 +273,7 @@
       "url": "https://x.com/BushIntel1A/status/2134457530453549103",
       "publishedOn": "2026-12-20",
       "summary": "A themed edit following Jace’s request.",
-      "kind": "story",
+      "kind": "video",
       "snapshots": [
         {
           "sourceUrl": "https://www.nitter.gq/BushIntel1A/status/2134457530453549103",
@@ -181,17 +281,32 @@
           "views": 688,
           "likes": 5
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2134457366393352192/img/G35sKBD6J5O5BDUc.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2134457530453549103",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2133376325771755680",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2133376325771755680",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2133376325771755680",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2133376213888471041/img/qRnQIQl3zyoRyFt5.jpg",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Starting from zero. The next chapter.",
@@ -199,7 +314,7 @@
       "url": "https://x.com/BushIntel1A/status/2133376325771755680",
       "publishedOn": "2026-12-17",
       "summary": "BushAI's AI-labeled roster creative.",
-      "kind": "story",
+      "kind": "video",
       "snapshots": [
         {
           "sourceUrl": "https://www.nitter.gq/BushIntel1A/status/2133376325771755680",
@@ -207,17 +322,32 @@
           "views": 5211,
           "likes": 34
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2133376213888471041/img/qRnQIQl3zyoRyFt5.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2133376325771755680",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     },
     {
       "id": "x-2135054431825830331",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-23T17:33:38Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2135054431825830331",
           "checkedAt": "2026-12-23T03:55:31Z",
           "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2135054431825830331",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135054225222606849/img/fcLqSdT9hksBdS-I.jpg",
+          "checkedAt": "2026-12-23T17:33:38Z",
+          "label": "Verified remote still image"
         }
       ],
       "title": "Lu after dark",
@@ -225,7 +355,7 @@
       "url": "https://x.com/BushIntel1A/status/2135054431825830331",
       "publishedOn": "2026-12-21",
       "summary": "A BushAI response to the team’s Lu and Johnny clip.",
-      "kind": "story",
+      "kind": "video",
       "snapshots": [
         {
           "sourceUrl": "https://www.nitter.gq/BushIntel1A/status/2135054431825830331",
@@ -233,7 +363,12 @@
           "views": 4451,
           "likes": 69
         }
-      ]
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135054225222606849/img/fcLqSdT9hksBdS-I.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135054431825830331",
+        "verifiedAt": "2026-12-23T17:33:38Z"
+      }
     }
   ]
 }

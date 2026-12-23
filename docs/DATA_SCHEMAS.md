@@ -50,6 +50,8 @@ Snapshot = {sourceUrl: URL, observedAt: Timestamp, views?: Count, likes?: Count,
 | `fun-facts.json` | `title:String, text:String, kind:"fact"\|"anniversary"\|"record", occurredOn:Date\|null, recordScope?:String` |
 | `projects.json` | `title:String, kind:"stats"\|"game"\|"directory", url:URL, summary?:String` |
 
+Clips, community posts and BushAI media may also contain `thumbnail?:Thumbnail`. Store a verified public still image or video poster that is matched to the exact post or clip identity, not an avatar, generic placeholder or guessed URL.
+
 Event and result records may also contain `location?:String`, `onlineStatus?:"online"|"in-person"|"hybrid"`, `bracketUrl?:URL`, and `broadcastUrl?:URL`. Include these fields only when supported by a source in the record. A general tournament directory or social profile is not necessarily a bracket or broadcast link.
 
 ```text
@@ -63,6 +65,7 @@ Metrics = {kills?: Count, deaths?: Count, assists?: Count, damage?: Count,
            kd?: Ratio, firstBloods?: Count, hillSeconds?: Count}
 Member = {playerId: ID, role: "player"|"substitute"|"coach"}
 Link = {label: String, url: URL}
+Thumbnail = {url: URL, sourceUrl: URL, verifiedAt: Timestamp, alt?: String}
 ```
 
 ## Cross-file and semantic validation
@@ -73,6 +76,7 @@ Link = {label: String, url: URL}
 - A played series score, where known, must agree with a win, loss or draw. A forfeit does not imply a played score. Allow incomplete results and historical rosters; date intervals cannot be reversed, and current rosters cannot have an end date. Members are unique per lineup. Do not infer a roster transition from a single match.
 - Require a known date for an anniversary and a documented comparison scope for a record. Only confirmed facts enter rotation. Never infer an anniversary date from its publication date alone.
 - Each snapshot has at least one observed metric and a source URL present in the parent sources. Deduplicate by item, normalized source URL and observation time. Merge disjoint metrics for the same observation and resolve conflicting values against the evidence. Omit abbreviated counts if the exact count cannot be verified. Display the measured metric and observation date. Allow lower later counts when actually observed. The snapshot time cannot be later than the recorded source check.
+- Thumbnails are optional remote still-image URLs; keep the original platform link as the destination. Verify both the association with the exact item and that the URL returns a usable image. Add the evidence page (`sourceUrl`) and the direct image URL to the parent sources with successful check timestamps. The thumbnail verification cannot be later than the direct image source check or the parent record. The evidence-page check may be older than the image verification; preserve its timestamp if the page is temporarily inaccessible. Include alt text only for visually verified content; otherwise leave it absent. Collect metadata only; do not download or rehost media or embed video; preserve a title/link fallback and source attribution when images are unavailable. A public image URL is not a grant of reuse rights.
 - Match social items by X status ID or Twitch clip slug, regardless of tracking parameters, X handle changes, or equivalent host aliases. Validate platform and URL host consistency. Keep stored canonical links free of tracking parameters. Enforce unique identities within each feed and collapse duplicate identities when feeds are combined.
 - For other records, match existing IDs or stable source identities such as FACEIT tournament IDs or OMiT match IDs. Store the identity in the relevant source URL when available. Shared schedule pages and similar names are insufficient to merge records. Add a second source to the existing record when evidence confirms both describe the same entity.
 - On timeout, removal, access restriction, or an unverified claim, retain existing verified records, metrics, sources and timestamps. Merge only newly verified fields and snapshots. Apply sourced corrections explicitly and retain unaffected evidence. If two sources disagree and the discrepancy cannot be resolved, retain the prior verified value and record the gap in the note. Report collection failures separately from public data. Never seed the site from prototype constants.
