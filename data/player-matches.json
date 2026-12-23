@@ -13,7 +13,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-12-22",
       "maps": [
         {
           "id": "map-1",
@@ -36,8 +36,22 @@
           }
         },
         {
+          "id": "map-3",
+          "number": 3,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
           "id": "map-4",
           "number": 4,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
+          "id": "map-5",
+          "number": 5,
           "name": null,
           "mode": null,
           "score": null
@@ -72,7 +86,7 @@
         }
       ],
       "status": "incomplete",
-      "verifiedAt": "2026-12-23T17:43:22Z",
+      "verifiedAt": "2026-12-23T19:30:50Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
@@ -96,9 +110,24 @@
           "url": "https://pbs.twimg.com/media/HaHlKVqWsAAiQIa.jpg",
           "checkedAt": "2026-12-23T17:43:22Z",
           "label": "Official Bush end-of-map scoreboard"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135232097963188730",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate announced OMiT matchup at 04:32 UTC on Dec. 22"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135260506042573122",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate confirmed elimination at 06:25 UTC on Dec. 22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=unwrye7uqQg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast part 2 (listing verified; playback unverified)"
         }
       ],
-      "note": "Verified individual statistics from the stated team and match; some optional metrics may be unavailable. Partial map-only coverage; no series total reported."
+      "note": "Official Bush scoreboards verify Capsidal’s individual stats for maps 1 and 2 only. Series loss 2–3, played overnight Dec. 21–22 Eastern; result confirmed Dec. 22. Names, modes, exact scores and individual metrics for maps 3–5 remain unavailable; no series total reported."
     },
     {
       "id": "capsidal-faceit-1-022804fe-4c90-40ee-9960-f94b46fa95c6",
@@ -112,7 +141,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-11-14",
       "maps": [
         {
           "id": "map-1",
@@ -142,10 +171,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-022804fe-4c90-40ee-9960-f94b46fa95c6/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%201/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 256; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-415e95a9-c0c1-4c17-970c-85a641add21d",
@@ -159,7 +198,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-11-21",
       "maps": [
         {
           "id": "map-1",
@@ -189,10 +228,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-415e95a9-c0c1-4c17-970c-85a641add21d/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 256; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-898091b8-488b-44b1-99c9-31deb259067f",
@@ -206,7 +255,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-11-21",
       "maps": [
         {
           "id": "map-1",
@@ -236,10 +285,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-898091b8-488b-44b1-99c9-31deb259067f/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 16; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-af434553-3597-440f-8ca6-c3b27591cb88",
@@ -253,7 +312,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-11-21",
       "maps": [
         {
           "id": "map-1",
@@ -283,10 +342,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-af434553-3597-440f-8ca6-c3b27591cb88/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 32; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-b0254654-1244-4c0c-9027-0003b79403c0",
@@ -300,7 +369,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-11-21",
       "maps": [
         {
           "id": "map-1",
@@ -330,10 +399,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-b0254654-1244-4c0c-9027-0003b79403c0/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 64; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-bc3f4158-4b46-4081-b8cb-c59bf2efdac4",
@@ -347,7 +426,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-11-21",
       "maps": [
         {
           "id": "map-1",
@@ -377,10 +456,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-bc3f4158-4b46-4081-b8cb-c59bf2efdac4/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 128; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-1e97e5b1-18df-452c-9d35-8f3ffa64cba9",
@@ -394,7 +483,7 @@
         "opponent": 1
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-12-05",
       "maps": [
         {
           "id": "map-1",
@@ -443,10 +532,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-1e97e5b1-18df-452c-9d35-8f3ffa64cba9/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 128; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-57d2a1f8-44fa-4f23-b07b-4ddfc866fbfb",
@@ -460,7 +559,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-12-05",
       "maps": [
         {
           "id": "map-1",
@@ -490,10 +589,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-57d2a1f8-44fa-4f23-b07b-4ddfc866fbfb/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 64; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-74049168-2f5a-465a-a444-f6f66cfb5cb6",
@@ -507,7 +616,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-12-05",
       "maps": [
         {
           "id": "map-1",
@@ -537,10 +646,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-74049168-2f5a-465a-a444-f6f66cfb5cb6/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Day 1, round of 256; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-0663ebd9-cb4b-458f-9160-52d560f7a2ae",
@@ -554,7 +673,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-12-12",
       "maps": [
         {
           "id": "map-1",
@@ -592,10 +711,20 @@
           "url": "https://www.youtube.com/watch?v=tc8IeMYB6Zk&t=21853s",
           "checkedAt": "2026-12-22T00:46:48Z",
           "label": "Bush Cup 4 replay, prior scoreboard verification"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%204/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained. Day 1, round of 16; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-6982d00e-4327-4170-bc15-35be23a3f8b5",
@@ -609,7 +738,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-12-12",
       "maps": [
         {
           "id": "map-1",
@@ -645,10 +774,20 @@
         {
           "url": "https://stats.omit.gg/matches/faceit/1-6982d00e-4327-4170-bc15-35be23a3f8b5/",
           "checkedAt": "2026-12-23T19:05:39Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%204/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained. Day 1, round of 128; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-8d43617a-3ea5-46d1-b5ef-e76a92f87c31",
@@ -662,7 +801,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-12-12",
       "maps": [
         {
           "id": "map-1",
@@ -700,10 +839,20 @@
           "url": "https://www.youtube.com/watch?v=tc8IeMYB6Zk&t=12126s",
           "checkedAt": "2026-12-22T00:46:48Z",
           "label": "Bush Cup 4 replay, prior scoreboard verification"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%204/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained. Day 1, round of 64; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-a6bd887a-09ba-42de-ab89-84b6b7f6fce2",
@@ -717,7 +866,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-12-12",
       "maps": [
         {
           "id": "map-1",
@@ -755,10 +904,20 @@
           "url": "https://www.youtube.com/watch?v=tc8IeMYB6Zk&t=16846s",
           "checkedAt": "2026-12-22T00:46:48Z",
           "label": "Bush Cup 4 replay, prior scoreboard verification"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%204/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained. Day 1, round of 32; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "capsidal-faceit-1-c958bb7c-e4c2-479a-8068-08ad79e026cd",
@@ -772,7 +931,7 @@
         "opponent": 0
       },
       "outcome": "win",
-      "playedOn": null,
+      "playedOn": "2026-12-12",
       "maps": [
         {
           "id": "map-1",
@@ -810,10 +969,20 @@
           "url": "https://www.youtube.com/watch?v=tc8IeMYB6Zk",
           "checkedAt": "2026-12-22T00:46:48Z",
           "label": "Bush Cup 4 replay, prior scoreboard verification"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%204/NA/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Event date and Day 1 single-elimination bracket"
+        },
+        {
+          "url": "https://stats.omit.gg/players/Capsidal/",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "MW4 Latest Matches tab; individual stats absent for this fixture"
         }
       ],
-      "verifiedAt": "2026-12-23T19:05:39Z",
-      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained."
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Verified Capsidal in OMiT match roster; individual player stats not published. Known replay-backed map scores retained. Day 1, round of 256; calendar date is the documented tournament day, not an exact match start time. Reopened the linked match roster and confirmed no individual scoreboard is published."
     },
     {
       "id": "cwadz-bush-5k-2026-omit-brooklyn",
@@ -8886,6 +9055,178 @@
       "verifiedAt": "2026-12-23T19:06:44Z",
       "status": "confirmed",
       "note": "Published OMiT series and map stats (individual assists not available in OMiT)."
+    },
+    {
+      "id": "capsidal-bush-5k-2026-gentle-mates-green",
+      "matchId": "bush-5k-2026-gentle-mates-green",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "capsidal",
+      "team": "Telluride Bush Gaming",
+      "opponent": "Gentle Mates Green",
+      "score": null,
+      "outcome": "win",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135087279244808502",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate announced first round vs Gentle Mates Green"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135116163109499377",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate announced winners round 2 vs Stallions after first round"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaFWlW7XUAEm-I6.jpg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official winners bracket and team identities"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Winners round 1; win confirmed by progression to Stallions in the winners bracket. Date is Eastern tournament day. Capsidal was on the announced Bush roster; appearance is roster-backed, not independently verified by an individual scoreboard for this series. Exact series score, map details and individual stats remain unavailable."
+    },
+    {
+      "id": "capsidal-bush-5k-2026-stallions",
+      "matchId": "bush-5k-2026-stallions",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "capsidal",
+      "team": "Telluride Bush Gaming",
+      "opponent": "Stallions",
+      "score": null,
+      "outcome": "loss",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135116163109499377",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate announced winners round 2 vs Stallions after first round"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135142075943485693",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate reported loss to Stallions and next match vs OMNiA"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaFWlW7XUAEm-I6.jpg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official winners bracket and team identities"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Winners round 2; teammate confirmed loss and move to the elimination bracket against OMNiA. Date is Eastern tournament day. Capsidal was on the announced Bush roster; appearance is roster-backed, not independently verified by an individual scoreboard for this series. Exact series score, map details and individual stats remain unavailable."
+    },
+    {
+      "id": "capsidal-bush-5k-2026-omnia",
+      "matchId": "bush-5k-2026-omnia",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "capsidal",
+      "team": "Telluride Bush Gaming",
+      "opponent": "OMNiA Gaming",
+      "score": null,
+      "outcome": "win",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135142075943485693",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate reported loss to Stallions and next match vs OMNiA"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135165324727374313",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate reported OMNiA win and next match versus PaulEhx’s team"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Elimination bracket; teammate confirmed win and next fixture against PaulEhx’s team. Date is Eastern tournament day. Capsidal was on the announced Bush roster; appearance is roster-backed, not independently verified by an individual scoreboard for this series. Exact series score, map details and individual stats remain unavailable."
+    },
+    {
+      "id": "capsidal-bush-5k-2026-tfel-ent",
+      "matchId": "bush-5k-2026-tfel-ent",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "capsidal",
+      "team": "Telluride Bush Gaming",
+      "opponent": "TFeL ENT",
+      "score": null,
+      "outcome": "win",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135165324727374313",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate reported OMNiA win and next match versus PaulEhx’s team"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135232097963188730",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate confirmed both elimination-bracket wins, next opponent OMiT"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaFWlW7XUAEm-I6.jpg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official winners bracket and team identities"
+        },
+        {
+          "url": "https://www.nitter.gq/FeLo",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "FeLo announced the TFeL ENT lineup: FeLo, Andi, PaulEhx, Peel"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Elimination bracket; teammate confirmed both elimination wins, including the series against PaulEhx’s TFeL ENT. Date is Eastern tournament day. Capsidal was on the announced Bush roster; appearance is roster-backed, not independently verified by an individual scoreboard for this series. Exact series score, map details and individual stats remain unavailable."
     }
   ]
 }
