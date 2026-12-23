@@ -50,6 +50,8 @@ Snapshot = {sourceUrl: URL, observedAt: Timestamp, views?: Count, likes?: Count,
 | `fun-facts.json` | `title:String, text:String, kind:"fact"\|"anniversary"\|"record", occurredOn:Date\|null, recordScope?:String` |
 | `projects.json` | `title:String, kind:"stats"\|"game"\|"directory", url:URL, summary?:String` |
 
+Event and result records may also contain `location?:String`, `onlineStatus?:"online"|"in-person"|"hybrid"`, `bracketUrl?:URL`, and `broadcastUrl?:URL`. Include these fields only when supported by a source in the record. A general tournament directory or social profile is not necessarily a bracket or broadcast link.
+
 ```text
 Score = {bush: Count, opponent: Count}
 Map = {id: ID, number: PositiveInteger, name: String|null, mode: String|null,

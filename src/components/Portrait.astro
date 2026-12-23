@@ -1,0 +1,12 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+
+const { id, name } = Astro.props;
+const extensions = ['webp', 'jpg', 'png'];
+const extension = extensions.find(ext => existsSync(join(process.cwd(), 'public', 'portraits', `${id}.${ext}`)));
+const portrait = extension ? `/portraits/${id}.${extension}` : '/portraits/default.jpeg';
+---
+<div class:list={['portrait', { 'portrait-fallback': !extension }]}>
+  <img src={portrait} alt={extension ? `Portrait of ${name}` : ''} loading="lazy" />
+</div>

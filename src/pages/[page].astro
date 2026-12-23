@@ -1,0 +1,70 @@
+---
+import ExternalLink from '../components/ExternalLink.astro';
+import SourceLinks from '../components/SourceLinks.astro';
+import EventCalendar from '../components/EventCalendar.astro';
+import RosterGroup from '../components/RosterGroup.astro';
+import Layout from '../layouts/Layout.astro';
+import {data,player,event,recent,snapshot} from '../data.js';
+export function getStaticPaths(){return ['events','roster','stats','media','community','history','projects'].map(page=>({params:{page}}))}
+const {page}=Astro.params;
+const titles={events:'Events & results',roster:'The roster',stats:'Player statistics',media:'BushAI media',community:'Community',history:'Bush history',projects:'Projects'};
+const socialIdentity = (item) => item.platform === 'x' ? item.url.match(/\/status\/(\d+)/)?.[1] : item.url.match(/\/clip\/([^/?]+)/)?.[1] || item.url.match(/clips\.twitch\.tv\/([^/?]+)/)?.[1];
+const unique = (items) => [...new Map(recent(items).map(item => [socialIdentity(item) || item.url, item])).values()];
+const clipIdentities = new Set(data.clips.map(socialIdentity).filter(Boolean));
+const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(url => ({
+  url,
+  rows: rows.filter(row => row.sourceUrl === url)
+}));
+---
+<Layout title={titles[page]}>
+  <div class="eyebrow" style="margin-top:28px">BushAI / {page}</div>
+  <h1>{titles[page]}<span class="accent">.</span></h1>
+  {page === 'events' && <>
+    <EventCalendar />
+    <section class="section"><h2>All events</h2>
+      {[...data.events].sort((a,b)=>(a.startDate||'9999').localeCompare(b.startDate||'9999')).map(e=><article class="item">
+        <ExternalLink class="title" href={e.sources[0].url}>{e.title} ↗</ExternalLink>
+        <p>{e.startDate}{e.endDate&&e.endDate!==e.startDate&&` – ${e.endDate}`}{e.startsAt&&e.timeZone&&` · ${new Intl.DateTimeFormat('en-US',{timeZone:e.timeZone,hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(new Date(e.startsAt))}`}{e.startDate&&' · '}{e.state} · Bush participation {e.bushParticipation}</p>
+        {e.note&&<p class="muted">{e.note}</p>}<small>Verified {e.verifiedAt.slice(0,10)}</small>
+      </article>)}
+    </section>
+    <section class="section"><h2>Results</h2>
+      {data.results.map(r=><article class="item"><strong>{event(r.eventId)?.title||r.eventId}{r.opponent&&` · ${r.opponent}`}</strong>
+        <p>{[r.outcome !== 'unknown' ? r.outcome : null, r.score ? `${r.score.bush}–${r.score.opponent}` : null, r.playedOn].filter(Boolean).join(' · ')}</p>
+        <SourceLinks sources={r.sources} />
+        {r.note&&<p class="muted">{r.note}</p>}
+      </article>)}
+    </section>
+  </>}
+  {page === 'roster' && data.rosters.map(r=><section class="section"><h2>{r.teamName} · {r.season}</h2>
+    <p>{r.state} · {r.status} · {r.startedOn||'Start unknown'} to {r.endedOn||'end unknown'} · <SourceLinks sources={r.sources} /></p>
+    {r.note&&<p class="muted">{r.note}</p>}
+    <RosterGroup title="Players" members={r.members.filter(m=>m.role==='player'||m.role==='substitute')} />
+    <RosterGroup title="Coaching staff" members={r.members.filter(m=>m.role==='coach')} />
+  </section>)}
+  {page === 'stats' && <><p class="muted">Available Bush player match and map statistics. Coverage varies by match. Missing values are unavailable.</p>
+    {data.results.filter(r=>r.playerStats.length).map(r=><section class="section"><h2>{event(r.eventId)?.title||r.eventId} · {r.opponent||'Opponent unavailable'}</h2>
+      <p class="muted">{r.note}</p>
+      {statsBySource(r.playerStats).map(group=><div class="stat-source-group">
+        <div class="table-wrap"><table><thead><tr><th>Player</th><th>Scope</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Damage</th></tr></thead>
+          <tbody>{group.rows.map(s=><tr><td><a href={'/players/'+s.playerId+'/'}>{player(s.playerId)?.handle||s.playerId}</a></td>
+            <td>{s.mapId?(r.maps.find(m=>m.id===s.mapId)?.name||s.mapId):'Series'}</td><td>{s.metrics.kills??'Unavailable'}</td><td>{s.metrics.deaths??'Unavailable'}</td><td>{s.metrics.kd??'Unavailable'}</td><td>{s.metrics.damage??'Unavailable'}</td></tr>)}</tbody>
+        </table></div>
+        <SourceLinks sources={[{url:group.url}]} />
+      </div>)}
+    </section>)}
+  </>}
+  {page === 'media' && <><div class="filters" role="group" aria-label="Filter media"><button data-filter="all" aria-pressed="true">All media</button><button data-filter="video" aria-pressed="false">Videos</button><button data-filter="story" aria-pressed="false">Stories</button></div>
+    <div class="grid">{unique(data.media).map(m=><article class="item media" data-kind={m.kind}><span class="tag">{m.kind} · {m.publishedOn||'Date unavailable'}</span>
+      <h3><ExternalLink class="title" href={m.url}>{m.title} ↗</ExternalLink></h3><p>{m.summary}</p>
+      {snapshot(m)?.views!=null&&<small>{snapshot(m).views.toLocaleString()} views · snapshot {snapshot(m).observedAt.slice(0,10)}</small>}
+    </article>)}</div><p id="filter-empty" hidden>No media in this category.</p>
+    <script is:inline>document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.media').forEach(x=>x.hidden=b.dataset.filter!=='all'&&x.dataset.kind!==b.dataset.filter);document.querySelector('#filter-empty').hidden=!!document.querySelector('.media:not([hidden])')}))</script>
+  </>}
+  {page === 'community' && <>{[['Clips',data.clips],['Posts',data.community.filter(item=>!clipIdentities.has(socialIdentity(item)))]].map(([title,items])=><section class="section"><h2>{title}</h2><div class="grid">
+    {unique(items).map(c=><article class="item"><span class="tag">{c.platform} · {c.publishedOn||'Date unavailable'}</span><h3><ExternalLink class="title" href={c.url}>{c.title} ↗</ExternalLink></h3><p>{c.summary}</p>
+      {snapshot(c)?.views!=null&&<small>{snapshot(c).views.toLocaleString()} views · snapshot {snapshot(c).observedAt.slice(0,10)}</small>}
+    </article>)}</div></section>)}</>}
+  {page === 'history' && data.facts.map(f=><article class="item"><span class="tag">{f.kind} {f.occurredOn&&`· ${f.occurredOn}`}</span><h3>{f.title}</h3><p>{f.text}</p>{f.recordScope&&<p class="muted">Scope: {f.recordScope}</p>}<SourceLinks sources={f.sources} /></article>)}
+  {page === 'projects' && <div class="grid">{data.projects.map(p=><article class="item"><span class="tag">{p.kind}</span><h3><ExternalLink class="title" href={p.url}>{p.title} ↗</ExternalLink></h3><p>{p.summary}</p></article>)}</div>}
+</Layout>

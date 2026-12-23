@@ -1,0 +1,33 @@
+---
+import { data } from '../data.js';
+const records = {
+  events: data.events,
+  results: data.results.map(({id,eventId,opponent,playedOn,outcome,score,status,note,sources,location,onlineStatus,bracketUrl,broadcastUrl}) => ({id,eventId,opponent,playedOn,outcome,score,status,note,sources,location,onlineStatus,bracketUrl,broadcastUrl}))
+};
+---
+<section class="section calendar-section" aria-labelledby="calendar-heading">
+  <div class="calendar-intro">
+    <div><span class="eyebrow">The Bush calendar</span><h2 id="calendar-heading">Schedule</h2></div>
+    <p class="muted">Times shown in Eastern Time. Dates without a time are shown as date-only entries.</p>
+  </div>
+  <div class="calendar-legend" aria-label="Event status">
+    <span class="legend-confirmed">Confirmed</span>
+    <span class="legend-unconfirmed">Bush participation unconfirmed</span>
+    <span class="legend-incomplete">Details incomplete</span>
+    <span class="legend-not-entered">Bush not entered</span>
+    <span class="legend-completed">Completed</span>
+    <span class="legend-cancelled">Cancelled</span>
+    <span class="legend-postponed">Postponed</span>
+  </div>
+  <div id="calendar" aria-label="Tournament and match calendar"></div>
+  <p id="calendar-error" class="muted" hidden>Calendar unavailable. The schedule and results are listed below.</p>
+  <noscript><p class="muted">Enable JavaScript for the interactive calendar. The schedule and results are listed below.</p></noscript>
+  <script id="calendar-data" type="application/json" set:html={JSON.stringify(records).replace(/</g, '\\u003c')}></script>
+  <dialog id="event-details" class="event-details" aria-labelledby="event-details-title">
+    <div class="details-heading"><div><span class="eyebrow">Event details</span><h2 id="event-details-title"></h2></div><button type="button" id="close-event" aria-label="Close event details">✕</button></div>
+    <div id="event-details-content"></div>
+  </dialog>
+</section>
+<script>
+  import '../scripts/calendar.js';
+</script>

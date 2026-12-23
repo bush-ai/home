@@ -1,0 +1,14 @@
+﻿import events from '../data/events.json';
+import results from '../data/results.json';
+import players from '../data/players.json';
+import rosters from '../data/rosters.json';
+import clips from '../data/clips.json';
+import community from '../data/community-posts.json';
+import media from '../data/bushai-media.json';
+import facts from '../data/fun-facts.json';
+import projects from '../data/projects.json';
+export const data={events:events.records,results:results.records,players:players.records,rosters:rosters.records,clips:clips.records,community:community.records,media:media.records,facts:facts.records,projects:projects.records};
+export const player=(id)=>data.players.find(p=>p.id===id);
+export const event=(id)=>data.events.find(e=>e.id===id);
+export const recent=(items)=>[...items].sort((a,b)=>(b.publishedOn||'').localeCompare(a.publishedOn||''));
+export const snapshot=(item)=>[...(item.snapshots||[])].sort((a,b)=>b.observedAt.localeCompare(a.observedAt))[0];

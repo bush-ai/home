@@ -1,0 +1,6 @@
+---
+import ExternalLink from './ExternalLink.astro';
+import { sourceLabel } from '../source-label.js';
+const { sources = [] } = Astro.props;
+---
+{sources.length > 0 && <span class="source-links"><span class="source-links-heading">Sources &amp; Links</span><span class="source-links-list">{sources.map(source => <ExternalLink href={source.url}>{sourceLabel(source.url, source.label)} ↗</ExternalLink>)}</span></span>}

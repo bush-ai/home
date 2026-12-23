@@ -1,0 +1,65 @@
+---
+import SourceLinks from './SourceLinks.astro';
+import { buildPlayerReport } from '../player-report.js';
+
+const { playerId, results } = Astro.props;
+const { axes, series } = buildPlayerReport(results, playerId);
+const complete = series.filter(({metrics}) => metrics.kills && metrics.deaths);
+const kills = complete.reduce((sum, item) => sum + item.metrics.kills.value, 0);
+const deaths = complete.reduce((sum, item) => sum + item.metrics.deaths.value, 0);
+const ratio = deaths > 0 ? (kills / deaths).toFixed(2) : null;
+const ratioSources = [...new Set(complete.flatMap(item => [item.metrics.kills.url, item.metrics.deaths.url]))].map(url => ({url}));
+const highlights = series.filter(item => item.metrics.kd).sort((a,b) => b.metrics.kd.value - a.metrics.kd.value).slice(0,3);
+const point = (index, amount) => {
+  const angle = -Math.PI / 2 + index * 2 * Math.PI / axes.length;
+  return [150 + Math.cos(angle) * 112 * amount, 150 + Math.sin(angle) * 112 * amount];
+};
+const polygon = amount => axes.map((_, index) => point(index, amount).join(',')).join(' ');
+const valuesPolygon = axes.map((axis, index) => point(index, axis.value / 100).join(',')).join(' ');
+---
+<section class="section player-report" aria-labelledby="report-title">
+  <div class="report-heading"><div><span class="eyebrow">Performance report</span><h2 id="report-title">Inside the numbers<span class="accent">.</span></h2></div>
+    {series.length>0 && <p class="muted">Based on {series.length} recorded {series.length===1?'series':'series'} with player statistics. Coverage is incomplete.</p>}
+  </div>
+  {series.length === 0 ? <p class="report-empty">No recorded series statistics are available for {Astro.props.name} yet.</p> : <>
+    <div class="report-summary">
+      <div><span class="report-label">Recorded series</span><strong>{series.length}</strong><small>With confirmed series statistics</small></div>
+      {ratio && <div><span class="report-label">Overall K/D</span><strong>{ratio}</strong><small>{kills.toLocaleString()} kills / {deaths.toLocaleString()} deaths · {complete.length} series</small></div>}
+      {highlights.length>0 && <div><span class="report-label">Best series K/D</span><strong>{highlights[0].metrics.kd.value.toFixed(2)}</strong><small>vs. {highlights[0].result.opponent || 'opponent not recorded'}</small><SourceLinks sources={[{url:highlights[0].metrics.kd.url}]} /></div>}
+    </div>
+    {ratio && <details class="report-sources"><summary>Overall K/D sources</summary><SourceLinks sources={ratioSources} /></details>}
+    {axes.length>=3 ? <div class="report-breakdown">
+      <div class="radar-panel">
+        <div class="report-panel-header"><span class="eyebrow">Bush lineup comparison</span><h3>Performance profile</h3></div>
+        <svg class="radar-chart" viewBox="-55 -30 410 360" role="img" aria-labelledby="radar-title radar-desc">
+          <title id="radar-title">Recorded performance relative to Bush teammates</title>
+          <desc id="radar-desc">Each axis is the average percentage of the highest recorded Bush value in the same series or map. Values and sample sizes follow the chart.</desc>
+          {[.25,.5,.75,1].map(level=><polygon class="radar-grid" points={polygon(level)} />)}
+          {axes.map((axis,index)=><line class="radar-spoke" x1="150" y1="150" x2={point(index,1)[0]} y2={point(index,1)[1]} />)}
+          <polygon class="radar-area" points={valuesPolygon} />
+          {axes.map((axis,index)=><circle class="radar-point" cx={point(index,axis.value/100)[0]} cy={point(index,axis.value/100)[1]} r="4" />)}
+          {axes.map((axis,index)=><text class="radar-label" x={point(index,1.27)[0]} y={point(index,1.27)[1]} text-anchor="middle" dominant-baseline="middle">{axis.label}</text>)}
+        </svg>
+        <p class="radar-caption">Each axis compares this player to the highest recorded Bush value in the same series or map. 100% means they matched or led the recorded lineup.</p>
+      </div>
+      <div class="report-axes">
+        <div class="report-panel-header"><span class="eyebrow">What the chart shows</span><h3>Recorded comparisons</h3></div>
+        {axes.map(axis=><div class="report-axis">
+          <div class="axis-heading"><strong>{axis.label}</strong><span>{axis.value}%</span></div>
+          <div class="axis-track" aria-hidden="true"><span style={`width:${axis.value}%`}></span></div>
+          <small>{axis.count} {axis.scope==='series' ? (axis.count===1?'series':'series') : (axis.count===1?'map':'maps')} · average relative to the highest recorded Bush value</small>
+          <details class="report-sources"><summary>Sources</summary><SourceLinks sources={axis.sources.map(url=>({url}))} /></details>
+        </div>)}
+      </div>
+    </div> : <p class="report-empty">Not enough comparable Bush lineup statistics are available for a performance profile.</p>}
+    {highlights.length>0 && <section class="report-highlights"><div class="section-heading"><span class="eyebrow">From the match archive</span><h3>Top recorded series</h3></div>
+      <p class="muted">Highest published series K/D among the matches with available statistics.</p>
+      <div class="highlight-grid">{highlights.map(item=><article class="highlight">
+        <span class="report-label">{item.result.opponent ? 'vs. '+item.result.opponent : 'Opponent not recorded'}</span>
+        <strong>{item.metrics.kd.value.toFixed(2)} <small>K/D</small></strong>
+        <p>{item.metrics.kills ? item.metrics.kills.value+' kills' : 'Kills unavailable'} · {item.metrics.deaths ? item.metrics.deaths.value+' deaths' : 'Deaths unavailable'}</p>
+        <SourceLinks sources={[...new Set([item.metrics.kd.url,item.metrics.kills?.url,item.metrics.deaths?.url].filter(Boolean))].map(url=>({url}))} />
+      </article>)}</div>
+    </section>}
+  </>}
+</section>
