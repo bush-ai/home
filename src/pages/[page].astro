@@ -49,21 +49,19 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
     <RosterGroup title="Coaching staff" members={r.members.filter(m=>m.role==='coach')} />
   </section>)}
   {page === 'roster' && !data.rosters.some(r=>r.state === 'current') && <p class="muted">No current roster is available.</p>}
-  {page === 'stats' && <><p class="muted">Explore available Bush player statistics by match. Open a match for series and map details; coverage varies and missing values are unavailable.</p>
-    {[...new Set(data.results.filter(r=>r.playerStats.length).map(seasonForResult))].map(season=><section class="stats-season"><h2>{season}</h2><div class="stats-list">
-    {data.results.filter(r=>r.playerStats.length && seasonForResult(r)===season).map(r=><details class="stats-match">
-      <summary><span><span class="tag">{r.playedOn || 'Date unavailable'}{r.score && ` - ${r.score.bush}-${r.score.opponent}`}</span><strong>{event(r.eventId)?.title||r.eventId} - {r.opponent||'Opponent unavailable'}</strong></span><span class="stats-action">View stats</span></summary>
-      <div class="stats-detail"><p class="muted">{r.note}</p>
-      {statsBySource(r.playerStats).map(group=><div class="stat-source-group">
-        <div class="table-wrap"><table><thead><tr><th>Player</th><th>Scope</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Damage</th></tr></thead>
-          <tbody>{group.rows.map(s=><tr><td><a href={sitePath('players/'+s.playerId+'/')}>{player(s.playerId)?.handle||s.playerId}</a></td>
-            <td>{s.mapId?(r.maps.find(m=>m.id===s.mapId)?.name||s.mapId):'Series'}</td><td>{s.metrics.kills??'Unavailable'}</td><td>{s.metrics.deaths??'Unavailable'}</td><td>{s.metrics.kd??'Unavailable'}</td><td>{s.metrics.damage??'Unavailable'}</td></tr>)}</tbody>
-        </table></div>
-        <SourceLinks sources={[{url:group.url}]} />
-      </div>)}</div>
-    </details>)}
-    </div></section>)}
-    {!data.results.some(r=>r.playerStats.length) && <p class="muted">No player match statistics are currently available.</p>}
+  {page === 'stats' && <><p class="muted">Browse each event once, then open it to explore individual match statistics.</p>
+    {[...new Set(data.results.filter(r=>r.playerStats.length).map(seasonForResult))].map(season=>{
+      const seasonResults=data.results.filter(r=>r.playerStats.length&&seasonForResult(r)===season);
+      const grouped=[...new Set(seasonResults.map(r=>r.eventId))].map(eventId=>({event:data.events.find(e=>e.id===eventId),results:seasonResults.filter(r=>r.eventId===eventId)}));
+      return <section class="stats-season"><h2>{season}</h2><div class="stats-list">
+        {grouped.map(({event:tournament,results})=><details class="stats-event"><summary><span><span class="tag">{results.length} {results.length===1?'match':'matches'}</span><strong>{tournament?.title||results[0].eventId}</strong></span><span class="stats-action">View matches</span></summary>
+          <div class="stats-event-matches">{results.map(r=><details class="stats-match"><summary><span><span class="tag">{r.playedOn||'Date unavailable'}{r.score&&` - ${r.score.bush}-${r.score.opponent}`}</span><strong>{r.opponent||'Opponent unavailable'}</strong></span><span class="stats-action">View stats</span></summary>
+            <div class="stats-detail"><p class="muted">{r.note}</p>{statsBySource(r.playerStats).map(group=><div class="stat-source-group"><div class="table-wrap"><table><thead><tr><th>Player</th><th>Scope</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Damage</th></tr></thead><tbody>{group.rows.map(s=><tr><td><a href={sitePath('players/'+s.playerId+'/')}>{player(s.playerId)?.handle||s.playerId}</a></td><td>{s.mapId?(r.maps.find(m=>m.id===s.mapId)?.name||s.mapId):'Series'}</td><td>{s.metrics.kills??'Unavailable'}</td><td>{s.metrics.deaths??'Unavailable'}</td><td>{s.metrics.kd??'Unavailable'}</td><td>{s.metrics.damage??'Unavailable'}</td></tr>)}</tbody></table></div><SourceLinks sources={[{url:group.url}]} /></div>)}</div>
+          </details>)}</div>
+        </details>)}
+      </div></section>;
+    })}
+    {!data.results.some(r=>r.playerStats.length)&&<p class="muted">No player match statistics are currently available.</p>}
   </>}
   {page === 'media' && <><div class="filters" role="group" aria-label="Filter media"><button data-filter="all" aria-pressed="true">All media</button><button data-filter="video" aria-pressed="false">Videos</button><button data-filter="story" aria-pressed="false">Stories</button></div>
     <ViewSwitch />

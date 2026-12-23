@@ -164,3 +164,9 @@ html[data-view="list"] .roster-people .person-role { align-self:start; }
 .view-switch svg { display:block; width:18px; height:18px; }
 
 .view-switch { padding:0; margin:0 0 8px; }
+
+.stats-event { border-bottom:1px solid var(--line); }
+.stats-event-matches { padding-left:clamp(12px,3vw,32px); border-top:1px solid var(--line); }
+.stats-event-matches .stats-match:last-child { border-bottom:0; }
+.stats-event > summary strong { font-size:21px; }
+.stats-event .stats-action { font-size:12px; }
