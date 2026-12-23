@@ -235,6 +235,60 @@
       "timeZone": null,
       "state": "completed",
       "bushParticipation": "confirmed"
+    },
+    {
+      "id": "bo7-2026-na-cup-3",
+      "title": "BO7 NA Challengers Cup 3 (2026 season)",
+      "region": "NA",
+      "startDate": "2025-12-20",
+      "endDate": "2025-12-21",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:40:17Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        },
+        {
+          "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2026/Cup/3/North_America",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        }
+      ],
+      "note": "Historical Black Ops 7 season. Telluride Bush Gaming finished 1st. Four published Bush series with Capsidal data; not MW4."
+    },
+    {
+      "id": "bo7-2026-atlanta-open",
+      "title": "BO7 Challengers Atlanta Open, Major 3 (2026 season)",
+      "region": "NA",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-17",
+      "startsAt": null,
+      "timeZone": "America/New_York",
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:40:17Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Major%203%20-%20Atlanta%20Open/",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        },
+        {
+          "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2026/Open/Atlanta",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_IhZGjtf4FE",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        }
+      ],
+      "note": "Historical Black Ops 7 season. Telluride Bush Gaming won the Challengers Atlanta Open. Eleven published Bush series with Capsidal data; not MW4.",
+      "location": "Atlanta, Georgia, USA",
+      "onlineStatus": "in-person"
     }
   ]
 }

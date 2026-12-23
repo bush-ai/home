@@ -9,7 +9,7 @@
         "Capsidal_"
       ],
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:56:10Z",
+      "verifiedAt": "2026-12-23T17:43:22Z",
       "sources": [
         {
           "url": "https://www.sotwe.com/stoolgametime",
@@ -25,7 +25,31 @@
         },
         {
           "url": "https://stats.omit.gg/players/Capsidal/",
-          "checkedAt": "2026-12-23T03:56:10Z"
+          "checkedAt": "2026-12-23T17:36:31Z"
+        },
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T17:40:17Z",
+          "label": "Historical BO7 Bush result and roster"
+        },
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Major%203%20-%20Atlanta%20Open/",
+          "checkedAt": "2026-12-23T17:40:17Z",
+          "label": "Historical BO7 Bush result and roster"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%204/NA/",
+          "checkedAt": "2026-12-23T17:36:31Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaHh21VWIAARMSe.jpg",
+          "checkedAt": "2026-12-23T17:43:22Z",
+          "label": "Official Bush $5K map scoreboard"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaHlKVqWsAAiQIa.jpg",
+          "checkedAt": "2026-12-23T17:43:22Z",
+          "label": "Official Bush $5K map scoreboard"
         }
       ],
       "links": [
@@ -37,7 +61,9 @@
           "label": "OMiT stats",
           "url": "https://stats.omit.gg/players/Capsidal/"
         }
-      ]
+      ],
+      "bio": "Capsidal won BO7 NA Challengers Cup 3 and the 2026 Atlanta Open with Bush. Historical Black Ops 7 series are available separately from his verified MW4 maps at the Bush $5K Cup; no complete MW4 series statistics have been verified yet.",
+      "note": "Historical Black Ops 7 stats are sourced to separate BO7 events. Five MW4 Cup 4 Bush appearances are verified, but individual Cup 4 stats are unavailable. Two MW4 $5K Cup map scoreboards are verified; full series totals are unavailable."
     },
     {
       "id": "cwadz",
@@ -558,6 +584,78 @@
         {
           "label": "OMiT player stats",
           "url": "https://stats.omit.gg/players/Veilleux/"
+        }
+      ]
+    },
+    {
+      "id": "abe",
+      "handle": "Abe",
+      "aliases": [],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:42:15Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/players/Abe/",
+          "checkedAt": "2026-12-23T17:42:15Z"
+        },
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Major%203%20-%20Atlanta%20Open/",
+          "checkedAt": "2026-12-23T17:42:15Z"
+        }
+      ],
+      "bio": "Historical Bush player from the Black Ops 7 Atlanta Open championship lineup. Recorded series here are from that BO7 event, not current MW4.",
+      "links": [
+        {
+          "label": "OMiT BO7 stats",
+          "url": "https://stats.omit.gg/bo7/players/Abe/"
+        }
+      ]
+    },
+    {
+      "id": "cammy",
+      "handle": "Cammy",
+      "aliases": [],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:42:15Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/players/Cammy/",
+          "checkedAt": "2026-12-23T17:42:15Z"
+        },
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Major%203%20-%20Atlanta%20Open/",
+          "checkedAt": "2026-12-23T17:42:15Z"
+        }
+      ],
+      "bio": "Historical Bush player from the Black Ops 7 Atlanta Open championship lineup. Recorded series here are from that BO7 event, not current MW4.",
+      "links": [
+        {
+          "label": "OMiT BO7 stats",
+          "url": "https://stats.omit.gg/bo7/players/Cammy/"
+        }
+      ]
+    },
+    {
+      "id": "prolute",
+      "handle": "Prolute",
+      "aliases": [],
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:42:15Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/players/Prolute/",
+          "checkedAt": "2026-12-23T17:42:15Z"
+        },
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Major%203%20-%20Atlanta%20Open/",
+          "checkedAt": "2026-12-23T17:42:15Z"
+        }
+      ],
+      "bio": "Historical Bush player from the Black Ops 7 Atlanta Open championship lineup. Recorded series here are from that BO7 event, not current MW4.",
+      "links": [
+        {
+          "label": "OMiT BO7 stats",
+          "url": "https://stats.omit.gg/bo7/players/Prolute/"
         }
       ]
     }
