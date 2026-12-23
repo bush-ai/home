@@ -170,3 +170,27 @@ html[data-view="list"] .roster-people .person-role { align-self:start; }
 .stats-event-matches .stats-match:last-child { border-bottom:0; }
 .stats-event > summary strong { font-size:21px; }
 .stats-event .stats-action { font-size:12px; }
+
+.stats-dashboard { --stats-surface:var(--panel); }
+.stats-filters { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
+.stats-filters button { border-color:var(--line); color:var(--muted); padding:8px 13px; font-size:12px; }
+.stats-filters button[aria-pressed="true"] { color:var(--bg); background:var(--pink); border-color:var(--pink); }
+.stats-player-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin:28px 0 40px; }
+.stats-player-card { min-width:0; padding:20px; background:var(--stats-surface); border-top:2px solid var(--pink); }
+.stats-player-card>strong { display:block; margin:12px 0 18px; font-size:clamp(32px,4vw,48px); line-height:1; font-variant-numeric:tabular-nums; }
+.stats-player-card>strong small { font-size:13px; letter-spacing:0; }
+.stats-metrics { display:grid; gap:12px; }
+.stats-metrics>span { display:grid; grid-template-columns:1fr auto; gap:2px 8px; color:var(--muted); font-size:12px; border-top:1px solid var(--line); padding-top:9px; }
+.stats-metrics b { color:var(--text); font-size:15px; }
+.stats-metrics small { grid-column:1/-1; font-size:10px; }
+#player-comparison th button { border:0; padding:0; color:inherit; font-weight:700; }
+.stats-tournaments { border-top:1px solid var(--line); }
+.stats-tournament { border-bottom:1px solid var(--line); }
+.stats-tournament>summary { display:flex; justify-content:space-between; gap:18px; align-items:center; padding:18px 0; cursor:pointer; }
+.stats-tournament>summary strong { display:block; margin-top:5px; font-size:20px; }
+.stats-tournament-body { padding:4px 0 20px 24px; border-top:1px solid var(--line); }
+.stats-tournament-body>.stats-match { margin-left:16px; }
+.stats-archive { margin:36px 0; padding:18px; border:1px solid var(--line); }
+.stats-archive summary { cursor:pointer; color:var(--cyan); font-weight:700; }
+@media(max-width:900px) { .stats-player-cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:520px) { .stats-player-cards { grid-template-columns:1fr 1fr; gap:8px; } .stats-player-card { padding:12px; } .stats-tournament-body { padding-left:8px; } }
