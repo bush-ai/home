@@ -17,12 +17,8 @@ if (calendarElement && dataElement) {
     const title = document.querySelector('#event-details-title');
     let opener;
 
-    const statusOf = event => {
-      if (event.state === 'cancelled' || event.state === 'completed' || event.state === 'postponed') return event.state;
-      if (event.bushParticipation === 'not-entered') return 'not entered';
-      if (event.bushParticipation === 'unconfirmed') return 'unconfirmed';
-      return event.status === 'confirmed' ? 'confirmed' : 'details incomplete';
-    };
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    const statusOf = event => event.state === 'completed' ? 'completed' : 'upcoming';
     const nextDate = date => {
       const next = new Date(date + 'T00:00:00Z');
       next.setUTCDate(next.getUTCDate() + 1);
@@ -113,7 +109,7 @@ if (calendarElement && dataElement) {
     document.querySelector('#close-event').addEventListener('click', () => dialog.close());
     dialog.addEventListener('close', () => opener?.focus());
 
-    const items = events.filter(event => event.startDate).map(event => {
+    const items = events.filter(event => event.startDate && (event.state === 'completed' || (event.state === 'scheduled' && (event.endDate || event.startDate) >= today))).map(event => {
       const multiDay = event.endDate && event.endDate !== event.startDate;
       const allDay = !event.startsAt || multiDay;
       const state = statusOf(event);
@@ -175,6 +171,7 @@ if (calendarElement && dataElement) {
     calendar.render();
   } catch (error) {
     console.error('Unable to initialize calendar:', error);
+    calendarElement.hidden = true;
     document.querySelector('#calendar-error').hidden = false;
   }
 }

@@ -64,3 +64,13 @@
   .fc .fc-toolbar-title { font-size:24px; }
   .fc .fc-list-event-time { white-space:normal; }
 }
+
+/* FullCalendar supplies its own event text colors; use the active theme for every view. */
+.fc .fc-daygrid-event .calendar-event-label,
+.fc .fc-list-event .calendar-event-label { color: var(--text); }
+html[data-theme="light"] .fc .fc-daygrid-event { background: #eee6d7; }
+html[data-theme="light"] .fc .fc-button-primary:not(:disabled).fc-button-active { color: #fff; }
+
+.legend-upcoming::before { background:var(--pink); color:var(--pink); }
+.fc .fc-daygrid-event.calendar-upcoming { border-left-color:var(--pink); }
+.fc .calendar-upcoming .fc-list-event-dot { border-color:var(--pink); }

@@ -12,3 +12,6 @@ export const player=(id)=>data.players.find(p=>p.id===id);
 export const event=(id)=>data.events.find(e=>e.id===id);
 export const recent=(items)=>[...items].sort((a,b)=>(b.publishedOn||'').localeCompare(a.publishedOn||''));
 export const snapshot=(item)=>[...(item.snapshots||[])].sort((a,b)=>b.observedAt.localeCompare(a.observedAt))[0];
+
+// Explicit event IDs prevent historical and current game statistics from being combined.
+export const seasonForResult = result => result.eventId.startsWith('bo7-2026-') ? 'BO7 - 2026 season (historical)' : (result.eventId.startsWith('mw4-') || result.eventId === 'bush-5k-cup-2026') ? 'MW4 - current season' : 'Season not specified';

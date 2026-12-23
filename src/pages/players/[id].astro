@@ -4,9 +4,10 @@ import SourceLinks from '../../components/SourceLinks.astro';
 import Layout from '../../layouts/Layout.astro';
 import Portrait from '../../components/Portrait.astro';
 import PlayerReport from '../../components/PlayerReport.astro';
-import {data} from '../../data.js';
+import {data,seasonForResult} from '../../data.js';
 export function getStaticPaths(){return data.players.map(player=>({params:{id:player.id},props:{player}}))}
 const {player}=Astro.props;
+const reportGroups = [...new Set(data.results.filter(r => r.playerStats.some(s => s.playerId === player.id)).map(seasonForResult))].map(label => ({label, results: data.results.filter(r => seasonForResult(r) === label)}));
 const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='current').flatMap(roster=>roster.members.filter(member=>member.playerId===player.id).map(member=>member.role)))];
 ---
 <Layout title={player.handle}>
@@ -17,5 +18,5 @@ const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='cur
   <p>{player.links.map(l=><> <ExternalLink href={l.url}>{l.label} ↗</ExternalLink> </>)}</p>
   <p><SourceLinks sources={player.sources} /> · Verified {player.verifiedAt.slice(0,10)}</p>
   </div></div>
-  <PlayerReport playerId={player.id} name={player.handle} results={data.results} />
+  {reportGroups.length ? reportGroups.map(group => <PlayerReport playerId={player.id} name={player.handle} results={group.results} season={group.label} />) : <PlayerReport playerId={player.id} name={player.handle} results={[]} />}
 </Layout>

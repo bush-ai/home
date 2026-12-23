@@ -1,0 +1,13 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import ExternalLink from './ExternalLink.astro';
+import ContentIcon from './ContentIcon.astro';
+const { project } = Astro.props;
+const hasImage = existsSync(join(process.cwd(), 'public', 'project-thumbnails', `${project.id}.webp`));
+const category = project.kind === 'game' ? 'Game' : project.kind === 'stats' ? 'Stats project' : 'Project';
+---
+<ExternalLink class="thumbnail-link project-thumbnail" href={project.url} aria-label={`Visit ${project.title}`}>
+  <span class="thumbnail-fallback" aria-hidden="true"><ContentIcon type={project.kind} /></span>
+  {hasImage && <img src={`/project-thumbnails/${project.id}.webp`} alt="" loading="lazy" onerror="this.hidden = true" />}
+</ExternalLink>
