@@ -24,7 +24,7 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
 ---
 <Layout title={titles[page]}>
   <div class="eyebrow" style="margin-top:28px">BushAI / {page}</div>
-  <h1>{titles[page]}<span class="accent">.</span></h1>
+  <h1>{titles[page]}</h1>
   {page === 'events' && <>
     <EventCalendar />
     <section class="section"><h2>All events</h2>

@@ -19,7 +19,7 @@ const polygon = amount => axes.map((_, index) => point(index, amount).join(','))
 const valuesPolygon = axes.map((axis, index) => point(index, axis.value / 100).join(',')).join(' ');
 ---
 <section class="section player-report" aria-labelledby={reportId}>
-  <div class="report-heading"><div><span class="eyebrow">{season || 'Performance report'}</span><h2 id={reportId}>Inside the numbers<span class="accent">.</span></h2></div>
+  <div class="report-heading"><div><span class="eyebrow">{season || 'Performance report'}</span><h2 id={reportId}>Inside the numbers</h2></div>
     {series.length>0 && <p class="muted">Based on {series.length} recorded {series.length===1?'series':'series'} with player statistics. Coverage is incomplete.</p>}
   </div>
   {series.length === 0 ? <p class="report-empty">No recorded Bush series statistics are available for {Astro.props.name} yet.</p> : <>
