@@ -175,6 +175,7 @@ html[data-view="list"] .roster-people .person-role { align-self:start; }
 .stats-filters { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0; }
 .stats-filters button { border-color:var(--line); color:var(--muted); padding:8px 13px; font-size:12px; }
 .stats-filters button[aria-pressed="true"] { color:var(--bg); background:var(--pink); border-color:var(--pink); }
+.stats-selection { color:var(--text); font-size:14px; font-weight:700; margin-top:24px; }
 .stats-player-cards { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin:28px 0 40px; }
 .stats-player-card { min-width:0; padding:20px; background:var(--stats-surface); border-top:2px solid var(--pink); }
 .stats-player-card>strong { display:block; margin:12px 0 18px; font-size:clamp(32px,4vw,48px); line-height:1; font-variant-numeric:tabular-nums; }
