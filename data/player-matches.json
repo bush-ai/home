@@ -86,7 +86,7 @@
         }
       ],
       "status": "incomplete",
-      "verifiedAt": "2026-12-23T19:30:50Z",
+      "verifiedAt": "2026-12-24T03:25:00Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
@@ -125,9 +125,14 @@
           "url": "https://www.youtube.com/watch?v=unwrye7uqQg",
           "checkedAt": "2026-12-23T19:30:50Z",
           "label": "Official tournament broadcast part 2 (listing verified; playback unverified)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-24T03:25:00Z",
+          "label": "Graff match replay (match listing verified; playback did not load; no new scoreboard metrics)"
         }
       ],
-      "note": "Official Bush scoreboards verify Capsidal’s individual stats for maps 1 and 2 only. Series loss 2–3, played overnight Dec. 21–22 Eastern; result confirmed Dec. 22. Names, modes, exact scores and individual metrics for maps 3–5 remain unavailable; no series total reported."
+      "note": "Official Bush scoreboards verify individual statistics for maps 1 and 2 only. Series loss 2–3, played overnight Dec. 21–22 Eastern; result confirmed Dec. 22. Maps 3–5 occurred but their names, modes, exact scores and individual metrics remain unavailable; no series total reported."
     },
     {
       "id": "capsidal-faceit-1-022804fe-4c90-40ee-9960-f94b46fa95c6",
@@ -996,7 +1001,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-12-22",
       "maps": [
         {
           "id": "map-1",
@@ -1019,8 +1024,22 @@
           }
         },
         {
+          "id": "map-3",
+          "number": 3,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
           "id": "map-4",
           "number": 4,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
+          "id": "map-5",
+          "number": 5,
           "name": null,
           "mode": null,
           "score": null
@@ -1055,7 +1074,7 @@
         }
       ],
       "status": "incomplete",
-      "verifiedAt": "2026-12-23T17:43:22Z",
+      "verifiedAt": "2026-12-24T03:25:00Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
@@ -1079,9 +1098,34 @@
           "url": "https://pbs.twimg.com/media/HaHlKVqWsAAiQIa.jpg",
           "checkedAt": "2026-12-23T17:43:22Z",
           "label": "Official Bush end-of-map scoreboard"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135232097963188730",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate announced OMiT matchup at 04:32 UTC on Dec. 22"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135260506042573122",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate confirmed elimination at 06:25 UTC on Dec. 22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=unwrye7uqQg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast part 2 (listing verified; playback unverified)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-24T03:25:00Z",
+          "label": "Graff match replay (match listing verified; playback did not load; no new scoreboard metrics)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-24T03:25:00Z",
+          "label": "Graff match replay (match listing verified; playback did not load; no new scoreboard metrics)"
         }
       ],
-      "note": "Verified individual statistics from the stated team and match; some optional metrics may be unavailable. Partial map-only coverage; no series total reported."
+      "note": "Official Bush scoreboards verify individual statistics for maps 1 and 2 only. Series loss 2–3, played overnight Dec. 21–22 Eastern; result confirmed Dec. 22. Maps 3–5 occurred but their names, modes, exact scores and individual metrics remain unavailable; no series total reported."
     },
     {
       "id": "cwadz-faceit-1-08aff8f5-bc8c-4995-b067-87a7d9971001",
@@ -3172,7 +3216,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-12-22",
       "maps": [
         {
           "id": "map-1",
@@ -3195,8 +3239,22 @@
           }
         },
         {
+          "id": "map-3",
+          "number": 3,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
           "id": "map-4",
           "number": 4,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
+          "id": "map-5",
+          "number": 5,
           "name": null,
           "mode": null,
           "score": null
@@ -3231,7 +3289,7 @@
         }
       ],
       "status": "incomplete",
-      "verifiedAt": "2026-12-23T17:43:22Z",
+      "verifiedAt": "2026-12-24T03:25:00Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
@@ -3255,9 +3313,34 @@
           "url": "https://pbs.twimg.com/media/HaHlKVqWsAAiQIa.jpg",
           "checkedAt": "2026-12-23T17:43:22Z",
           "label": "Official Bush end-of-map scoreboard"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135232097963188730",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate announced OMiT matchup at 04:32 UTC on Dec. 22"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135260506042573122",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate confirmed elimination at 06:25 UTC on Dec. 22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=unwrye7uqQg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast part 2 (listing verified; playback unverified)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-24T03:25:00Z",
+          "label": "Graff match replay (match listing verified; playback did not load; no new scoreboard metrics)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-24T03:25:00Z",
+          "label": "Graff match replay (match listing verified; playback did not load; no new scoreboard metrics)"
         }
       ],
-      "note": "Verified individual statistics from the stated team and match; some optional metrics may be unavailable. Partial map-only coverage; no series total reported."
+      "note": "Official Bush scoreboards verify individual statistics for maps 1 and 2 only. Series loss 2–3, played overnight Dec. 21–22 Eastern; result confirmed Dec. 22. Maps 3–5 occurred but their names, modes, exact scores and individual metrics remain unavailable; no series total reported."
     },
     {
       "id": "ojohnny-faceit-1-1cf0b924-4d75-4c7a-a4ea-764e5c5d5707",
@@ -6011,7 +6094,7 @@
         "opponent": 3
       },
       "outcome": "loss",
-      "playedOn": null,
+      "playedOn": "2026-12-22",
       "maps": [
         {
           "id": "map-1",
@@ -6034,8 +6117,22 @@
           }
         },
         {
+          "id": "map-3",
+          "number": 3,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
           "id": "map-4",
           "number": 4,
+          "name": null,
+          "mode": null,
+          "score": null
+        },
+        {
+          "id": "map-5",
+          "number": 5,
           "name": null,
           "mode": null,
           "score": null
@@ -6070,7 +6167,7 @@
         }
       ],
       "status": "incomplete",
-      "verifiedAt": "2026-12-23T17:43:22Z",
+      "verifiedAt": "2026-12-24T03:25:00Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
@@ -6094,9 +6191,34 @@
           "url": "https://pbs.twimg.com/media/HaHlKVqWsAAiQIa.jpg",
           "checkedAt": "2026-12-23T17:43:22Z",
           "label": "Official Bush end-of-map scoreboard"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135232097963188730",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate announced OMiT matchup at 04:32 UTC on Dec. 22"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135260506042573122",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Teammate confirmed elimination at 06:25 UTC on Dec. 22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=unwrye7uqQg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast part 2 (listing verified; playback unverified)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-24T03:25:00Z",
+          "label": "Graff match replay (match listing verified; playback did not load; no new scoreboard metrics)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-24T03:25:00Z",
+          "label": "Graff match replay (match listing verified; playback did not load; no new scoreboard metrics)"
         }
       ],
-      "note": "Verified individual statistics from the stated team and match; some optional metrics may be unavailable. Partial map-only coverage; no series total reported."
+      "note": "Official Bush scoreboards verify individual statistics for maps 1 and 2 only. Series loss 2–3, played overnight Dec. 21–22 Eastern; result confirmed Dec. 22. Maps 3–5 occurred but their names, modes, exact scores and individual metrics remain unavailable; no series total reported."
     },
     {
       "id": "wrecks-faceit-1-16f44ade-3a55-466e-a68e-c503e0cd7958",
@@ -9227,6 +9349,178 @@
       ],
       "verifiedAt": "2026-12-23T19:30:50Z",
       "note": "Elimination bracket; teammate confirmed both elimination wins, including the series against PaulEhx’s TFeL ENT. Date is Eastern tournament day. Capsidal was on the announced Bush roster; appearance is roster-backed, not independently verified by an individual scoreboard for this series. Exact series score, map details and individual stats remain unavailable."
+    },
+    {
+      "id": "ojohnny-bush-5k-2026-gentle-mates-green",
+      "matchId": "bush-5k-2026-gentle-mates-green",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "ojohnny",
+      "team": "Telluride Bush Gaming",
+      "opponent": "Gentle Mates Green",
+      "score": null,
+      "outcome": "win",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135087279244808502",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny announced first round vs Gentle Mates Green"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135116163109499377",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny announced winners round 2 vs Stallions after first round"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaFWlW7XUAEm-I6.jpg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official winners bracket and team identities"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Winners round 1; win confirmed by progression to Stallions in the winners bracket. Date is Eastern tournament day. oJohnny was on the announced Bush roster and personally reported this fixture; an individual scoreboard was not available. Exact series score, map details and individual stats remain unavailable."
+    },
+    {
+      "id": "ojohnny-bush-5k-2026-stallions",
+      "matchId": "bush-5k-2026-stallions",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "ojohnny",
+      "team": "Telluride Bush Gaming",
+      "opponent": "Stallions",
+      "score": null,
+      "outcome": "loss",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135116163109499377",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny announced winners round 2 vs Stallions after first round"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135142075943485693",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny reported loss to Stallions and next match vs OMNiA"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaFWlW7XUAEm-I6.jpg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official winners bracket and team identities"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Winners round 2; teammate confirmed loss and move to the elimination bracket against OMNiA. Date is Eastern tournament day. oJohnny was on the announced Bush roster and personally reported this fixture; an individual scoreboard was not available. Exact series score, map details and individual stats remain unavailable."
+    },
+    {
+      "id": "ojohnny-bush-5k-2026-omnia",
+      "matchId": "bush-5k-2026-omnia",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "ojohnny",
+      "team": "Telluride Bush Gaming",
+      "opponent": "OMNiA Gaming",
+      "score": null,
+      "outcome": "win",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135142075943485693",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny reported loss to Stallions and next match vs OMNiA"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135165324727374313",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny reported OMNiA win and next match versus PaulEhx’s team"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Elimination bracket; teammate confirmed win and next fixture against PaulEhx’s team. Date is Eastern tournament day. oJohnny was on the announced Bush roster and personally reported this fixture; an individual scoreboard was not available. Exact series score, map details and individual stats remain unavailable."
+    },
+    {
+      "id": "ojohnny-bush-5k-2026-tfel-ent",
+      "matchId": "bush-5k-2026-tfel-ent",
+      "eventId": "bush-5k-cup-2026",
+      "playerId": "ojohnny",
+      "team": "Telluride Bush Gaming",
+      "opponent": "TFeL ENT",
+      "score": null,
+      "outcome": "win",
+      "playedOn": "2026-12-21",
+      "maps": [],
+      "statRows": [],
+      "status": "incomplete",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z",
+          "label": "Official Dec. 16 roster announcement: Capsidal, cWadz, Wrecks, oJohnny"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135165324727374313",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny reported OMNiA win and next match versus PaulEhx’s team"
+        },
+        {
+          "url": "https://xitter.gq/oJohnnyGian/status/2135232097963188730",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "oJohnny confirmed both elimination-bracket wins, next opponent OMiT"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaFWlW7XUAEm-I6.jpg",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official winners bracket and team identities"
+        },
+        {
+          "url": "https://www.nitter.gq/FeLo",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "FeLo announced the TFeL ENT lineup: FeLo, Andi, PaulEhx, Peel"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-23T19:30:50Z",
+          "label": "Official tournament broadcast listing; playback not readable"
+        }
+      ],
+      "verifiedAt": "2026-12-23T19:30:50Z",
+      "note": "Elimination bracket; teammate confirmed both elimination wins, including the series against PaulEhx’s TFeL ENT. Date is Eastern tournament day. oJohnny was on the announced Bush roster and personally reported this fixture; an individual scoreboard was not available. Exact series score, map details and individual stats remain unavailable."
     }
   ]
 }
