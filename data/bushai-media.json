@@ -2,6 +2,99 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2136185040895664289",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-25T01:03:03Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2136185040895664289",
+          "checkedAt": "2026-12-25T01:03:03Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://teapawt.org/BushIntel1A/status/2136185040895664289",
+          "checkedAt": "2026-12-25T01:03:03Z",
+          "label": "Public post mirror"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2136184591845040128/img/OVrBztc4oE8r-Onp.jpg",
+          "checkedAt": "2026-12-25T01:03:03Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "Burn This Shit Down",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2136185040895664289",
+      "publishedOn": "2026-12-24",
+      "summary": "BushAI’s cinematic Jace edit, shared on December 24.",
+      "kind": "video",
+      "snapshots": [
+        {
+          "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2136185040895664289",
+          "observedAt": "2026-12-25T01:03:03Z",
+          "views": 585,
+          "likes": 8,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136184591845040128/img/OVrBztc4oE8r-Onp.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2136185040895664289",
+        "verifiedAt": "2026-12-25T01:03:03Z",
+        "alt": "Thumbnail from the Jace edit"
+      }
+    },
+    {
+      "id": "x-2135851431223603345",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-25T01:03:22Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
+          "checkedAt": "2026-12-25T01:03:09Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://teapawt.org/BushIntel1A/status/2135851431223603345",
+          "checkedAt": "2026-12-25T01:03:09Z",
+          "label": "Public post mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135855235071389963",
+          "checkedAt": "2026-12-25T01:03:22Z",
+          "label": "Official Bush reply to the site launch"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaQRVHuXMAASGJC.jpg?name=orig",
+          "checkedAt": "2026-12-25T01:03:09Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "The Bush has a new home",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2135851431223603345",
+      "publishedOn": "2026-12-23",
+      "summary": "BushAI launches its independent fan website with match results, statistics, media and games. The official Bush account reposted and replied to the announcement.",
+      "kind": "story",
+      "snapshots": [
+        {
+          "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
+          "observedAt": "2026-12-25T01:03:09Z",
+          "views": 24008,
+          "likes": 53,
+          "reposts": 2,
+          "replies": 5
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HaQRVHuXMAASGJC.jpg?name=orig",
+        "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
+        "verifiedAt": "2026-12-25T01:03:09Z",
+        "alt": "Screenshot of the BushAI homepage"
+      }
+    },
+    {
       "id": "x-2134862725540970759",
       "status": "confirmed",
       "verifiedAt": "2026-12-23T19:38:16Z",

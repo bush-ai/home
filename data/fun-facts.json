@@ -134,15 +134,30 @@
     {
       "id": "bush-5k-2026-cap-one-point",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:55:31Z",
+      "verifiedAt": "2026-12-25T01:03:32Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/tBushGaming/status/2135189223938625821",
           "checkedAt": "2026-12-23T03:55:31Z"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "checkedAt": "2026-12-25T01:03:12Z",
+          "label": "Official Bush identifies the opponent"
+        },
+        {
+          "url": "https://api.fxtwitter.com/FeLo/status/2135098140529418647",
+          "checkedAt": "2026-12-25T01:03:30Z",
+          "label": "FeLo confirms TFeL ENT lineup"
+        },
+        {
+          "url": "https://api.fxtwitter.com/FeLo/status/2135163504491741443",
+          "checkedAt": "2026-12-25T01:03:32Z",
+          "label": "FeLo confirms Bush matchup"
         }
       ],
       "title": "One point and a three-piece",
-      "text": "In the 2026 Bush $5K Cup, Capsidal's three-piece helped Bush take a Hardpoint 250–249 and force Game 5.",
+      "text": "In the 2026 Bush $5K Cup, Capsidal's three-piece helped Bush take a Hardpoint 250–249 against FeLo's TFeL ENT and force Game 5.",
       "kind": "fact",
       "occurredOn": null
     },
