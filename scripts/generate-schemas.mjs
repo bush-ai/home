@@ -20,6 +20,6 @@ const definitions={
  'community-posts':[{title:text,platform:choice('x','youtube','reddit'),url,author:text,publishedOn:nullable(date),summary:text,snapshots:array(snapshot)},['title','platform','url','author','publishedOn','snapshots']],
  'bushai-media':[{title:text,kind:choice('video','story'),platform:choice('x'),url,publishedOn:nullable(date),summary:text,snapshots:array(snapshot)},['title','kind','platform','url','publishedOn','snapshots']],
  'fun-facts':[{title:text,text,kind:choice('fact','anniversary','record'),occurredOn:nullable(date),recordScope:text},['title','text','kind','occurredOn']],
- 'projects':[{title:text,kind:choice('stats','game','directory'),url,summary:text},['title','kind','url']]
+ 'projects':[{title:text,kind:choice('stats','game','directory'),url,summary:text,description:text},['title','kind','url']]
 };
 for(const [name,[fields,required]] of Object.entries(definitions)){const record=object({...common,...fields,...(['clips','community-posts','bushai-media'].includes(name)?{thumbnail}:{})},['id','status','verifiedAt','sources',...required]);record.allOf=[{if:{properties:{status:{const:'incomplete'}}},then:{required:['note']}}];const schema={$schema:'https://json-schema.org/draft/2020-12/schema',title:name,...object({schemaVersion:{const:1},records:array(record)})};fs.writeFileSync(`schemas/${name}.schema.json`,JSON.stringify(schema,null,2)+'\n')}

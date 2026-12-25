@@ -48,7 +48,7 @@ Snapshot = {sourceUrl: URL, observedAt: Timestamp, views?: Count, likes?: Count,
 | `community-posts.json` | `title:String, platform:"x"\|"youtube"\|"reddit", url:URL, author:String, publishedOn:Date\|null, summary?:String, snapshots:[Snapshot]` |
 | `bushai-media.json` | `title:String, kind:"video"\|"story", platform:"x", url:URL, publishedOn:Date\|null, summary?:String, snapshots:[Snapshot]` |
 | `fun-facts.json` | `title:String, text:String, kind:"fact"\|"anniversary"\|"record", occurredOn:Date\|null, recordScope?:String` |
-| `projects.json` | `title:String, kind:"stats"\|"game"\|"directory", url:URL, summary?:String` |
+| `projects.json` | `title:String, kind:"stats"\|"game"\|"directory", url:URL, summary?:String, description?:String` |
 | `player-matches.json` | Player match history across teams, with match and event IDs, player, team, opponent, score, outcome, maps, stat rows and sources. See `schemas/player-matches.schema.json` for the full contract. |
 
 Clips, community posts and BushAI media may also contain `thumbnail?:Thumbnail`. Store a verified public still image or video poster that is matched to the exact post or clip identity, not an avatar, generic placeholder or guessed URL.

@@ -24,7 +24,7 @@ const category = project.kind === 'game' ? 'Game' : project.kind === 'stats' ? '
       <div>
         <div class="eyebrow">BushAI / {category}</div>
         <h1>{project.title}</h1>
-        {project.summary && <p class="project-description">{project.summary}</p>}
+        {(project.description || project.summary) && <p class="project-description">{project.description || project.summary}</p>}
         <ExternalLink class="button" href={project.url}>{project.kind === 'game' ? 'Play game' : 'Launch project'} &nearr;</ExternalLink>
         <p class="muted project-launch-note">Opens the project in a new tab.</p>
       </div>

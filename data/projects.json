@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "jace-santa-game",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-25T04:14:12Z",
+      "sources": [
+        {
+          "url": "https://bush-ai.github.io/jace-santa-game/",
+          "checkedAt": "2026-12-25T04:14:12Z",
+          "label": "Published game"
+        }
+      ],
+      "title": "Jace Saves Christmas",
+      "kind": "game",
+      "url": "https://bush-ai.github.io/jace-santa-game/",
+      "summary": "Santa's out, Jace is in, and Christmas Eve just got a little more interesting. Guide the sleigh and deliver presents before the holiday goes off the rails.",
+      "description": "Santa's out of commission, Christmas Eve is slipping away, and Jace is the only one left to make the deliveries. There's just one problem: he'd already started celebrating. Help Jace guide the sleigh, dodge obstacles, and land presents down chimneys before his holiday cheer makes flying a little too interesting. How many deliveries can you make before Christmas goes off the rails?"
+    },
+    {
       "id": "mw4-player-report-v1",
       "status": "confirmed",
       "verifiedAt": "2026-12-23T05:53:27Z",
