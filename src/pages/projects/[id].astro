@@ -1,0 +1,34 @@
+---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import Layout from '../../layouts/Layout.astro';
+import ProjectThumbnail from '../../components/ProjectThumbnail.astro';
+import ExternalLink from '../../components/ExternalLink.astro';
+import { sitePath } from '../../base.js';
+import { data } from '../../data.js';
+
+export function getStaticPaths() {
+  return data.projects.filter(project => new URL(project.url).hostname !== 'github.com')
+    .map(project => ({ params: { id: project.id }, props: { project } }));
+}
+const { project } = Astro.props;
+const canonical = new URL(sitePath(`projects/${project.id}/`), 'https://tbushai.com').href;
+const thumbnail = `project-thumbnails/${project.id}.webp`;
+const image = new URL(sitePath(existsSync(join(process.cwd(), 'public', thumbnail)) ? thumbnail : 'banner.png'), 'https://tbushai.com').href;
+const category = project.kind === 'game' ? 'Game' : project.kind === 'stats' ? 'Stats project' : 'Project';
+---
+<Layout title={project.title} description={project.summary || `Explore ${project.title} on BushAI.`} canonical={canonical} image={image}>
+  <div class="project-detail">
+    <a class="project-back" href={sitePath('projects/')}>? All projects</a>
+    <div class="project-detail-grid">
+      <div>
+        <div class="eyebrow">BushAI / {category}</div>
+        <h1>{project.title}</h1>
+        {project.summary && <p class="project-description">{project.summary}</p>}
+        <ExternalLink class="button" href={project.url}>{project.kind === 'game' ? 'Play game' : 'Launch project'} ?</ExternalLink>
+        <p class="muted project-launch-note">Opens the project in a new tab.</p>
+      </div>
+      <ProjectThumbnail project={project} />
+    </div>
+  </div>
+</Layout>
