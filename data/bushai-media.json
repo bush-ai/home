@@ -4,11 +4,11 @@
     {
       "id": "x-2136185040895664289",
       "status": "confirmed",
-      "verifiedAt": "2026-12-25T01:03:03Z",
+      "verifiedAt": "2026-12-25T05:10:39Z",
       "sources": [
         {
           "url": "https://api.fxtwitter.com/BushIntel1A/status/2136185040895664289",
-          "checkedAt": "2026-12-25T01:03:03Z",
+          "checkedAt": "2026-12-25T05:10:39Z",
           "label": "Exact post metadata and engagement snapshot"
         },
         {
@@ -36,6 +36,14 @@
           "likes": 8,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2136185040895664289",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 654,
+          "likes": 11,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -48,11 +56,11 @@
     {
       "id": "x-2135851431223603345",
       "status": "confirmed",
-      "verifiedAt": "2026-12-25T01:03:22Z",
+      "verifiedAt": "2026-12-25T05:10:39Z",
       "sources": [
         {
           "url": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
-          "checkedAt": "2026-12-25T01:03:09Z",
+          "checkedAt": "2026-12-25T05:10:39Z",
           "label": "Exact post metadata and engagement snapshot"
         },
         {
@@ -82,6 +90,14 @@
           "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
           "observedAt": "2026-12-25T01:03:09Z",
           "views": 24008,
+          "likes": 53,
+          "reposts": 2,
+          "replies": 5
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 24281,
           "likes": 53,
           "reposts": 2,
           "replies": 5
@@ -583,7 +599,7 @@
     {
       "id": "x-2135502730512810137",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-25T05:10:39Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2135502730512810137",
@@ -594,14 +610,24 @@
           "url": "https://pbs.twimg.com/media/HaLUac0W0AAyRHR.jpg",
           "checkedAt": "2026-12-23T19:44:16Z",
           "label": "Still image/poster from this post's media metadata; returned HTTP 200 image"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2135502730512810137",
+          "checkedAt": "2026-12-25T05:10:39Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://api.fxtwitter.com/Methodz/status/2135489117928804756",
+          "checkedAt": "2026-12-25T05:10:39Z",
+          "label": "Methodz’s hotel-room story"
         }
       ],
-      "title": "BushAI image reply (2026-12-22)",
+      "title": "Jace's Last Supper",
       "kind": "story",
       "platform": "x",
       "url": "https://x.com/BushIntel1A/status/2135502730512810137",
       "publishedOn": "2026-12-22",
-      "summary": "Reply to @Methodz. Includes attached media.",
+      "summary": "BushAI’s Last Supper-inspired image of Jace dining in bed, in reply to Methodz’s hotel-room story.",
       "snapshots": [
         {
           "sourceUrl": "https://x.com/BushIntel1A/status/2135502730512810137",
@@ -610,12 +636,21 @@
           "likes": 29,
           "reposts": 2,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/BushIntel1A/status/2135502730512810137",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 19806,
+          "likes": 29,
+          "reposts": 2,
+          "replies": 0
         }
       ],
       "thumbnail": {
         "url": "https://pbs.twimg.com/media/HaLUac0W0AAyRHR.jpg",
         "sourceUrl": "https://x.com/BushIntel1A/status/2135502730512810137",
-        "verifiedAt": "2026-12-23T19:44:16Z"
+        "verifiedAt": "2026-12-23T19:44:16Z",
+        "alt": "Last Supper-inspired artwork with Jace dining on a bed to the right."
       }
     },
     {

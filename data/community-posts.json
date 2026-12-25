@@ -2,13 +2,46 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2135489117928804756",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-25T05:10:39Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/Methodz/status/2135489117928804756",
+          "checkedAt": "2026-12-25T05:10:39Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://teapawt.org/tBushGaming/reposts",
+          "checkedAt": "2026-12-25T05:10:39Z",
+          "label": "Bush Gaming’s public repost feed"
+        }
+      ],
+      "title": "Methodz shares Jace’s hotel-room routine",
+      "platform": "x",
+      "url": "https://x.com/Methodz/status/2135489117928804756",
+      "publishedOn": "2026-12-22",
+      "summary": "Methodz recounted Jace’s two-bed hotel setup: one for meals, one for sleep. The official Bush account reposted the story, which inspired a BushAI image.",
+      "author": "Methodz",
+      "snapshots": [
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Methodz/status/2135489117928804756",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 75590,
+          "likes": 1197,
+          "reposts": 8,
+          "replies": 27
+        }
+      ]
+    },
+    {
       "id": "x-2135904416603529675",
       "status": "confirmed",
-      "verifiedAt": "2026-12-25T01:03:17Z",
+      "verifiedAt": "2026-12-25T05:10:39Z",
       "sources": [
         {
           "url": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
-          "checkedAt": "2026-12-25T01:03:17Z",
+          "checkedAt": "2026-12-25T05:10:39Z",
           "label": "Exact post metadata and engagement snapshot"
         },
         {
@@ -28,6 +61,14 @@
           "sourceUrl": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
           "observedAt": "2026-12-25T01:03:17Z",
           "views": 5908,
+          "likes": 76,
+          "reposts": 3,
+          "replies": 4
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 5996,
           "likes": 76,
           "reposts": 3,
           "replies": 4
@@ -80,11 +121,11 @@
     {
       "id": "x-2135830700087759095",
       "status": "confirmed",
-      "verifiedAt": "2026-12-25T01:03:32Z",
+      "verifiedAt": "2026-12-25T05:10:39Z",
       "sources": [
         {
           "url": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
-          "checkedAt": "2026-12-25T01:03:12Z",
+          "checkedAt": "2026-12-25T05:10:39Z",
           "label": "Exact post metadata and engagement snapshot"
         },
         {
@@ -120,6 +161,14 @@
           "observedAt": "2026-12-25T01:03:12Z",
           "views": 15161,
           "likes": 173,
+          "reposts": 4,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 15614,
+          "likes": 177,
           "reposts": 4,
           "replies": 2
         }
