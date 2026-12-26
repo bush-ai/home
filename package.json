@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "npm run validate && astro build",
     "preview": "astro preview",
-    "validate": "node scripts/validate.mjs"
+    "validate": "node scripts/validate.mjs",
+    "refresh:omit": "python scripts/refresh-omit.py"
   },
   "repository": {
     "type": "git",

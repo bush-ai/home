@@ -3,9 +3,9 @@ import { sitePath } from '../base.js';
 import ExternalLink from '../components/ExternalLink.astro';
 import EventCalendar from '../components/EventCalendar.astro';
 import Thumbnail from '../components/Thumbnail.astro';
-import ProjectThumbnail from '../components/ProjectThumbnail.astro';
 import Portrait from '../components/Portrait.astro';
 import Layout from '../layouts/Layout.astro';
+import FeaturedCarousel from '../components/FeaturedCarousel.astro';
 import { data, event, player, recent } from '../data.js';
 
 const today = new Date().toISOString().slice(0, 10);
@@ -16,13 +16,13 @@ const result = data.results.filter(r => r.score && (r.playedOn || event(r.eventI
   return date(b).localeCompare(date(a));
 })[0];
 const lineup = data.rosters.filter(r => r.state === 'current').flatMap(r => r.members.filter(m => m.role === 'player').map(m => m.playerId));
-const featured = data.projects.find(p => p.id === 'jace-santa-game' && p.status === 'confirmed');
 const dateLabel = date => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(date));
 ---
 <Layout title="Home">
   <div class="home-intro">
     <div><span class="eyebrow">Call of Duty Challengers</span><h1>THE BUSH</h1><p class="home-deck">Independent coverage of Bush esports.</p></div>
   </div>
+  <FeaturedCarousel nextEvent={next} />
   <div class="hub-strip">
     <article class="card">
       <span class="eyebrow">Upcoming event</span>
@@ -45,6 +45,5 @@ const dateLabel = date => new Intl.DateTimeFormat('en-US', { month: 'short', day
       <div class="hub-roster">{[...new Set(lineup)].map(id => <a href={sitePath(`players/${id}/`)}><Portrait id={id} name={player(id).handle} /><strong>{player(id).handle}</strong></a>)}</div>
     </section>
   </div>
-  {featured && <section class="section hub-feature"><ProjectThumbnail project={featured} /><div><span class="eyebrow">Featured from BushAI</span><h2>{featured.title}</h2><p>{featured.summary}</p><ExternalLink class="button" href={featured.url}>Play game</ExternalLink> <a href={sitePath('projects/#arcade')}>Bush Arcade</a></div></section>}
   <div id="schedule"><EventCalendar /></div>
 </Layout>

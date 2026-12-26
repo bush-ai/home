@@ -5,11 +5,13 @@ import Layout from '../../layouts/Layout.astro';
 import Portrait from '../../components/Portrait.astro';
 import PlayerReport from '../../components/PlayerReport.astro';
 import PlayerMatchHistory from '../../components/PlayerMatchHistory.astro';
-import {data,seasonForResult} from '../../data.js';
+import {data} from '../../data.js';
 export function getStaticPaths(){return data.players.map(player=>({params:{id:player.id},props:{player}}))}
 const {player}=Astro.props;
-const ownMatches = data.playerMatches.filter(match => match.playerId === player.id);
-const reportResults = data.results.filter(result => seasonForResult(result) === 'MW4 - current season').map(result => ({...result, playerStats: [...result.playerStats]}));
+const cupIds = ['mw4-na-cup-1', 'mw4-na-cup-2', 'mw4-na-cup-3', 'mw4-na-cup-4'];
+const ownMatches = data.playerMatches.filter(match => match.playerId === player.id && cupIds.includes(match.eventId));
+const bush5kMatches = data.playerMatches.filter(match => match.playerId === player.id && match.eventId === 'bush-5k-cup-2026');
+const reportResults = data.results.filter(result => cupIds.includes(result.eventId)).map(result => ({...result, playerStats: [...result.playerStats]}));
 for (const match of ownMatches) {
   let result = match.team.startsWith('Telluride Bush') ? reportResults.find(item => item.id.toLowerCase() === match.matchId.toLowerCase()) : undefined;
   if (!result) {
@@ -25,6 +27,17 @@ for (const match of ownMatches) {
 }
 
 const hasSeries = reportResults.some(result => result.playerStats.some(row => row.playerId === player.id && row.mapId === null && row.status === 'confirmed'));
+const bushMaps = new Map();
+for (const match of bush5kMatches) {
+  for (const row of match.statRows.filter(row => row.mapId && row.status === 'confirmed')) {
+    const key = `${match.matchId}/${row.mapId}`;
+    if (!bushMaps.has(key)) bushMaps.set(key, {});
+    Object.assign(bushMaps.get(key), row.metrics);
+  }
+}
+const bushKdMaps = [...bushMaps.values()].filter(row => row.kills != null && row.deaths != null);
+const bushKills = bushKdMaps.reduce((total, row) => total + row.kills, 0);
+const bushDeaths = bushKdMaps.reduce((total, row) => total + row.deaths, 0);
 
 const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='current').flatMap(roster=>roster.members.filter(member=>member.playerId===player.id).map(member=>member.role)))];
 ---
@@ -36,6 +49,27 @@ const currentRoles = [...new Set(data.rosters.filter(roster=>roster.state==='cur
   <p>{player.links.map(l=><> <ExternalLink href={l.url}>{l.label} ↗</ExternalLink> </>)}</p>
   <p><SourceLinks sources={player.sources} /> · Verified {player.verifiedAt.slice(0,10)}</p>
   </div></div>
-  {hasSeries && <PlayerReport playerId={player.id} name={player.handle} results={reportResults} season="MW4 - current season" />}
-  <PlayerMatchHistory matches={ownMatches} />
+  {bush5kMatches.length > 0 && <div class="stats-filters section" role="group" aria-label="Filter player statistics by event" data-profile-filters hidden><button type="button" data-profile-filter="cups" aria-pressed="true">Cups 1-4</button><button type="button" data-profile-filter="bush" aria-pressed="false">Bush $5K</button></div>}
+  <div data-profile-scope="cups">
+    {hasSeries && <PlayerReport playerId={player.id} name={player.handle} results={reportResults} season="MW4 Challengers Cups 1-4" />}
+    <PlayerMatchHistory matches={ownMatches} />
+  </div>
+  {bush5kMatches.length > 0 && <div data-profile-scope="bush">
+    <section class="section"><span class="eyebrow">Bush $5K</span><h2>Recorded statistics</h2><p>{bush5kMatches.length} matches played · {bush5kMatches.filter(match => match.statRows.some(row => row.status === 'confirmed')).length} with statistics</p><p><strong>{bushDeaths ? (bushKills / bushDeaths).toFixed(2) : 'Unavailable'} K/D</strong> · {bushKdMaps.length} verified maps</p>{bushKdMaps.length > 0 && <p class="muted">Limited data from published scoreboard images.</p>}</section>
+    <PlayerMatchHistory matches={bush5kMatches} />
+  </div>}
+  <script is:inline>
+    const filters = document.querySelector('[data-profile-filters]');
+    if (filters) {
+      const buttons = filters.querySelectorAll('[data-profile-filter]');
+      const sections = document.querySelectorAll('[data-profile-scope]');
+      function selectProfileScope(scope) {
+        buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.profileFilter === scope)));
+        sections.forEach(section => section.hidden = section.dataset.profileScope !== scope);
+      }
+      filters.hidden = false;
+      buttons.forEach(button => button.addEventListener('click', () => selectProfileScope(button.dataset.profileFilter)));
+      selectProfileScope('cups');
+    }
+  </script>
 </Layout>

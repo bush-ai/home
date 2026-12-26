@@ -3,6 +3,19 @@ import SourceLinks from './SourceLinks.astro';
 import { event } from '../data.js';
 const { matches } = Astro.props;
 const sorted = [...matches].sort((a,b) => (b.playedOn || event(b.eventId)?.startDate || '').localeCompare(a.playedOn || event(a.eventId)?.startDate || ''));
+const mergedRows = match => {
+  const scopes = new Map();
+  for (const row of match.statRows) {
+    const key = row.mapId || 'series';
+    if (!scopes.has(key)) scopes.set(key, { mapId: row.mapId, metrics: {}, sources: [] });
+    const scope = scopes.get(key);
+    for (const [metric, value] of Object.entries(row.metrics)) {
+      if (scope.metrics[metric] == null) scope.metrics[metric] = value;
+    }
+    if (!scope.sources.some(source => source.url === row.sourceUrl)) scope.sources.push({ url: row.sourceUrl });
+  }
+  return [...scopes.values()];
+};
 ---
 {sorted.length > 0 && <section class="section" aria-labelledby="history-heading">
   <span class="eyebrow">MW4 match history</span><h2 id="history-heading">Matches across teams</h2>
@@ -10,6 +23,6 @@ const sorted = [...matches].sort((a,b) => (b.playedOn || event(b.eventId)?.start
   <div class="stats-list">{sorted.map(match => <details class="stats-match"><summary><span><span class="tag">{event(match.eventId)?.title || match.eventId}{match.playedOn && ` - ${match.playedOn}`}</span><strong>{match.team} vs. {match.opponent || 'Opponent unavailable'}</strong></span><span class="stats-action">Details</span></summary>
     <div class="stats-detail"><p>Result: {match.outcome === 'unknown' ? 'Unavailable' : match.outcome}{match.score && ` (${match.score.team}-${match.score.opponent})`}</p>
     {match.note && <p class="muted">{match.note}</p>}
-    {match.statRows.length ? <div class="table-wrap"><table><thead><tr><th>Scope</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Damage</th><th>Source</th></tr></thead><tbody>{match.statRows.map(row => <tr><td>{row.mapId ? (match.maps.find(map=>map.id===row.mapId)?.name || row.mapId) : 'Series'}</td><td>{row.metrics.kills ?? 'Unavailable'}</td><td>{row.metrics.deaths ?? 'Unavailable'}</td><td>{row.metrics.kd ?? 'Unavailable'}</td><td>{row.metrics.damage ?? 'Unavailable'}</td><td><SourceLinks sources={[{url:row.sourceUrl}]} /></td></tr>)}</tbody></table></div> : <p class="muted">Individual statistics are unavailable for this match.</p>}
+    {match.statRows.length ? <div class="table-wrap"><table><thead><tr><th>Scope</th><th>Kills</th><th>Deaths</th><th>K/D</th><th>Damage</th><th>Source</th></tr></thead><tbody>{mergedRows(match).map(row => <tr><td>{row.mapId ? (match.maps.find(map=>map.id===row.mapId)?.name || row.mapId) : 'Series'}</td><td>{row.metrics.kills ?? 'Unavailable'}</td><td>{row.metrics.deaths ?? 'Unavailable'}</td><td>{row.metrics.kd ?? 'Unavailable'}</td><td>{row.metrics.damage ?? 'Unavailable'}</td><td><SourceLinks sources={row.sources} /></td></tr>)}</tbody></table></div> : <p class="muted">Individual statistics are unavailable for this match.</p>}
     <SourceLinks sources={match.sources} /></div></details>)}</div>
 </section>}

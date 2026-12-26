@@ -1,0 +1,56 @@
+---
+import { assetPath } from '../asset-path.js';
+import { sitePath } from '../base.js';
+import { data } from '../data.js';
+
+const { nextEvent } = Astro.props;
+const project = data.projects.find(item => item.id === 'jace-santa-game' && item.status === 'confirmed');
+const mediaIds = ['x-2136185040895664289', 'x-2135851431223603345'];
+const media = mediaIds.map(id => data.media.find(item => item.id === id && item.status === 'confirmed'));
+const story = data.community.find(item => item.id === 'x-2135904416603529675' && item.status === 'confirmed');
+const slides = [
+  media[0] && { label: 'Featured video', title: media[0].title, summary: media[0].summary, href: media[0].url, action: 'View post', image: media[0].thumbnail?.url },
+  project && { label: 'Bush Arcade', title: project.title, summary: project.summary, href: project.url, action: 'Play game', image: assetPath('project-thumbnails/jace-santa-game.webp') },
+  media[1] && { label: 'From BushAI', title: media[1].title, summary: media[1].summary, href: media[1].url, action: 'View post', image: media[1].thumbnail?.url },
+  story && { label: 'Community', title: story.title, summary: story.summary, href: story.url, action: 'Read post', image: story.thumbnail?.url },
+  nextEvent && { label: 'Upcoming event', title: nextEvent.title, summary: `${nextEvent.startDate}${nextEvent.endDate && nextEvent.endDate !== nextEvent.startDate ? ` – ${nextEvent.endDate}` : ''} · Bush participation ${nextEvent.bushParticipation}`, href: sitePath('events/'), action: 'View schedule' }
+].filter(Boolean);
+---
+{slides.length > 0 && <section class="featured-carousel" aria-label="Featured stories" aria-roledescription="carousel" data-carousel>
+  <div class="featured-slides" aria-live="polite">
+    {slides.map((slide, index) => <article class:list={['featured-slide', { 'featured-slide-art': slide.image }]} aria-roledescription="slide" aria-label={`${index + 1} of ${slides.length}`} data-slide>
+      {slide.image && <div class="featured-image"><img src={slide.image} alt="" loading={index === 0 ? 'eager' : 'lazy'} onerror="this.parentElement.hidden=true" /></div>}
+      <div class="featured-copy"><span class="eyebrow">{slide.label}</span><h2>{slide.title}</h2>{slide.summary && <p>{slide.summary}</p>}<a class="button" href={slide.href}>{slide.action}</a></div>
+    </article>)}
+  </div>
+  {slides.length > 1 && <div class="featured-controls" hidden data-controls>
+    <button type="button" data-previous aria-label="Previous featured item">&#8592;</button>
+    <div class="featured-indicators" role="group" aria-label="Choose a featured item">
+      {slides.map(slide => <button type="button" data-indicator aria-label={`Show ${slide.title}`} aria-pressed="false"><span></span></button>)}
+    </div>
+    <button type="button" data-next aria-label="Next featured item">&#8594;</button>
+  </div>}
+</section>}
+<script>
+  const carousel = document.querySelector('[data-carousel]');
+  if (carousel) {
+    const slides = [...carousel.querySelectorAll('[data-slide]')];
+    const controls = carousel.querySelector('[data-controls]');
+    if (slides.length > 1 && controls) {
+      const previous = controls.querySelector('[data-previous]');
+      const next = controls.querySelector('[data-next]');
+      const indicators = [...controls.querySelectorAll('[data-indicator]')];
+      let index = 0;
+      const show = () => {
+        slides.forEach((slide, i) => { slide.hidden = i !== index; });
+        indicators.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
+      };
+      previous.addEventListener('click', () => { index = (index + slides.length - 1) % slides.length; show(); });
+      next.addEventListener('click', () => { index = (index + 1) % slides.length; show(); });
+      indicators.forEach((button, i) => button.addEventListener('click', () => { index = i; show(); }));
+      show();
+      carousel.setAttribute('data-ready', '');
+      controls.hidden = false;
+    }
+  }
+</script>

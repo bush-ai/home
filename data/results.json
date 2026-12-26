@@ -5,11 +5,11 @@
       "id": "mw4-175",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed. Map-level kills, deaths, K/D, damage and published mode-specific metrics available; individual assists unavailable.",
-      "verifiedAt": "2026-12-23T03:58:27Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-175/",
-          "checkedAt": "2026-12-23T03:58:27Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         }
       ],
       "eventId": "mw4-na-cup-3",
@@ -81,11 +81,12 @@
             "kills": 65,
             "deaths": 85,
             "kd": 0.76,
-            "damage": 9760
+            "damage": 9760,
+            "assists": 42
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -94,11 +95,12 @@
             "kills": 81,
             "deaths": 81,
             "kd": 1,
-            "damage": 10194
+            "damage": 10194,
+            "assists": 33
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -107,11 +109,12 @@
             "kills": 109,
             "deaths": 77,
             "kd": 1.42,
-            "damage": 12770
+            "damage": 12770,
+            "assists": 28
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -120,11 +123,12 @@
             "kills": 69,
             "deaths": 93,
             "kd": 0.74,
-            "damage": 9359
+            "damage": 9359,
+            "assists": 42
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -134,11 +138,12 @@
             "deaths": 26,
             "kd": 0.54,
             "damage": 2626,
-            "hillSeconds": 29
+            "hillSeconds": 29,
+            "assists": 15
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -148,11 +153,12 @@
             "deaths": 23,
             "kd": 0.65,
             "damage": 2052,
-            "hillSeconds": 92
+            "hillSeconds": 92,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -162,11 +168,12 @@
             "deaths": 18,
             "kd": 1.56,
             "damage": 3021,
-            "hillSeconds": 87
+            "hillSeconds": 87,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -176,11 +183,12 @@
             "deaths": 29,
             "kd": 0.66,
             "damage": 2582,
-            "hillSeconds": 25
+            "hillSeconds": 25,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -190,11 +198,12 @@
             "deaths": 7,
             "kd": 1,
             "damage": 1145,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -204,11 +213,12 @@
             "deaths": 5,
             "kd": 2.6,
             "damage": 1360,
-            "firstBloods": 4
+            "firstBloods": 4,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -218,11 +228,12 @@
             "deaths": 8,
             "kd": 0.63,
             "damage": 743,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -232,11 +243,12 @@
             "deaths": 7,
             "kd": 0.86,
             "damage": 812,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -245,11 +257,12 @@
             "kills": 28,
             "deaths": 28,
             "kd": 1,
-            "damage": 3225
+            "damage": 3225,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -258,11 +271,12 @@
             "kills": 28,
             "deaths": 24,
             "kd": 1.17,
-            "damage": 3276
+            "damage": 3276,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -271,11 +285,12 @@
             "kills": 34,
             "deaths": 25,
             "kd": 1.36,
-            "damage": 3978
+            "damage": 3978,
+            "assists": 14
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -284,11 +299,12 @@
             "kills": 24,
             "deaths": 25,
             "kd": 0.96,
-            "damage": 2808
+            "damage": 2808,
+            "assists": 10
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -298,11 +314,12 @@
             "deaths": 18,
             "kd": 0.61,
             "damage": 2016,
-            "hillSeconds": 90
+            "hillSeconds": 90,
+            "assists": 10
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -312,11 +329,12 @@
             "deaths": 21,
             "kd": 0.67,
             "damage": 1822,
-            "hillSeconds": 67
+            "hillSeconds": 67,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -326,11 +344,12 @@
             "deaths": 18,
             "kd": 1.89,
             "damage": 3660,
-            "hillSeconds": 51
+            "hillSeconds": 51,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -340,11 +359,12 @@
             "deaths": 23,
             "kd": 0.57,
             "damage": 1894,
-            "hillSeconds": 43
+            "hillSeconds": 43,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -354,11 +374,12 @@
             "deaths": 6,
             "kd": 0.83,
             "damage": 748,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -368,11 +389,12 @@
             "deaths": 8,
             "kd": 1.38,
             "damage": 1684,
-            "firstBloods": 3
+            "firstBloods": 3,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -382,11 +404,12 @@
             "deaths": 8,
             "kd": 1,
             "damage": 1368,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -396,11 +419,12 @@
             "deaths": 9,
             "kd": 0.78,
             "damage": 1263,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-175/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -408,11 +432,11 @@
       "id": "mw4-172",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed. Map-level kills, deaths, K/D, damage and published mode-specific metrics available; individual assists unavailable.",
-      "verifiedAt": "2026-12-23T03:58:27Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-172/",
-          "checkedAt": "2026-12-23T03:58:27Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         }
       ],
       "eventId": "mw4-na-cup-3",
@@ -484,11 +508,12 @@
             "kills": 84,
             "deaths": 88,
             "kd": 0.95,
-            "damage": 11112
+            "damage": 11112,
+            "assists": 35
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -497,11 +522,12 @@
             "kills": 106,
             "deaths": 94,
             "kd": 1.13,
-            "damage": 13052
+            "damage": 13052,
+            "assists": 35
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -510,11 +536,12 @@
             "kills": 95,
             "deaths": 82,
             "kd": 1.16,
-            "damage": 12951
+            "damage": 12951,
+            "assists": 32
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -523,11 +550,12 @@
             "kills": 73,
             "deaths": 99,
             "kd": 0.74,
-            "damage": 10766
+            "damage": 10766,
+            "assists": 38
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -537,11 +565,12 @@
             "deaths": 23,
             "kd": 1.09,
             "damage": 2959,
-            "hillSeconds": 54
+            "hillSeconds": 54,
+            "assists": 6
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -551,11 +580,12 @@
             "deaths": 26,
             "kd": 0.69,
             "damage": 2806,
-            "hillSeconds": 76
+            "hillSeconds": 76,
+            "assists": 14
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -565,11 +595,12 @@
             "deaths": 24,
             "kd": 1.08,
             "damage": 3407,
-            "hillSeconds": 8
+            "hillSeconds": 8,
+            "assists": 9
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -579,11 +610,12 @@
             "deaths": 28,
             "kd": 0.82,
             "damage": 3606,
-            "hillSeconds": 81
+            "hillSeconds": 81,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -593,11 +625,12 @@
             "deaths": 7,
             "kd": 1.29,
             "damage": 1137,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -607,11 +640,12 @@
             "deaths": 9,
             "kd": 1.11,
             "damage": 1303,
-            "firstBloods": 4
+            "firstBloods": 4,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -621,11 +655,12 @@
             "deaths": 7,
             "kd": 0.86,
             "damage": 1031,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -635,11 +670,12 @@
             "deaths": 7,
             "kd": 0.57,
             "damage": 746,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -648,11 +684,12 @@
             "kills": 25,
             "deaths": 28,
             "kd": 0.89,
-            "damage": 3582
+            "damage": 3582,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -661,11 +698,12 @@
             "kills": 37,
             "deaths": 29,
             "kd": 1.28,
-            "damage": 4277
+            "damage": 4277,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -674,11 +712,12 @@
             "kills": 31,
             "deaths": 25,
             "kd": 1.24,
-            "damage": 4076
+            "damage": 4076,
+            "assists": 10
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -687,11 +726,12 @@
             "kills": 20,
             "deaths": 32,
             "kd": 0.63,
-            "damage": 2642
+            "damage": 2642,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -701,11 +741,12 @@
             "deaths": 25,
             "kd": 0.68,
             "damage": 2431,
-            "hillSeconds": 54
+            "hillSeconds": 54,
+            "assists": 10
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -715,11 +756,12 @@
             "deaths": 23,
             "kd": 1.39,
             "damage": 3379,
-            "hillSeconds": 94
+            "hillSeconds": 94,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -729,11 +771,12 @@
             "deaths": 20,
             "kd": 1.25,
             "damage": 3455,
-            "hillSeconds": 91
+            "hillSeconds": 91,
+            "assists": 10
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -743,11 +786,12 @@
             "deaths": 25,
             "kd": 0.84,
             "damage": 2893,
-            "hillSeconds": 68
+            "hillSeconds": 68,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -757,11 +801,12 @@
             "deaths": 5,
             "kd": 1.6,
             "damage": 1003,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -771,11 +816,12 @@
             "deaths": 7,
             "kd": 1.29,
             "damage": 1287,
-            "firstBloods": 4
+            "firstBloods": 4,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -785,11 +831,12 @@
             "deaths": 6,
             "kd": 1.17,
             "damage": 982,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -799,11 +846,12 @@
             "deaths": 7,
             "kd": 0.71,
             "damage": 879,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-172/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -811,11 +859,11 @@
       "id": "mw4-180",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed. Map-level kills, deaths, K/D, damage and published mode-specific metrics available; individual assists unavailable. The internal Bush matchup is stored once, with main-squad statistics only.",
-      "verifiedAt": "2026-12-23T03:58:27Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-180/",
-          "checkedAt": "2026-12-23T03:58:27Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         }
       ],
       "eventId": "mw4-na-cup-3",
@@ -867,11 +915,12 @@
             "kills": 65,
             "deaths": 63,
             "kd": 1.03,
-            "damage": 8946
+            "damage": 8946,
+            "assists": 31
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -880,11 +929,12 @@
             "kills": 70,
             "deaths": 72,
             "kd": 0.97,
-            "damage": 9362
+            "damage": 9362,
+            "assists": 34
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -893,11 +943,12 @@
             "kills": 64,
             "deaths": 55,
             "kd": 1.16,
-            "damage": 7522
+            "damage": 7522,
+            "assists": 21
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -906,11 +957,12 @@
             "kills": 78,
             "deaths": 64,
             "kd": 1.22,
-            "damage": 8924
+            "damage": 8924,
+            "assists": 29
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -920,11 +972,12 @@
             "deaths": 28,
             "kd": 0.79,
             "damage": 3121,
-            "hillSeconds": 62
+            "hillSeconds": 62,
+            "assists": 13
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -934,11 +987,12 @@
             "deaths": 33,
             "kd": 0.88,
             "damage": 4280,
-            "hillSeconds": 71
+            "hillSeconds": 71,
+            "assists": 17
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -948,11 +1002,12 @@
             "deaths": 22,
             "kd": 1.23,
             "damage": 3532,
-            "hillSeconds": 78
+            "hillSeconds": 78,
+            "assists": 15
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -962,11 +1017,12 @@
             "deaths": 24,
             "kd": 1.58,
             "damage": 3932,
-            "hillSeconds": 40
+            "hillSeconds": 40,
+            "assists": 14
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -976,11 +1032,12 @@
             "deaths": 4,
             "kd": 2,
             "damage": 1088,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -990,11 +1047,12 @@
             "deaths": 8,
             "kd": 1,
             "damage": 1033,
-            "firstBloods": 3
+            "firstBloods": 3,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1004,11 +1062,12 @@
             "deaths": 4,
             "kd": 0.75,
             "damage": 619,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1018,11 +1077,12 @@
             "deaths": 6,
             "kd": 1.83,
             "damage": 1135,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1031,11 +1091,12 @@
             "kills": 35,
             "deaths": 31,
             "kd": 1.13,
-            "damage": 4737
+            "damage": 4737,
+            "assists": 16
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1044,11 +1105,12 @@
             "kills": 33,
             "deaths": 31,
             "kd": 1.06,
-            "damage": 4049
+            "damage": 4049,
+            "assists": 16
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1057,11 +1119,12 @@
             "kills": 34,
             "deaths": 29,
             "kd": 1.17,
-            "damage": 3371
+            "damage": 3371,
+            "assists": 5
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1070,11 +1133,12 @@
             "kills": 29,
             "deaths": 34,
             "kd": 0.85,
-            "damage": 3857
+            "damage": 3857,
+            "assists": 15
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-180/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -1082,11 +1146,11 @@
       "id": "mw4-173",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed. Map-level kills, deaths, K/D, damage and published mode-specific metrics available; individual assists unavailable.",
-      "verifiedAt": "2026-12-23T03:58:27Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-173/",
-          "checkedAt": "2026-12-23T03:58:27Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         }
       ],
       "eventId": "mw4-na-cup-3",
@@ -1158,11 +1222,12 @@
             "kills": 66,
             "deaths": 84,
             "kd": 0.79,
-            "damage": 8895
+            "damage": 8895,
+            "assists": 36
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1171,11 +1236,12 @@
             "kills": 85,
             "deaths": 84,
             "kd": 1.01,
-            "damage": 10428
+            "damage": 10428,
+            "assists": 37
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1184,11 +1250,12 @@
             "kills": 88,
             "deaths": 76,
             "kd": 1.16,
-            "damage": 10449
+            "damage": 10449,
+            "assists": 22
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1197,11 +1264,12 @@
             "kills": 68,
             "deaths": 90,
             "kd": 0.76,
-            "damage": 9512
+            "damage": 9512,
+            "assists": 31
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1211,11 +1279,12 @@
             "deaths": 24,
             "kd": 0.58,
             "damage": 2280,
-            "hillSeconds": 63
+            "hillSeconds": 63,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1225,11 +1294,12 @@
             "deaths": 22,
             "kd": 1.14,
             "damage": 2703,
-            "hillSeconds": 95
+            "hillSeconds": 95,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1239,11 +1309,12 @@
             "deaths": 19,
             "kd": 1.32,
             "damage": 2862,
-            "hillSeconds": 89
+            "hillSeconds": 89,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1253,11 +1324,12 @@
             "deaths": 24,
             "kd": 0.83,
             "damage": 2772,
-            "hillSeconds": 74
+            "hillSeconds": 74,
+            "assists": 9
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1267,11 +1339,12 @@
             "deaths": 1,
             "kd": 3,
             "damage": 574,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1281,11 +1354,12 @@
             "deaths": 2,
             "kd": 5.5,
             "damage": 1053,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1295,11 +1369,12 @@
             "deaths": 2,
             "kd": 3.5,
             "damage": 771,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1309,11 +1384,12 @@
             "deaths": 2,
             "kd": 1.5,
             "damage": 522,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1322,11 +1398,12 @@
             "kills": 33,
             "deaths": 31,
             "kd": 1.06,
-            "damage": 3938
+            "damage": 3938,
+            "assists": 16
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1335,11 +1412,12 @@
             "kills": 32,
             "deaths": 30,
             "kd": 1.07,
-            "damage": 3923
+            "damage": 3923,
+            "assists": 14
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1348,11 +1426,12 @@
             "kills": 34,
             "deaths": 30,
             "kd": 1.13,
-            "damage": 3962
+            "damage": 3962,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1361,11 +1440,12 @@
             "kills": 18,
             "deaths": 33,
             "kd": 0.55,
-            "damage": 2722
+            "damage": 2722,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1375,11 +1455,12 @@
             "deaths": 21,
             "kd": 0.52,
             "damage": 1557,
-            "hillSeconds": 93
+            "hillSeconds": 93,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1389,11 +1470,12 @@
             "deaths": 24,
             "kd": 0.5,
             "damage": 1961,
-            "hillSeconds": 30
+            "hillSeconds": 30,
+            "assists": 9
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1403,11 +1485,12 @@
             "deaths": 18,
             "kd": 1.11,
             "damage": 2346,
-            "hillSeconds": 52
+            "hillSeconds": 52,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1417,11 +1500,12 @@
             "deaths": 24,
             "kd": 0.83,
             "damage": 2665,
-            "hillSeconds": 50
+            "hillSeconds": 50,
+            "assists": 9
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1431,11 +1515,12 @@
             "deaths": 7,
             "kd": 0.71,
             "damage": 546,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1445,11 +1530,12 @@
             "deaths": 6,
             "kd": 0.83,
             "damage": 788,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1459,11 +1545,12 @@
             "deaths": 7,
             "kd": 0.29,
             "damage": 508,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1473,11 +1560,12 @@
             "deaths": 7,
             "kd": 1,
             "damage": 831,
-            "firstBloods": 3
+            "firstBloods": 3,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-173/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -1485,11 +1573,11 @@
       "id": "mw4-168",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed. Map-level kills, deaths, K/D, damage and published mode-specific metrics available; individual assists unavailable.",
-      "verifiedAt": "2026-12-23T03:58:27Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-168/",
-          "checkedAt": "2026-12-23T03:58:27Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         }
       ],
       "eventId": "mw4-na-cup-3",
@@ -1551,11 +1639,12 @@
             "kills": 78,
             "deaths": 75,
             "kd": 1.04,
-            "damage": 10721
+            "damage": 10721,
+            "assists": 38
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1564,11 +1653,12 @@
             "kills": 90,
             "deaths": 79,
             "kd": 1.14,
-            "damage": 11571
+            "damage": 11571,
+            "assists": 33
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1577,11 +1667,12 @@
             "kills": 90,
             "deaths": 68,
             "kd": 1.32,
-            "damage": 11420
+            "damage": 11420,
+            "assists": 30
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1590,11 +1681,12 @@
             "kills": 81,
             "deaths": 73,
             "kd": 1.11,
-            "damage": 9542
+            "damage": 9542,
+            "assists": 38
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1604,11 +1696,12 @@
             "deaths": 15,
             "kd": 1.53,
             "damage": 3085,
-            "hillSeconds": 81
+            "hillSeconds": 81,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1618,11 +1711,12 @@
             "deaths": 23,
             "kd": 0.87,
             "damage": 3026,
-            "hillSeconds": 48
+            "hillSeconds": 48,
+            "assists": 14
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1632,11 +1726,12 @@
             "deaths": 18,
             "kd": 1.11,
             "damage": 2539,
-            "hillSeconds": 73
+            "hillSeconds": 73,
+            "assists": 6
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1646,11 +1741,12 @@
             "deaths": 19,
             "kd": 1.05,
             "damage": 1899,
-            "hillSeconds": 99
+            "hillSeconds": 99,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1660,11 +1756,12 @@
             "deaths": 8,
             "kd": 0.38,
             "damage": 830,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1674,11 +1771,12 @@
             "deaths": 7,
             "kd": 0.86,
             "damage": 1077,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1688,11 +1786,12 @@
             "deaths": 7,
             "kd": 0.71,
             "damage": 869,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1702,11 +1801,12 @@
             "deaths": 7,
             "kd": 0.14,
             "damage": 806,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1715,11 +1815,12 @@
             "kills": 29,
             "deaths": 31,
             "kd": 0.94,
-            "damage": 3714
+            "damage": 3714,
+            "assists": 16
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1728,11 +1829,12 @@
             "kills": 39,
             "deaths": 25,
             "kd": 1.56,
-            "damage": 4136
+            "damage": 4136,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1741,11 +1843,12 @@
             "kills": 31,
             "deaths": 23,
             "kd": 1.35,
-            "damage": 4285
+            "damage": 4285,
+            "assists": 14
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1754,11 +1857,12 @@
             "kills": 36,
             "deaths": 22,
             "kd": 1.64,
-            "damage": 3860
+            "damage": 3860,
+            "assists": 13
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -1768,11 +1872,12 @@
             "deaths": 21,
             "kd": 1.1,
             "damage": 3092,
-            "hillSeconds": 85
+            "hillSeconds": 85,
+            "assists": 10
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -1782,11 +1887,12 @@
             "deaths": 24,
             "kd": 1.04,
             "damage": 3332,
-            "hillSeconds": 62
+            "hillSeconds": 62,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -1796,11 +1902,12 @@
             "deaths": 20,
             "kd": 1.7,
             "damage": 3727,
-            "hillSeconds": 106
+            "hillSeconds": 106,
+            "assists": 10
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -1810,11 +1917,12 @@
             "deaths": 25,
             "kd": 0.96,
             "damage": 2977,
-            "hillSeconds": 57
+            "hillSeconds": 57,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-168/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -2047,11 +2155,11 @@
       "id": "mw4-130",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-130/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -2107,11 +2215,12 @@
             "kills": 44,
             "deaths": 66,
             "kd": 0.67,
-            "damage": 5929
+            "damage": 5929,
+            "assists": 24
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2120,11 +2229,12 @@
             "kills": 50,
             "deaths": 61,
             "kd": 0.82,
-            "damage": 7076
+            "damage": 7076,
+            "assists": 29
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2133,11 +2243,12 @@
             "kills": 69,
             "deaths": 53,
             "kd": 1.3,
-            "damage": 8220
+            "damage": 8220,
+            "assists": 20
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2146,11 +2257,12 @@
             "kills": 41,
             "deaths": 63,
             "kd": 0.65,
-            "damage": 6215
+            "damage": 6215,
+            "assists": 39
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2163,8 +2275,8 @@
             "hillSeconds": 81
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2177,8 +2289,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2190,8 +2302,8 @@
             "damage": 3058
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2204,8 +2316,8 @@
             "hillSeconds": 60
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2218,8 +2330,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2231,8 +2343,8 @@
             "damage": 3566
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2245,8 +2357,8 @@
             "hillSeconds": 46
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2259,8 +2371,8 @@
             "firstBloods": 4
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2272,8 +2384,8 @@
             "damage": 2964
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2286,8 +2398,8 @@
             "hillSeconds": 53
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2300,8 +2412,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2313,8 +2425,8 @@
             "damage": 3018
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-130/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -2322,11 +2434,11 @@
       "id": "mw4-128",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-128/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -2402,11 +2514,12 @@
             "kills": 80,
             "deaths": 101,
             "kd": 0.79,
-            "damage": 11532
+            "damage": 11532,
+            "assists": 27
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2415,11 +2528,12 @@
             "kills": 88,
             "deaths": 87,
             "kd": 1.01,
-            "damage": 10686
+            "damage": 10686,
+            "assists": 30
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2428,11 +2542,12 @@
             "kills": 101,
             "deaths": 95,
             "kd": 1.06,
-            "damage": 12681
+            "damage": 12681,
+            "assists": 37
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2441,11 +2556,12 @@
             "kills": 101,
             "deaths": 96,
             "kd": 1.05,
-            "damage": 13360
+            "damage": 13360,
+            "assists": 35
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2458,8 +2574,8 @@
             "hillSeconds": 110
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2472,8 +2588,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2485,8 +2601,8 @@
             "damage": 2887
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2499,8 +2615,8 @@
             "hillSeconds": 96
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2513,8 +2629,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2527,8 +2643,8 @@
             "hillSeconds": 91
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2541,8 +2657,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2554,8 +2670,8 @@
             "damage": 3425
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2568,8 +2684,8 @@
             "hillSeconds": 99
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2582,8 +2698,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2596,8 +2712,8 @@
             "hillSeconds": 60
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2610,8 +2726,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2623,8 +2739,8 @@
             "damage": 3805
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2637,8 +2753,8 @@
             "hillSeconds": 47
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2651,8 +2767,8 @@
             "firstBloods": 3
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2665,8 +2781,8 @@
             "hillSeconds": 76
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2679,8 +2795,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2692,8 +2808,8 @@
             "damage": 3905
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2706,8 +2822,8 @@
             "hillSeconds": 31
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2720,8 +2836,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-128/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -2729,11 +2845,11 @@
       "id": "mw4-108",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-108/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -2799,11 +2915,12 @@
             "kills": 70,
             "deaths": 78,
             "kd": 0.9,
-            "damage": 8859
+            "damage": 8859,
+            "assists": 21
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2812,11 +2929,12 @@
             "kills": 96,
             "deaths": 70,
             "kd": 1.37,
-            "damage": 11827
+            "damage": 11827,
+            "assists": 37
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2825,11 +2943,12 @@
             "kills": 85,
             "deaths": 77,
             "kd": 1.1,
-            "damage": 10892
+            "damage": 10892,
+            "assists": 40
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -2838,11 +2957,12 @@
             "kills": 85,
             "deaths": 74,
             "kd": 1.15,
-            "damage": 11172
+            "damage": 11172,
+            "assists": 29
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2855,8 +2975,8 @@
             "hillSeconds": 79
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2869,8 +2989,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2882,8 +3002,8 @@
             "damage": 3127
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -2896,8 +3016,8 @@
             "hillSeconds": 93
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2910,8 +3030,8 @@
             "hillSeconds": 111
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2924,8 +3044,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2937,8 +3057,8 @@
             "damage": 4307
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "fear",
@@ -2951,8 +3071,8 @@
             "hillSeconds": 59
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2965,8 +3085,8 @@
             "hillSeconds": 70
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2979,8 +3099,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -2992,8 +3112,8 @@
             "damage": 3513
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3006,8 +3126,8 @@
             "hillSeconds": 68
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -3020,8 +3140,8 @@
             "hillSeconds": 59
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -3034,8 +3154,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -3047,8 +3167,8 @@
             "damage": 4111
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "wrecks",
@@ -3061,8 +3181,8 @@
             "hillSeconds": 85
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-108/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -3321,11 +3441,11 @@
       "id": "mw4-083",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-083/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -3401,11 +3521,12 @@
             "kills": 83,
             "deaths": 83,
             "kd": 1,
-            "damage": 9992
+            "damage": 9992,
+            "assists": 25
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3414,11 +3535,12 @@
             "kills": 78,
             "deaths": 86,
             "kd": 0.91,
-            "damage": 10171
+            "damage": 10171,
+            "assists": 35
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3427,11 +3549,12 @@
             "kills": 81,
             "deaths": 87,
             "kd": 0.93,
-            "damage": 11264
+            "damage": 11264,
+            "assists": 37
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3440,11 +3563,12 @@
             "kills": 63,
             "deaths": 80,
             "kd": 0.79,
-            "damage": 7720
+            "damage": 7720,
+            "assists": 24
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3457,8 +3581,8 @@
             "hillSeconds": 59
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3471,8 +3595,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3484,8 +3608,8 @@
             "damage": 3125
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3498,8 +3622,8 @@
             "hillSeconds": 160
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3512,8 +3636,8 @@
             "firstBloods": 3
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3526,8 +3650,8 @@
             "hillSeconds": 40
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3540,8 +3664,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3553,8 +3677,8 @@
             "damage": 2799
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3567,8 +3691,8 @@
             "hillSeconds": 34
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3581,8 +3705,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3595,8 +3719,8 @@
             "hillSeconds": 64
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3609,8 +3733,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3622,8 +3746,8 @@
             "damage": 3403
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3636,8 +3760,8 @@
             "hillSeconds": 64
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3650,8 +3774,8 @@
             "firstBloods": 3
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3664,8 +3788,8 @@
             "hillSeconds": 37
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3678,8 +3802,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3691,8 +3815,8 @@
             "damage": 2210
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3705,8 +3829,8 @@
             "hillSeconds": 80
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3719,8 +3843,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-083/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -3728,11 +3852,11 @@
       "id": "mw4-073",
       "status": "incomplete",
       "note": "Telluride Bush Gaming perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-073/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -3788,11 +3912,12 @@
             "kills": 55,
             "deaths": 64,
             "kd": 0.86,
-            "damage": 6617
+            "damage": 6617,
+            "assists": 23
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3801,11 +3926,12 @@
             "kills": 58,
             "deaths": 61,
             "kd": 0.95,
-            "damage": 7395
+            "damage": 7395,
+            "assists": 23
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3814,11 +3940,12 @@
             "kills": 63,
             "deaths": 72,
             "kd": 0.88,
-            "damage": 8297
+            "damage": 8297,
+            "assists": 24
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3827,11 +3954,12 @@
             "kills": 35,
             "deaths": 62,
             "kd": 0.56,
-            "damage": 5171
+            "damage": 5171,
+            "assists": 25
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3844,8 +3972,8 @@
             "hillSeconds": 16
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3858,8 +3986,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "aspekt",
@@ -3871,8 +3999,8 @@
             "damage": 3142
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3885,8 +4013,8 @@
             "hillSeconds": 93
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3899,8 +4027,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "exceed",
@@ -3912,8 +4040,8 @@
             "damage": 4380
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3926,8 +4054,8 @@
             "hillSeconds": 27
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3940,8 +4068,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "ojohnny",
@@ -3953,8 +4081,8 @@
             "damage": 4368
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3967,8 +4095,8 @@
             "hillSeconds": 52
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3981,8 +4109,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -3994,8 +4122,8 @@
             "damage": 2594
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-073/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -4526,11 +4654,11 @@
       "id": "mw4-170",
       "status": "incomplete",
       "note": "Telluride Bush B perspective. Exact match date is not independently listed. Map-level kills, deaths, K/D, damage and published mode-specific metrics available; individual assists unavailable.",
-      "verifiedAt": "2026-12-23T03:58:27Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-170/",
-          "checkedAt": "2026-12-23T03:58:27Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         }
       ],
       "eventId": "mw4-na-cup-3",
@@ -4602,11 +4730,12 @@
             "kills": 87,
             "deaths": 85,
             "kd": 1.02,
-            "damage": 11218
+            "damage": 11218,
+            "assists": 43
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -4615,11 +4744,12 @@
             "kills": 66,
             "deaths": 90,
             "kd": 0.73,
-            "damage": 8582
+            "damage": 8582,
+            "assists": 27
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -4628,11 +4758,12 @@
             "kills": 90,
             "deaths": 80,
             "kd": 1.13,
-            "damage": 11020
+            "damage": 11020,
+            "assists": 26
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -4641,11 +4772,12 @@
             "kills": 102,
             "deaths": 88,
             "kd": 1.16,
-            "damage": 12913
+            "damage": 12913,
+            "assists": 34
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -4655,11 +4787,12 @@
             "deaths": 23,
             "kd": 0.87,
             "damage": 2140,
-            "hillSeconds": 8
+            "hillSeconds": 8,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -4669,11 +4802,12 @@
             "deaths": 21,
             "kd": 0.67,
             "damage": 1596,
-            "hillSeconds": 30
+            "hillSeconds": 30,
+            "assists": 4
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -4683,11 +4817,12 @@
             "deaths": 23,
             "kd": 0.52,
             "damage": 1445,
-            "hillSeconds": 23
+            "hillSeconds": 23,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -4697,11 +4832,12 @@
             "deaths": 21,
             "kd": 1.05,
             "damage": 2938,
-            "hillSeconds": 24
+            "hillSeconds": 24,
+            "assists": 5
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -4711,11 +4847,12 @@
             "deaths": 7,
             "kd": 0.86,
             "damage": 1302,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -4725,11 +4862,12 @@
             "deaths": 6,
             "kd": 1.5,
             "damage": 1379,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -4739,11 +4877,12 @@
             "deaths": 6,
             "kd": 1.17,
             "damage": 1140,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 1
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -4753,11 +4892,12 @@
             "deaths": 8,
             "kd": 0.88,
             "damage": 1255,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -4766,11 +4906,12 @@
             "kills": 30,
             "deaths": 22,
             "kd": 1.36,
-            "damage": 3522
+            "damage": 3522,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -4779,11 +4920,12 @@
             "kills": 20,
             "deaths": 29,
             "kd": 0.69,
-            "damage": 1992
+            "damage": 1992,
+            "assists": 5
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -4792,11 +4934,12 @@
             "kills": 28,
             "deaths": 21,
             "kd": 1.33,
-            "damage": 3694
+            "damage": 3694,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -4805,11 +4948,12 @@
             "kills": 30,
             "deaths": 27,
             "kd": 1.11,
-            "damage": 3719
+            "damage": 3719,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -4819,11 +4963,12 @@
             "deaths": 27,
             "kd": 1,
             "damage": 3734,
-            "hillSeconds": 86
+            "hillSeconds": 86,
+            "assists": 15
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -4833,11 +4978,12 @@
             "deaths": 25,
             "kd": 0.68,
             "damage": 2231,
-            "hillSeconds": 91
+            "hillSeconds": 91,
+            "assists": 12
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -4847,11 +4993,12 @@
             "deaths": 24,
             "kd": 1.42,
             "damage": 3382,
-            "hillSeconds": 68
+            "hillSeconds": 68,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -4861,11 +5008,12 @@
             "deaths": 26,
             "kd": 1.27,
             "damage": 4132,
-            "hillSeconds": 61
+            "hillSeconds": 61,
+            "assists": 14
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -4875,11 +5023,12 @@
             "deaths": 6,
             "kd": 0.67,
             "damage": 520,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -4889,11 +5038,12 @@
             "deaths": 9,
             "kd": 0.67,
             "damage": 1384,
-            "firstBloods": 3
+            "firstBloods": 3,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -4903,11 +5053,12 @@
             "deaths": 6,
             "kd": 1.5,
             "damage": 1359,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -4917,11 +5068,12 @@
             "deaths": 6,
             "kd": 1.67,
             "damage": 869,
-            "firstBloods": 3
+            "firstBloods": 3,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-170/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -4929,11 +5081,11 @@
       "id": "mw4-167",
       "status": "incomplete",
       "note": "Telluride Bush B perspective. Exact match date is not independently listed. Map-level kills, deaths, K/D, damage and published mode-specific metrics available; individual assists unavailable.",
-      "verifiedAt": "2026-12-23T03:58:27Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-167/",
-          "checkedAt": "2026-12-23T03:58:27Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         }
       ],
       "eventId": "mw4-na-cup-3",
@@ -4995,11 +5147,12 @@
             "kills": 78,
             "deaths": 82,
             "kd": 0.95,
-            "damage": 9222
+            "damage": 9222,
+            "assists": 34
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -5008,11 +5161,12 @@
             "kills": 77,
             "deaths": 73,
             "kd": 1.05,
-            "damage": 8388
+            "damage": 8388,
+            "assists": 22
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5021,11 +5175,12 @@
             "kills": 78,
             "deaths": 61,
             "kd": 1.28,
-            "damage": 9870
+            "damage": 9870,
+            "assists": 33
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5034,11 +5189,12 @@
             "kills": 86,
             "deaths": 80,
             "kd": 1.07,
-            "damage": 10408
+            "damage": 10408,
+            "assists": 35
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -5048,11 +5204,12 @@
             "deaths": 31,
             "kd": 1.03,
             "damage": 3582,
-            "hillSeconds": 31
+            "hillSeconds": 31,
+            "assists": 17
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -5062,11 +5219,12 @@
             "deaths": 21,
             "kd": 1.48,
             "damage": 2729,
-            "hillSeconds": 141
+            "hillSeconds": 141,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5076,11 +5234,12 @@
             "deaths": 18,
             "kd": 1.5,
             "damage": 3548,
-            "hillSeconds": 58
+            "hillSeconds": 58,
+            "assists": 17
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5090,11 +5249,12 @@
             "deaths": 26,
             "kd": 1.15,
             "damage": 3508,
-            "hillSeconds": 52
+            "hillSeconds": 52,
+            "assists": 16
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -5104,11 +5264,12 @@
             "deaths": 7,
             "kd": 1.29,
             "damage": 1228,
-            "firstBloods": 1
+            "firstBloods": 1,
+            "assists": 3
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -5118,11 +5279,12 @@
             "deaths": 10,
             "kd": 0.6,
             "damage": 891,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5132,11 +5294,12 @@
             "deaths": 8,
             "kd": 1.25,
             "damage": 1248,
-            "firstBloods": 0
+            "firstBloods": 0,
+            "assists": 0
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5146,11 +5309,12 @@
             "deaths": 9,
             "kd": 0.89,
             "damage": 1171,
-            "firstBloods": 2
+            "firstBloods": 2,
+            "assists": 2
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -5159,11 +5323,12 @@
             "kills": 15,
             "deaths": 22,
             "kd": 0.68,
-            "damage": 1755
+            "damage": 1755,
+            "assists": 6
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -5172,11 +5337,12 @@
             "kills": 21,
             "deaths": 17,
             "kd": 1.24,
-            "damage": 2457
+            "damage": 2457,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5185,11 +5351,12 @@
             "kills": 19,
             "deaths": 14,
             "kd": 1.36,
-            "damage": 2223
+            "damage": 2223,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5198,11 +5365,12 @@
             "kills": 22,
             "deaths": 20,
             "kd": 1.1,
-            "damage": 2574
+            "damage": 2574,
+            "assists": 9
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "skil",
@@ -5212,11 +5380,12 @@
             "deaths": 22,
             "kd": 1,
             "damage": 2657,
-            "hillSeconds": 79
+            "hillSeconds": 79,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "andi",
@@ -5226,11 +5395,12 @@
             "deaths": 25,
             "kd": 0.76,
             "damage": 2311,
-            "hillSeconds": 61
+            "hillSeconds": 61,
+            "assists": 7
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5240,11 +5410,12 @@
             "deaths": 21,
             "kd": 1.05,
             "damage": 2851,
-            "hillSeconds": 33
+            "hillSeconds": 33,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5254,11 +5425,12 @@
             "deaths": 25,
             "kd": 1.04,
             "damage": 3155,
-            "hillSeconds": 65
+            "hillSeconds": 65,
+            "assists": 8
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-167/",
-          "verifiedAt": "2026-12-23T03:58:27Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -5498,11 +5670,11 @@
       "id": "mw4-129",
       "status": "incomplete",
       "note": "Telluride Bush B perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-129/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -5567,11 +5739,12 @@
             "kills": 79,
             "deaths": 78,
             "kd": 1.01,
-            "damage": 10474
+            "damage": 10474,
+            "assists": 21
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -5580,11 +5753,12 @@
             "kills": 55,
             "deaths": 70,
             "kd": 0.79,
-            "damage": 7203
+            "damage": 7203,
+            "assists": 38
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5593,11 +5767,12 @@
             "kills": 67,
             "deaths": 81,
             "kd": 0.83,
-            "damage": 9324
+            "damage": 9324,
+            "assists": 20
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -5606,11 +5781,12 @@
             "kills": 80,
             "deaths": 78,
             "kd": 1.03,
-            "damage": 9491
+            "damage": 9491,
+            "assists": 19
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5623,8 +5799,8 @@
             "hillSeconds": 12
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5637,8 +5813,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5650,8 +5826,8 @@
             "damage": 3325
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5664,8 +5840,8 @@
             "hillSeconds": 46
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -5678,8 +5854,8 @@
             "hillSeconds": 58
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -5692,8 +5868,8 @@
             "firstBloods": 3
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -5705,8 +5881,8 @@
             "damage": 2603
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -5719,8 +5895,8 @@
             "hillSeconds": 29
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5733,8 +5909,8 @@
             "hillSeconds": 27
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5747,8 +5923,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5760,8 +5936,8 @@
             "damage": 1763
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5774,8 +5950,8 @@
             "hillSeconds": 58
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -5788,8 +5964,8 @@
             "hillSeconds": 81
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -5802,8 +5978,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -5815,8 +5991,8 @@
             "damage": 3608
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -5829,8 +6005,8 @@
             "hillSeconds": 32
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-129/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -5838,11 +6014,11 @@
       "id": "mw4-107",
       "status": "incomplete",
       "note": "Telluride Bush B perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-107/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -5907,11 +6083,12 @@
             "kills": 81,
             "deaths": 76,
             "kd": 1.07,
-            "damage": 10480
+            "damage": 10480,
+            "assists": 25
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -5920,11 +6097,12 @@
             "kills": 85,
             "deaths": 73,
             "kd": 1.16,
-            "damage": 10308
+            "damage": 10308,
+            "assists": 21
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -5933,11 +6111,12 @@
             "kills": 62,
             "deaths": 85,
             "kd": 0.73,
-            "damage": 8202
+            "damage": 8202,
+            "assists": 28
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -5946,11 +6125,12 @@
             "kills": 68,
             "deaths": 78,
             "kd": 0.87,
-            "damage": 9785
+            "damage": 9785,
+            "assists": 24
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5963,8 +6143,8 @@
             "hillSeconds": 45
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5977,8 +6157,8 @@
             "firstBloods": 1
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -5990,8 +6170,8 @@
             "damage": 3957
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6004,8 +6184,8 @@
             "hillSeconds": 20
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6018,8 +6198,8 @@
             "hillSeconds": 103
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6032,8 +6212,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6045,8 +6225,8 @@
             "damage": 4511
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6059,8 +6239,8 @@
             "hillSeconds": 39
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6073,8 +6253,8 @@
             "hillSeconds": 57
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6087,8 +6267,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6100,8 +6280,8 @@
             "damage": 3212
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6114,8 +6294,8 @@
             "hillSeconds": 66
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6128,8 +6308,8 @@
             "hillSeconds": 26
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6142,8 +6322,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6155,8 +6335,8 @@
             "damage": 3900
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6169,8 +6349,8 @@
             "hillSeconds": 28
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-107/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -6387,11 +6567,11 @@
       "id": "mw4-084",
       "status": "incomplete",
       "note": "Telluride Bush B perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-084/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -6456,11 +6636,12 @@
             "kills": 78,
             "deaths": 76,
             "kd": 1.03,
-            "damage": 9025
+            "damage": 9025,
+            "assists": 28
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6469,11 +6650,12 @@
             "kills": 76,
             "deaths": 81,
             "kd": 0.94,
-            "damage": 9064
+            "damage": 9064,
+            "assists": 27
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6482,11 +6664,12 @@
             "kills": 76,
             "deaths": 81,
             "kd": 0.94,
-            "damage": 9243
+            "damage": 9243,
+            "assists": 32
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6495,11 +6678,12 @@
             "kills": 74,
             "deaths": 81,
             "kd": 0.91,
-            "damage": 10361
+            "damage": 10361,
+            "assists": 37
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6512,8 +6696,8 @@
             "hillSeconds": 71
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6526,8 +6710,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6539,8 +6723,8 @@
             "damage": 3701
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6553,8 +6737,8 @@
             "hillSeconds": 41
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6567,8 +6751,8 @@
             "hillSeconds": 48
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6581,8 +6765,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6594,8 +6778,8 @@
             "damage": 3741
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6608,8 +6792,8 @@
             "hillSeconds": 41
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6622,8 +6806,8 @@
             "hillSeconds": 69
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6636,8 +6820,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6649,8 +6833,8 @@
             "damage": 2896
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6663,8 +6847,8 @@
             "hillSeconds": 40
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6677,8 +6861,8 @@
             "hillSeconds": 38
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6691,8 +6875,8 @@
             "firstBloods": 2
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6704,8 +6888,8 @@
             "damage": 3755
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6718,8 +6902,8 @@
             "hillSeconds": 54
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-084/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
@@ -6727,11 +6911,11 @@
       "id": "mw4-072",
       "status": "incomplete",
       "note": "Telluride Bush B perspective. Exact match date is not independently listed.",
-      "verifiedAt": "2026-12-23T03:56:28Z",
+      "verifiedAt": "2026-12-26T01:59:32Z",
       "sources": [
         {
           "url": "https://stats.omit.gg/matches/MW4-072/",
-          "checkedAt": "2026-12-23T03:56:28Z"
+          "checkedAt": "2026-12-26T01:59:32Z"
         },
         {
           "url": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
@@ -6786,11 +6970,12 @@
             "kills": 51,
             "deaths": 56,
             "kd": 0.91,
-            "damage": 7232
+            "damage": 7232,
+            "assists": 17
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6799,11 +6984,12 @@
             "kills": 38,
             "deaths": 57,
             "kd": 0.67,
-            "damage": 5043
+            "damage": 5043,
+            "assists": 18
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6812,11 +6998,12 @@
             "kills": 50,
             "deaths": 54,
             "kd": 0.93,
-            "damage": 5882
+            "damage": 5882,
+            "assists": 11
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6825,11 +7012,12 @@
             "kills": 59,
             "deaths": 54,
             "kd": 1.09,
-            "damage": 7573
+            "damage": 7573,
+            "assists": 20
           },
           "status": "confirmed",
           "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6842,8 +7030,8 @@
             "hillSeconds": 6
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6856,8 +7044,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "cwadz",
@@ -6869,8 +7057,8 @@
             "damage": 2793
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6883,8 +7071,8 @@
             "hillSeconds": 58
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6897,8 +7085,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "darksived",
@@ -6910,8 +7098,8 @@
             "damage": 2535
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6924,8 +7112,8 @@
             "hillSeconds": 51
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6938,8 +7126,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "rspi",
@@ -6951,8 +7139,8 @@
             "damage": 2939
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6965,8 +7153,8 @@
             "hillSeconds": 167
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6979,8 +7167,8 @@
             "firstBloods": 0
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         },
         {
           "playerId": "veilleux",
@@ -6992,8 +7180,8 @@
             "damage": 3752
           },
           "status": "confirmed",
-          "sourceUrl": "https://github.com/bush-ai/mw4-player-report-v1/blob/94e95afa778e7097038b0a52116d6b70b49c1570/public/data/player-report.json",
-          "verifiedAt": "2026-12-23T03:56:28Z"
+          "sourceUrl": "https://stats.omit.gg/matches/MW4-072/",
+          "verifiedAt": "2026-12-26T01:59:32Z"
         }
       ]
     },
