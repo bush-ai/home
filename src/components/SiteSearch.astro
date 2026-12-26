@@ -1,0 +1,17 @@
+---
+import { sitePath } from '../base.js';
+---
+<div class="search-widget" data-search-widget>
+<button class="search-toggle" type="button" aria-label="Search the site" aria-expanded="false" aria-controls="site-search-panel" data-search-open hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+</button>
+<div class="site-search" id="site-search-panel" data-search-panel data-index-url={sitePath('search-index.json')} hidden>
+  <label for="site-search-input">Search players, events, projects and more</label>
+  <input id="site-search-input" type="search" autocomplete="off" placeholder="Search BushAI" data-search-input />
+  <p class="search-status" role="status" aria-live="polite" data-search-status>Enter a search term.</p>
+  <ul class="search-results" data-search-results></ul>
+</div>
+</div>
+<script>
+  import '../scripts/site-search.js';
+</script>

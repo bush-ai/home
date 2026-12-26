@@ -43,7 +43,7 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
     <details class="section results-disclosure" id="results"><summary>Tournament results</summary>
       {[...resultGroups.values()].map(group => <details class="stats-tournament result-group">
         <summary><span><span class="tag">{group.season} · {group.team}</span><strong>{event(group.eventId)?.title || group.eventId}</strong></span><span>{group.results.length} series</span></summary>
-        <div class="stats-tournament-body">{group.results.map(r => <article class="item result-row">
+        <div class="stats-tournament-body">{group.results.map(r => <article class="item result-row" id={`result-${r.id}`}>
           <div><h3>vs. {r.opponent || 'Opponent unavailable'}</h3><small>{[r.outcome.replaceAll('-', ' '), r.playedOn].filter(Boolean).join(' · ')}</small></div>
           <strong class="hub-number" data-outcome={r.outcome}>{r.score ? r.score.bush + ' – ' + r.score.opponent : '—'}</strong>
           <details class="report-sources"><summary>Sources &amp; verification</summary><SourceLinks sources={r.sources} /><p>Verified {r.verifiedAt.slice(0,10)}</p>{r.note && <p class="muted">{r.note}</p>}</details>
