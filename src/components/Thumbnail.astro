@@ -1,12 +1,9 @@
 ---
 import ExternalLink from './ExternalLink.astro';
-import ContentIcon from './ContentIcon.astro';
 const { item, type } = Astro.props;
 const category = type || (item.kind === 'video' ? 'video' : item.kind === 'story' ? 'story' : item.platform === 'twitch' ? 'clip' : 'post');
-const labels = { clip: 'Community clip', video: 'Video', story: 'Story', post: 'Community post' };
-const label = labels[category] || 'Bush update';
+const platform = { twitch: 'Twitch', x: 'X', youtube: 'YouTube', reddit: 'Reddit' }[item.platform] || item.platform;
 ---
-<ExternalLink class={`thumbnail-link thumbnail-${category}`} href={item.url} aria-label={`View ${item.title} on ${({twitch:'Twitch', x:'X', youtube:'YouTube', reddit:'Reddit'})[item.platform] || item.platform}`}>
-  <span class="thumbnail-fallback" aria-hidden="true"><ContentIcon type={item.platform === 'youtube' || item.platform === 'reddit' ? item.platform : category} /></span>
-  {item.thumbnail && <img src={item.thumbnail.url} alt={item.thumbnail.alt || ''} loading="lazy" onerror="this.hidden = true" />}
-</ExternalLink>
+{item.thumbnail && <ExternalLink class={`thumbnail-link thumbnail-${category}`} href={item.url} aria-label={`View ${item.title} on ${platform}`}>
+  <img src={item.thumbnail.url} alt={item.thumbnail.alt || ''} loading="lazy" onerror="this.parentElement.remove()" />
+</ExternalLink>}

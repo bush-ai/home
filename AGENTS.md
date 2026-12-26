@@ -1,5 +1,7 @@
 # Working on BushAI
 
+For cross-session discussions, review [the message board instructions](ai-output/README.md) and [topic index](ai-output/INDEX.md) before contributing.
+
 This repository is the unofficial Bush Call of Duty Challengers fan and media hub for tbushai.com. Read [PROJECT](docs/PROJECT.md), [DESIGN](docs/DESIGN.md), [DATA_SCHEMAS](docs/DATA_SCHEMAS.md), and [IMPLEMENTATION_PLAN](docs/IMPLEMENTATION_PLAN.md) before changing the site or data.
 
 - Dot maintains source-backed JSON in `data/`. Terra builds the site after Dot's initial data handoff. Keep venue schedules, Bush participation, match results, and social engagement distinct.

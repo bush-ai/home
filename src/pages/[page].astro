@@ -17,6 +17,14 @@ const titles={events:'Events & results',roster:'The roster',stats:'Player statis
 
 const unique = (items) => [...new Map(recent(items).map(item => [socialIdentity(item.platform, item.url) || item.url, item])).values()];
 const clipIdentities = new Set(data.clips.map(item => socialIdentity(item.platform, item.url)).filter(Boolean));
+const resultGroups = new Map();
+for (const result of [...data.results].sort((a,b) => (b.playedOn || event(b.eventId)?.startDate || '').localeCompare(a.playedOn || event(a.eventId)?.startDate || ''))) {
+  const season = seasonForResult(result);
+  const team = data.rosters.find(r => r.id === result.rosterId)?.teamName || 'Bush';
+  const key = JSON.stringify([season, team, result.eventId]);
+  if (!resultGroups.has(key)) resultGroups.set(key, { season, team, eventId: result.eventId, results: [] });
+  resultGroups.get(key).results.push(result);
+}
 const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(url => ({
   url,
   rows: rows.filter(row => row.sourceUrl === url)
@@ -26,21 +34,25 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
   <div class="eyebrow" style="margin-top:28px">BushAI / {page}</div>
   <h1>{titles[page]}</h1>
   {page === 'events' && <>
-    <EventCalendar />
-    <section class="section"><h2>All events</h2>
-      {[...data.events].sort((a,b)=>(a.startDate||'9999').localeCompare(b.startDate||'9999')).map(e=><article class="item">
-        <ExternalLink class="title" href={e.sources[0].url}>{e.title} ↗</ExternalLink>
-        <p>{e.startDate}{e.endDate&&e.endDate!==e.startDate&&` – ${e.endDate}`}{e.startsAt&&e.timeZone&&` · ${new Intl.DateTimeFormat('en-US',{timeZone:e.timeZone,hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(new Date(e.startsAt))}`}{e.startDate&&' · '}{e.state} · Bush participation {e.bushParticipation}</p>
-        {e.note&&<p class="muted">{e.note}</p>}<small>Verified {e.verifiedAt.slice(0,10)}</small>
-      </article>)}
+    <p><a href="#schedule">Jump to calendar</a></p>
+    <section class="section" id="results"><h2>Tournament results</h2>
+      {[...resultGroups.values()].map(group => <details class="stats-tournament result-group" open={group === resultGroups.values().next().value}>
+        <summary><span><span class="tag">{group.season} · {group.team}</span><strong>{event(group.eventId)?.title || group.eventId}</strong></span><span>{group.results.length} series</span></summary>
+        <div class="stats-tournament-body">{group.results.map(r => <article class="item result-row">
+          <div><h3>vs. {r.opponent || 'Opponent unavailable'}</h3><small>{[r.outcome.replaceAll('-', ' '), r.playedOn].filter(Boolean).join(' · ')}</small></div>
+          <strong class="hub-number" data-outcome={r.outcome}>{r.score ? r.score.bush + ' – ' + r.score.opponent : '—'}</strong>
+          <details class="report-sources"><summary>Sources &amp; verification</summary><SourceLinks sources={r.sources} /><p>Verified {r.verifiedAt.slice(0,10)}</p>{r.note && <p class="muted">{r.note}</p>}</details>
+        </article>)}</div>
+      </details>)}
     </section>
-    <section class="section"><h2>Results</h2>
-      {data.results.map(r=><article class="item"><strong>{event(r.eventId)?.title||r.eventId}{r.opponent&&` · ${r.opponent}`}</strong>
-        <p>{[r.outcome !== 'unknown' ? r.outcome : null, r.score ? `${r.score.bush}–${r.score.opponent}` : null, r.playedOn].filter(Boolean).join(' · ')}</p>
-        <SourceLinks sources={r.sources} />
-        {r.note&&<p class="muted">{r.note}</p>}
+    <div id="schedule"><EventCalendar /></div>
+    <details class="section report-sources"><summary>All event listings</summary>
+      {[...data.events].sort((a,b)=>(b.startDate||'').localeCompare(a.startDate||'')).map(e => <article class="item">
+        <ExternalLink class="title" href={e.sources[0].url}>{e.title}</ExternalLink>
+        <p>{e.startDate || 'Date unavailable'}{e.endDate && e.endDate !== e.startDate && ' – ' + e.endDate}{e.startsAt && e.timeZone && ' · ' + new Intl.DateTimeFormat('en-US', {timeZone:e.timeZone,hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(new Date(e.startsAt))} · {e.state} · Bush participation {e.bushParticipation}</p>
+        <details class="report-sources"><summary>Sources &amp; verification</summary><SourceLinks sources={e.sources} /><p>Verified {e.verifiedAt.slice(0,10)}</p>{e.note && <p class="muted">{e.note}</p>}</details>
       </article>)}
-    </section>
+    </details>
   </>}
   {page === 'roster' && data.rosters.filter(r=>r.state === 'current').map(r=><section class="section"><h2>{r.teamName} · {r.season}</h2>
     <p>{r.state} · {r.status} · {r.startedOn||'Start unknown'} to {r.endedOn||'end unknown'} · <SourceLinks sources={r.sources} /></p>
@@ -53,7 +65,7 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
   {page === 'stats' && <StatsDashboard />}
   {page === 'media' && <><div class="filters" role="group" aria-label="Filter media"><button data-filter="all" aria-pressed="true">All media</button><button data-filter="video" aria-pressed="false">Videos</button><button data-filter="story" aria-pressed="false">Stories</button></div>
     <ViewSwitch />
-    <div class="grid">{unique(data.media).map(m=><article class="item media" data-kind={m.kind}><Thumbnail item={m} /><span class="tag">{m.kind} · {m.publishedOn||'Date unavailable'}</span>
+    <div class="grid media-grid">{unique(data.media).map(m=><article class="item media" data-kind={m.kind}><Thumbnail item={m} /><span class="tag">{m.kind} · {m.publishedOn||'Date unavailable'}</span>
       <h3><ExternalLink class="title" href={m.url}>{m.title} ↗</ExternalLink></h3><p>{m.summary}</p>
       {snapshot(m)?.views!=null&&<small>{snapshot(m).views.toLocaleString()} views · snapshot {snapshot(m).observedAt.slice(0,10)}</small>}
     </article>)}</div><p id="filter-empty" hidden>No media in this category.</p>
@@ -63,8 +75,8 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
     {unique(items).map(c=><article class="item"><Thumbnail item={c} type={title === 'Clips' ? 'clip' : 'post'} /><span class="tag">{c.platform} · {c.publishedOn||'Date unavailable'}</span><h3><ExternalLink class="title" href={c.url}>{c.title} ↗</ExternalLink></h3><p>{c.summary}</p>
       {snapshot(c)?.views!=null&&<small>{snapshot(c).views.toLocaleString()} views · snapshot {snapshot(c).observedAt.slice(0,10)}</small>}
     </article>)}</div></section>)}</>}
-  {page === 'projects' && <>{[['game','Games'],['stats','Stats'],['directory','Directories']].map(([kind, title], index) => {
+  {page === 'projects' && <>{[['game','Bush Arcade'],['stats','Stats'],['directory','Directories']].map(([kind, title], index) => {
     const projects = data.projects.filter(p => p.kind === kind && new URL(p.url).hostname !== 'github.com');
-    return projects.length > 0 && <section class="section"><h2>{title}</h2>{index === 0 && <ViewSwitch />}<div class="grid">{projects.map(p=><article class="item"><ProjectThumbnail project={p} /><span class="tag">{p.kind}</span><h3><a class="title" href={sitePath(`projects/${p.id}/`)}>{p.title}</a></h3><p>{p.summary}</p><div class="project-actions"><a href={sitePath(`projects/${p.id}/`)}>Show details</a><ExternalLink href={p.url}>{p.kind === 'game' ? 'Play game' : 'Launch project'} ↗</ExternalLink></div></article>)}</div></section>;
+    return projects.length > 0 && <section class="section" id={kind === 'game' ? 'arcade' : undefined}><h2>{title}</h2>{index === 0 && <ViewSwitch />}<div class="grid">{projects.map(p=><article class="item"><ProjectThumbnail project={p} /><span class="tag">{p.kind}</span><h3><a class="title" href={sitePath(`projects/${p.id}/`)}>{p.title}</a></h3><p>{p.summary}</p><div class="project-actions"><a href={sitePath(`projects/${p.id}/`)}>Show details</a><ExternalLink class={p.kind === "game" ? "button" : undefined} href={p.url}>{p.kind === 'game' ? 'Play game' : 'Launch project'} ↗</ExternalLink></div></article>)}</div></section>;
   })}</>}
 </Layout>

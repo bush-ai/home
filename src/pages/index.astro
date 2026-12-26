@@ -3,25 +3,48 @@ import { sitePath } from '../base.js';
 import ExternalLink from '../components/ExternalLink.astro';
 import EventCalendar from '../components/EventCalendar.astro';
 import Thumbnail from '../components/Thumbnail.astro';
+import ProjectThumbnail from '../components/ProjectThumbnail.astro';
+import Portrait from '../components/Portrait.astro';
 import Layout from '../layouts/Layout.astro';
-import {data, recent} from '../data.js';
-const updates = recent(data.community.filter(item => item.status === 'confirmed'));
+import { data, event, player, recent } from '../data.js';
+
 const today = new Date().toISOString().slice(0, 10);
-const upcoming = data.events.filter(e => e.state === 'scheduled' && (e.endDate || e.startDate) >= today).sort((a,b) => a.startDate.localeCompare(b.startDate));
+const updates = recent(data.community.filter(item => item.status === 'confirmed')).slice(0, 3);
+const next = data.events.filter(e => e.state === 'scheduled' && e.startDate && (e.endDate || e.startDate) >= today && e.bushParticipation !== 'not-entered').sort((a, b) => a.startDate.localeCompare(b.startDate))[0];
+const result = data.results.filter(r => r.score && (r.playedOn || event(r.eventId)?.startDate)).sort((a, b) => {
+  const date = r => r.playedOn || event(r.eventId).startDate;
+  return date(b).localeCompare(date(a));
+})[0];
+const lineup = data.rosters.filter(r => r.state === 'current').flatMap(r => r.members.filter(m => m.role === 'player').map(m => m.playerId));
+const featured = data.projects.find(p => p.id === 'jace-santa-game' && p.status === 'confirmed');
+const dateLabel = date => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(date));
 ---
 <Layout title="Home">
   <div class="home-intro">
-    <div><span class="eyebrow">Independent coverage - Call of Duty Challengers</span><h1>THE BUSH</h1><p class="home-deck">The schedule, results and latest from the Bush community.</p></div>
-    <a class="home-intro-link" href={sitePath("events/")}>Events &amp; results</a>
+    <div><span class="eyebrow">Call of Duty Challengers</span><h1>THE BUSH</h1><p class="home-deck">Independent coverage of Bush esports.</p></div>
   </div>
-  <section class="section home-updates" aria-labelledby="updates-heading">
-    <div class="home-section-heading"><div><span class="eyebrow">Around the Bush</span><h2 id="updates-heading">Latest updates</h2></div><a href={sitePath("community/")}>More from the community</a></div>
-    {updates.length ? <div class="grid">{updates.slice(0,3).map(item => <article class="card update-card"><Thumbnail item={item} /><span class="tag">@{item.author} - {item.publishedOn || 'Date unavailable'}</span><h3><ExternalLink class="title" href={item.url}>{item.title}</ExternalLink></h3><p>{item.summary}</p></article>)}</div> : <p class="muted">No updates available yet.</p>}
-  </section>
-  <EventCalendar />
-  <section class="section home-agenda" aria-labelledby="upcoming-heading">
-    <div class="home-section-heading"><h2 id="upcoming-heading">Upcoming dates</h2><a href={sitePath("events/")}>Full schedule &amp; results</a></div>
-    {upcoming.length ? <div class="grid">{upcoming.slice(0,3).map(e => <article class="item"><span class="tag">{e.startDate}{e.endDate && e.endDate !== e.startDate && ` - ${e.endDate}`}</span><h3><ExternalLink class="title" href={e.sources[0].url}>{e.title}</ExternalLink></h3><p class="muted">Bush participation: {e.bushParticipation}</p></article>)}</div> : <p class="muted">No upcoming dates currently available. Browse the calendar or full schedule for recorded events.</p>}
-  </section>
-  <section class="section home-explore"><div><span class="eyebrow">Go deeper</span><h2>Follow the team</h2></div><div class="home-explore-links"><a href={sitePath("roster/")}>Meet the roster</a><a href={sitePath("stats/")}>Explore player stats</a><a href={sitePath("community/")}>Community clips &amp; posts</a></div></section>
+  <div class="hub-strip">
+    <article class="card">
+      <span class="eyebrow">Upcoming event</span>
+      {next ? <><strong class="hub-number">{dateLabel(next.startDate)}{next.endDate && next.endDate !== next.startDate && ` – ${dateLabel(next.endDate)}`}</strong><h3>{next.title}</h3><p>Bush participation {next.bushParticipation}</p></> : <p>No upcoming event dates available.</p>}
+      <a href="#schedule">Full calendar</a>
+    </article>
+    <article class="card">
+      <span class="eyebrow">Recent result</span>
+      {result ? <><strong class="hub-number" data-outcome={result.outcome}>{result.score.bush} – {result.score.opponent}</strong><h3>Bush vs. {result.opponent || 'opponent unavailable'}</h3><p>{event(result.eventId)?.title}</p></> : <p>No scored results available.</p>}
+      <a href={sitePath('events/#results')}>Tournament results</a>
+    </article>
+  </div>
+  <div class="hub-editorial">
+    <section class="section" aria-labelledby="updates-heading">
+      <div class="home-section-heading"><h2 id="updates-heading">Latest from the Bush</h2><a href={sitePath('community/')}>Community</a></div>
+      {updates.map(item => <article class="hub-update"><Thumbnail item={item} /><div><small>{item.publishedOn || 'Date unavailable'}{item.author && ` · @${item.author.replace(/^@/, '')}`}</small><h3><ExternalLink href={item.url}>{item.title}</ExternalLink></h3>{item.summary && <p>{item.summary}</p>}</div></article>)}
+    </section>
+    <section class="section" aria-labelledby="lineup-heading">
+      <div class="home-section-heading"><h2 id="lineup-heading">The roster</h2><a href={sitePath('roster/')}>Full roster</a></div>
+      <div class="hub-roster">{[...new Set(lineup)].map(id => <a href={sitePath(`players/${id}/`)}><Portrait id={id} name={player(id).handle} /><strong>{player(id).handle}</strong></a>)}</div>
+    </section>
+  </div>
+  {featured && <section class="section hub-feature"><ProjectThumbnail project={featured} /><div><span class="eyebrow">Featured from BushAI</span><h2>{featured.title}</h2><p>{featured.summary}</p><ExternalLink class="button" href={featured.url}>Play game</ExternalLink> <a href={sitePath('projects/#arcade')}>Bush Arcade</a></div></section>}
+  <div id="schedule"><EventCalendar /></div>
 </Layout>

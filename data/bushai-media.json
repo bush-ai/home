@@ -4,7 +4,7 @@
     {
       "id": "x-2136185040895664289",
       "status": "confirmed",
-      "verifiedAt": "2026-12-25T05:10:39Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://api.fxtwitter.com/BushIntel1A/status/2136185040895664289",
@@ -20,6 +20,11 @@
           "url": "https://pbs.twimg.com/amplify_video_thumb/2136184591845040128/img/OVrBztc4oE8r-Onp.jpg",
           "checkedAt": "2026-12-25T01:03:03Z",
           "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/BushIntel1A/status/2136185040895664289",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
         }
       ],
       "title": "Burn This Shit Down",
@@ -44,6 +49,14 @@
           "likes": 11,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2136185040895664289",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 708,
+          "likes": 12,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -56,7 +69,7 @@
     {
       "id": "x-2135851431223603345",
       "status": "confirmed",
-      "verifiedAt": "2026-12-25T05:10:39Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
@@ -77,6 +90,11 @@
           "url": "https://pbs.twimg.com/media/HaQRVHuXMAASGJC.jpg?name=orig",
           "checkedAt": "2026-12-25T01:03:09Z",
           "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/BushIntel1A/status/2135851431223603345",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
         }
       ],
       "title": "The Bush has a new home",
@@ -101,6 +119,14 @@
           "likes": 53,
           "reposts": 2,
           "replies": 5
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2135851431223603345",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 24794,
+          "likes": 53,
+          "reposts": 2,
+          "replies": 5
         }
       ],
       "thumbnail": {
@@ -113,7 +139,7 @@
     {
       "id": "x-2134862725540970759",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2134862725540970759",
@@ -132,7 +158,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2134862725540970759",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -156,6 +182,14 @@
           "likes": 38,
           "reposts": 2,
           "replies": 3
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2134862725540970759",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 11296,
+          "likes": 38,
+          "reposts": 2,
+          "replies": 3
         }
       ],
       "thumbnail": {
@@ -167,7 +201,7 @@
     {
       "id": "x-2135487239606182246",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2135487239606182246",
@@ -186,7 +220,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2135487239606182246",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -210,6 +244,14 @@
           "likes": 6,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2135487239606182246",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 589,
+          "likes": 6,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -221,7 +263,7 @@
     {
       "id": "x-2135074280882716714",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2135074280882716714",
@@ -240,7 +282,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2135074280882716714",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -264,6 +306,14 @@
           "likes": 11,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2135074280882716714",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 514,
+          "likes": 11,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -275,7 +325,7 @@
     {
       "id": "x-2133886513137983709",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2133886513137983709",
@@ -294,7 +344,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2133886513137983709",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -318,6 +368,14 @@
           "likes": 301,
           "reposts": 10,
           "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2133886513137983709",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 40898,
+          "likes": 301,
+          "reposts": 10,
+          "replies": 2
         }
       ],
       "thumbnail": {
@@ -329,7 +387,7 @@
     {
       "id": "x-2055365616857485610",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:43:37Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2055365616857485610",
@@ -348,7 +406,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2055365616857485610",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -372,6 +430,14 @@
           "likes": 871,
           "reposts": 20,
           "replies": 3
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2055365616857485610",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 134526,
+          "likes": 871,
+          "reposts": 20,
+          "replies": 3
         }
       ],
       "thumbnail": {
@@ -383,7 +449,7 @@
     {
       "id": "x-2134435889715773693",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2134435889715773693",
@@ -402,7 +468,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2134435889715773693",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -426,6 +492,14 @@
           "likes": 15,
           "reposts": 1,
           "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2134435889715773693",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 1180,
+          "likes": 15,
+          "reposts": 1,
+          "replies": 1
         }
       ],
       "thumbnail": {
@@ -437,7 +511,7 @@
     {
       "id": "x-2134457530453549103",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2134457530453549103",
@@ -456,7 +530,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2134457530453549103",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -480,6 +554,14 @@
           "likes": 5,
           "reposts": 1,
           "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2134457530453549103",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 709,
+          "likes": 5,
+          "reposts": 1,
+          "replies": 2
         }
       ],
       "thumbnail": {
@@ -491,7 +573,7 @@
     {
       "id": "x-2133376325771755680",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2133376325771755680",
@@ -510,7 +592,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2133376325771755680",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -534,6 +616,14 @@
           "likes": 34,
           "reposts": 4,
           "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2133376325771755680",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 5240,
+          "likes": 34,
+          "reposts": 4,
+          "replies": 2
         }
       ],
       "thumbnail": {
@@ -545,7 +635,7 @@
     {
       "id": "x-2135054431825830331",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:38:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://www.nitter.gq/BushIntel1A/status/2135054431825830331",
@@ -564,7 +654,7 @@
         },
         {
           "url": "https://x.com/BushIntel1A/status/2135054431825830331",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         }
       ],
@@ -588,6 +678,14 @@
           "likes": 69,
           "reposts": 1,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2135054431825830331",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 4554,
+          "likes": 68,
+          "reposts": 1,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -599,11 +697,11 @@
     {
       "id": "x-2135502730512810137",
       "status": "confirmed",
-      "verifiedAt": "2026-12-25T05:10:39Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2135502730512810137",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -644,6 +742,14 @@
           "likes": 29,
           "reposts": 2,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2135502730512810137",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 19829,
+          "likes": 29,
+          "reposts": 2,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -656,11 +762,11 @@
     {
       "id": "x-2135191356608049569",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2135191356608049569",
-          "checkedAt": "2026-12-23T19:38:16Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API"
         },
         {
@@ -683,6 +789,14 @@
           "likes": 27,
           "reposts": 1,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2135191356608049569",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 1284,
+          "likes": 27,
+          "reposts": 1,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -694,11 +808,11 @@
     {
       "id": "x-2134684247424221256",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2134684247424221256",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -721,6 +835,14 @@
           "likes": 11,
           "reposts": 1,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2134684247424221256",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 478,
+          "likes": 11,
+          "reposts": 1,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -732,11 +854,11 @@
     {
       "id": "x-2134392899445948598",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2134392899445948598",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -759,6 +881,14 @@
           "likes": 1,
           "reposts": 0,
           "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2134392899445948598",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 119,
+          "likes": 1,
+          "reposts": 0,
+          "replies": 1
         }
       ],
       "thumbnail": {
@@ -770,11 +900,11 @@
     {
       "id": "x-2134316627566960653",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2134316627566960653",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -797,6 +927,14 @@
           "likes": 12,
           "reposts": 2,
           "replies": 3
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2134316627566960653",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 1478,
+          "likes": 12,
+          "reposts": 2,
+          "replies": 3
         }
       ],
       "thumbnail": {
@@ -808,11 +946,11 @@
     {
       "id": "x-2133559632249651556",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2133559632249651556",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -835,6 +973,14 @@
           "likes": 0,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2133559632249651556",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 72,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -846,11 +992,11 @@
     {
       "id": "x-2133503018389979543",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2133503018389979543",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -870,6 +1016,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2133503018389979543",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 26,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2133503018389979543",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 29,
           "likes": 2,
           "reposts": 0,
           "replies": 0
@@ -922,11 +1076,11 @@
     {
       "id": "x-2132538582510293319",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2132538582510293319",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -949,6 +1103,14 @@
           "likes": 5,
           "reposts": 1,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2132538582510293319",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 669,
+          "likes": 5,
+          "reposts": 1,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -960,11 +1122,11 @@
     {
       "id": "x-2132168535334060314",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2132168535334060314",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -987,6 +1149,14 @@
           "likes": 34,
           "reposts": 0,
           "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2132168535334060314",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 1624,
+          "likes": 34,
+          "reposts": 0,
+          "replies": 1
         }
       ],
       "thumbnail": {
@@ -998,11 +1168,11 @@
     {
       "id": "x-2132141731336601794",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2132141731336601794",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1025,6 +1195,14 @@
           "likes": 12,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2132141731336601794",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 2554,
+          "likes": 12,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -1036,11 +1214,11 @@
     {
       "id": "x-2131993548945788985",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2131993548945788985",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1063,6 +1241,14 @@
           "likes": 2,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2131993548945788985",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 26,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -1074,11 +1260,11 @@
     {
       "id": "x-2131795206500458683",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2131795206500458683",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1101,6 +1287,14 @@
           "likes": 49,
           "reposts": 1,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2131795206500458683",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 23256,
+          "likes": 49,
+          "reposts": 1,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -1112,11 +1306,11 @@
     {
       "id": "x-2131579072887058875",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2131579072887058875",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1139,6 +1333,14 @@
           "likes": 12,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2131579072887058875",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 513,
+          "likes": 12,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -1150,11 +1352,11 @@
     {
       "id": "x-2131226202585309387",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2131226202585309387",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1177,6 +1379,14 @@
           "likes": 55,
           "reposts": 2,
           "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2131226202585309387",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 5014,
+          "likes": 55,
+          "reposts": 2,
+          "replies": 2
         }
       ],
       "thumbnail": {
@@ -1188,11 +1398,11 @@
     {
       "id": "x-2131213250813726762",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2131213250813726762",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1215,6 +1425,14 @@
           "likes": 9,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2131213250813726762",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 707,
+          "likes": 9,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -1226,11 +1444,11 @@
     {
       "id": "x-2131142997869985838",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2131142997869985838",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1253,6 +1471,14 @@
           "likes": 15,
           "reposts": 1,
           "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2131142997869985838",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 2809,
+          "likes": 15,
+          "reposts": 1,
+          "replies": 1
         }
       ],
       "thumbnail": {
@@ -1264,11 +1490,11 @@
     {
       "id": "x-2130830612239888868",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2130830612239888868",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1291,6 +1517,14 @@
           "likes": 21,
           "reposts": 1,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2130830612239888868",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 553,
+          "likes": 21,
+          "reposts": 1,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -1302,11 +1536,11 @@
     {
       "id": "x-2130743673503600819",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2130743673503600819",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1329,6 +1563,14 @@
           "likes": 51,
           "reposts": 4,
           "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2130743673503600819",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 4231,
+          "likes": 51,
+          "reposts": 4,
+          "replies": 2
         }
       ],
       "thumbnail": {
@@ -1340,11 +1582,11 @@
     {
       "id": "x-2130484202231545962",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2130484202231545962",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1367,6 +1609,14 @@
           "likes": 1,
           "reposts": 0,
           "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2130484202231545962",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 56,
+          "likes": 1,
+          "reposts": 0,
+          "replies": 0
         }
       ],
       "thumbnail": {
@@ -1378,11 +1628,11 @@
     {
       "id": "x-2130479602124619872",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2130479602124619872",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1405,6 +1655,14 @@
           "likes": 11,
           "reposts": 0,
           "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2130479602124619872",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 585,
+          "likes": 11,
+          "reposts": 0,
+          "replies": 2
         }
       ],
       "thumbnail": {
@@ -1416,11 +1674,11 @@
     {
       "id": "x-2130384349052711410",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2130384349052711410",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1440,6 +1698,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2130384349052711410",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 1024,
+          "likes": 14,
+          "reposts": 1,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2130384349052711410",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 1025,
           "likes": 14,
           "reposts": 1,
           "replies": 0
@@ -1492,11 +1758,11 @@
     {
       "id": "x-2130091725083550112",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2130091725083550112",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1516,6 +1782,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2130091725083550112",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 5120,
+          "likes": 21,
+          "reposts": 3,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2130091725083550112",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 5122,
           "likes": 21,
           "reposts": 3,
           "replies": 0
@@ -1568,11 +1842,11 @@
     {
       "id": "x-2129955532102607012",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2129955532102607012",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1592,6 +1866,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2129955532102607012",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 790,
+          "likes": 11,
+          "reposts": 2,
+          "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2129955532102607012",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 791,
           "likes": 11,
           "reposts": 2,
           "replies": 1
@@ -1872,11 +2154,11 @@
     {
       "id": "x-2128476567039041769",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2128476567039041769",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -1896,6 +2178,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2128476567039041769",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 17060,
+          "likes": 26,
+          "reposts": 1,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2128476567039041769",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 17062,
           "likes": 26,
           "reposts": 1,
           "replies": 0
@@ -2176,11 +2466,11 @@
     {
       "id": "x-2127441276886757665",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2127441276886757665",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2200,6 +2490,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2127441276886757665",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 6659,
+          "likes": 72,
+          "reposts": 2,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2127441276886757665",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 6660,
           "likes": 72,
           "reposts": 2,
           "replies": 0
@@ -2252,11 +2550,11 @@
     {
       "id": "x-2127119382715531670",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2127119382715531670",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2276,6 +2574,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2127119382715531670",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 6908,
+          "likes": 23,
+          "reposts": 4,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2127119382715531670",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 6909,
           "likes": 23,
           "reposts": 4,
           "replies": 0
@@ -2366,11 +2672,11 @@
     {
       "id": "x-2058375168804717009",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2058375168804717009",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2393,6 +2699,14 @@
           "likes": 717,
           "reposts": 7,
           "replies": 6
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2058375168804717009",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 138894,
+          "likes": 717,
+          "reposts": 7,
+          "replies": 6
         }
       ],
       "thumbnail": {
@@ -2404,11 +2718,11 @@
     {
       "id": "x-2085422958244229369",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2085422958244229369",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2428,6 +2742,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2085422958244229369",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 82505,
+          "likes": 267,
+          "reposts": 7,
+          "replies": 8
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2085422958244229369",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 82506,
           "likes": 267,
           "reposts": 7,
           "replies": 8
@@ -2480,11 +2802,11 @@
     {
       "id": "x-2094539101118644529",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2094539101118644529",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2504,6 +2826,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2094539101118644529",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 70043,
+          "likes": 67,
+          "reposts": 0,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2094539101118644529",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 70044,
           "likes": 67,
           "reposts": 0,
           "replies": 0
@@ -2594,11 +2924,11 @@
     {
       "id": "x-2061242796674088968",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2061242796674088968",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2618,6 +2948,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2061242796674088968",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 45691,
+          "likes": 230,
+          "reposts": 9,
+          "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2061242796674088968",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 45693,
           "likes": 230,
           "reposts": 9,
           "replies": 1
@@ -2745,11 +3083,11 @@
     {
       "id": "x-2055143257244323965",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2055143257244323965",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2772,6 +3110,14 @@
           "likes": 298,
           "reposts": 2,
           "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2055143257244323965",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 33756,
+          "likes": 298,
+          "reposts": 2,
+          "replies": 1
         }
       ],
       "thumbnail": {
@@ -2783,11 +3129,11 @@
     {
       "id": "x-2055106098135245179",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2055106098135245179",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2810,6 +3156,14 @@
           "likes": 224,
           "reposts": 1,
           "replies": 7
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2055106098135245179",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 32564,
+          "likes": 224,
+          "reposts": 1,
+          "replies": 7
         }
       ],
       "thumbnail": {
@@ -2821,11 +3175,11 @@
     {
       "id": "x-2056241794279518214",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2056241794279518214",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2845,6 +3199,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2056241794279518214",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 31293,
+          "likes": 506,
+          "reposts": 18,
+          "replies": 5
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2056241794279518214",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 31297,
           "likes": 506,
           "reposts": 18,
           "replies": 5
@@ -2935,11 +3297,11 @@
     {
       "id": "x-2121014645976605173",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2121014645976605173",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -2959,6 +3321,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2121014645976605173",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 27669,
+          "likes": 151,
+          "reposts": 3,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2121014645976605173",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 27670,
           "likes": 151,
           "reposts": 3,
           "replies": 2
@@ -3087,11 +3457,11 @@
     {
       "id": "x-2047099660490207584",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2047099660490207584",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -3111,6 +3481,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2047099660490207584",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 25673,
+          "likes": 14,
+          "reposts": 0,
+          "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2047099660490207584",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 25674,
           "likes": 14,
           "reposts": 0,
           "replies": 1
@@ -3163,11 +3541,11 @@
     {
       "id": "x-2055795450251239512",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2055795450251239512",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -3187,6 +3565,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2055795450251239512",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 22794,
+          "likes": 265,
+          "reposts": 2,
+          "replies": 5
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2055795450251239512",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 22798,
           "likes": 265,
           "reposts": 2,
           "replies": 5
@@ -3353,11 +3739,11 @@
     {
       "id": "x-2114006004006621432",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2114006004006621432",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -3377,6 +3763,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2114006004006621432",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 19288,
+          "likes": 51,
+          "reposts": 2,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2114006004006621432",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 19289,
           "likes": 51,
           "reposts": 2,
           "replies": 0
@@ -3505,11 +3899,11 @@
     {
       "id": "x-2058225246579147260",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2058225246579147260",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -3529,6 +3923,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2058225246579147260",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 17648,
+          "likes": 110,
+          "reposts": 0,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2058225246579147260",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 17649,
           "likes": 110,
           "reposts": 0,
           "replies": 2
@@ -3657,11 +4059,11 @@
     {
       "id": "x-2056192442483736702",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2056192442483736702",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -3684,6 +4086,14 @@
           "likes": 172,
           "reposts": 0,
           "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2056192442483736702",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 15483,
+          "likes": 172,
+          "reposts": 0,
+          "replies": 1
         }
       ],
       "thumbnail": {
@@ -3695,11 +4105,11 @@
     {
       "id": "x-2043868787095511528",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2043868787095511528",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -3720,6 +4130,14 @@
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 15390,
           "likes": 112,
+          "reposts": 0,
+          "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2043868787095511528",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 15390,
+          "likes": 111,
           "reposts": 0,
           "replies": 1
         }
@@ -3885,11 +4303,11 @@
     {
       "id": "x-2124975680228090148",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2124975680228090148",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -3909,6 +4327,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2124975680228090148",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 13530,
+          "likes": 32,
+          "reposts": 1,
+          "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2124975680228090148",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 13531,
           "likes": 32,
           "reposts": 1,
           "replies": 1
@@ -3999,11 +4425,11 @@
     {
       "id": "x-2079383373915545966",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2079383373915545966",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -4023,6 +4449,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2079383373915545966",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 12596,
+          "likes": 368,
+          "reposts": 1,
+          "replies": 5
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2079383373915545966",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 12597,
           "likes": 368,
           "reposts": 1,
           "replies": 5
@@ -4303,11 +4737,11 @@
     {
       "id": "x-2017798065697013952",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2017798065697013952",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -4330,6 +4764,14 @@
           "likes": 147,
           "reposts": 7,
           "replies": 6
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2017798065697013952",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 10393,
+          "likes": 147,
+          "reposts": 7,
+          "replies": 6
         }
       ],
       "thumbnail": {
@@ -4341,11 +4783,11 @@
     {
       "id": "x-2126370835267223922",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2126370835267223922",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -4365,6 +4807,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2126370835267223922",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 9959,
+          "likes": 48,
+          "reposts": 1,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2126370835267223922",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 9961,
           "likes": 48,
           "reposts": 1,
           "replies": 0
@@ -4569,11 +5019,11 @@
     {
       "id": "x-2124904904716120547",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2124904904716120547",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -4593,6 +5043,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2124904904716120547",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 9399,
+          "likes": 60,
+          "reposts": 0,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2124904904716120547",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 9401,
           "likes": 60,
           "reposts": 0,
           "replies": 0
@@ -4759,11 +5217,11 @@
     {
       "id": "x-2058034951648321916",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2058034951648321916",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -4783,6 +5241,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2058034951648321916",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 8494,
+          "likes": 167,
+          "reposts": 0,
+          "replies": 3
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2058034951648321916",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 8495,
           "likes": 167,
           "reposts": 0,
           "replies": 3
@@ -4949,11 +5415,11 @@
     {
       "id": "x-2114871987138891930",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2114871987138891930",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -4974,6 +5440,14 @@
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 8037,
           "likes": 38,
+          "reposts": 1,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2114871987138891930",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 8037,
+          "likes": 37,
           "reposts": 1,
           "replies": 0
         }
@@ -5861,11 +6335,11 @@
     {
       "id": "x-2122144401938096311",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T19:44:16Z",
+      "verifiedAt": "2026-12-26T01:23:24Z",
       "sources": [
         {
           "url": "https://x.com/BushIntel1A/status/2122144401938096311",
-          "checkedAt": "2026-12-23T19:43:37Z",
+          "checkedAt": "2026-12-26T01:23:24Z",
           "label": "X post read via X API (user timeline)"
         },
         {
@@ -5885,6 +6359,14 @@
           "sourceUrl": "https://x.com/BushIntel1A/status/2122144401938096311",
           "observedAt": "2026-12-23T19:43:37Z",
           "views": 4848,
+          "likes": 40,
+          "reposts": 0,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2122144401938096311",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 4849,
           "likes": 40,
           "reposts": 0,
           "replies": 0
@@ -5970,6 +6452,82 @@
         "url": "https://pbs.twimg.com/amplify_video_thumb/2042971145150881792/img/_IbfiVHoYbyO5pib.jpg",
         "sourceUrl": "https://x.com/BushIntel1A/status/2042971202658947374",
         "verifiedAt": "2026-12-23T19:44:16Z"
+      }
+    },
+    {
+      "id": "x-2136327654106087744",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:24:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2136327654106087744",
+          "checkedAt": "2026-12-26T01:22:58Z",
+          "label": "X post read via X API (user timeline)"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2136327540599844864/img/1_21-HeXGm2EfSMx.jpg",
+          "checkedAt": "2026-12-26T01:24:33Z",
+          "label": "Still image/poster from this post's media metadata; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Jace Saves Christmas is officially live.",
+      "kind": "video",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2136327654106087744",
+      "publishedOn": "2026-12-25",
+      "summary": "Jace Saves Christmas is officially live. @tBushGaming @JaceHumberson",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2136327654106087744",
+          "observedAt": "2026-12-26T01:22:58Z",
+          "views": 876,
+          "likes": 11,
+          "reposts": 0,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136327540599844864/img/1_21-HeXGm2EfSMx.jpg",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2136327654106087744",
+        "verifiedAt": "2026-12-26T01:24:33Z"
+      }
+    },
+    {
+      "id": "x-2135861051258532031",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:24:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2135861051258532031",
+          "checkedAt": "2026-12-26T01:22:58Z",
+          "label": "X post read via X API (user timeline)"
+        },
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HaQaTefWoAABaa4.jpg",
+          "checkedAt": "2026-12-26T01:24:33Z",
+          "label": "Still image/poster from this post's media metadata; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "BushAI video reply (2026-12-23)",
+      "kind": "video",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2135861051258532031",
+      "publishedOn": "2026-12-23",
+      "summary": "Reply to @tBushGaming. Includes attached media.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2135861051258532031",
+          "observedAt": "2026-12-26T01:22:58Z",
+          "views": 217,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HaQaTefWoAABaa4.jpg",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2135861051258532031",
+        "verifiedAt": "2026-12-26T01:24:33Z"
       }
     }
   ]
