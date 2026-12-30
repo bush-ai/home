@@ -1,0 +1,335 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Current Bush players: MW4 individual match history (all teams)",
+  "description": "One record per verified player and match, with scores expressed from their actual team perspective. Separate from Bush-only results.json. A null mapId is a published series-scope statistic; never add series and map rows together. Empty statRows indicates unknown individual values, not zero.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "records"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "matchId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "playerId": {
+            "enum": [
+              "capsidal",
+              "cwadz",
+              "ojohnny",
+              "wrecks"
+            ]
+          },
+          "eventId": {
+            "enum": [
+              "mw4-na-cup-1",
+              "mw4-na-cup-2",
+              "mw4-na-cup-3",
+              "mw4-na-cup-4",
+              "bush-5k-cup-2026"
+            ]
+          },
+          "team": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+          },
+          "opponent": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "score": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "team": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "opponent": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                },
+                "required": [
+                  "team",
+                  "opponent"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "outcome": {
+            "enum": [
+              "win",
+              "loss",
+              "draw",
+              "forfeit-win",
+              "forfeit-loss",
+              "unknown"
+            ]
+          },
+          "playedOn": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "maps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "number": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "name": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "mode": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "score": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "team": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "opponent": {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      },
+                      "required": [
+                        "team",
+                        "opponent"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "id",
+                "number",
+                "name",
+                "mode",
+                "score"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          },
+          "statRows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "mapId": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "metrics": {
+                  "type": "object",
+                  "properties": {
+                    "kills": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "deaths": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "assists": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "damage": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "firstBloods": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "hillSeconds": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "kd": {
+                      "type": "number",
+                      "minimum": 0
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false,
+                  "minProperties": 1
+                },
+                "status": {
+                  "enum": [
+                    "confirmed",
+                    "incomplete"
+                  ]
+                },
+                "sourceUrl": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                },
+                "verifiedAt": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                }
+              },
+              "required": [
+                "mapId",
+                "metrics",
+                "status",
+                "sourceUrl",
+                "verifiedAt"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0
+          },
+          "status": {
+            "enum": [
+              "confirmed",
+              "incomplete"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https://"
+                },
+                "checkedAt": {
+                  "type": "string",
+                  "format": "date-time",
+                  "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                }
+              },
+              "required": [
+                "url",
+                "checkedAt"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "verifiedAt": {
+            "type": "string",
+            "format": "date-time",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}Z$"
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+          }
+        },
+        "required": [
+          "id",
+          "matchId",
+          "playerId",
+          "eventId",
+          "team",
+          "opponent",
+          "score",
+          "outcome",
+          "playedOn",
+          "maps",
+          "statRows",
+          "status",
+          "sources",
+          "verifiedAt",
+          "note"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    }
+  },
+  "additionalProperties": false
+}

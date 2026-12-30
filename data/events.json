@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "mw4-na-cup-1",
+      "title": "MW4 NA Challengers Cup 1",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:58:33Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%201/NA/",
+          "checkedAt": "2026-12-23T03:58:33Z"
+        }
+      ],
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "note": "Placements: Telluride Bush Gaming and Telluride Bush B both finished tied 7th–8th."
+    },
+    {
+      "id": "mw4-na-cup-2",
+      "title": "MW4 NA Challengers Cup 2",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:58:33Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T03:58:33Z"
+        }
+      ],
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-22",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "note": "Placements: Telluride Bush Gaming tied 5th–6th; Telluride Bush B tied 7th–8th."
+    },
+    {
+      "id": "mw4-na-cup-3",
+      "title": "MW4 NA Challengers Cup 3",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:58:33Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T03:58:33Z"
+        }
+      ],
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "note": "Placements: Telluride Bush Gaming finished 3rd; Telluride Bush B tied 5th–6th."
+    },
+    {
+      "id": "mw4-na-cup-4",
+      "title": "MW4 NA Challengers Cup 4",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:58:33Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%204/NA/",
+          "checkedAt": "2026-12-23T03:58:33Z"
+        }
+      ],
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "note": "Placement: Telluride Bush Gaming tied 9th–16th."
+    },
+    {
+      "id": "mw4-na-minor-1-qualifier",
+      "title": "NA Minor I Challengers Qualifier",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.faceit.com/en/codmw4/tournaments",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://teapawt.net/FACEIT/reposts",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-05",
+      "startsAt": "2027-01-04T21:00:00Z",
+      "timeZone": "UTC",
+      "state": "scheduled",
+      "bushParticipation": "unconfirmed",
+      "note": "Bush entry and match details are not confirmed."
+    },
+    {
+      "id": "mw4-minor-1-pro-am",
+      "title": "Minor I Online Tournament (Pro-Am)",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "scheduled",
+      "bushParticipation": "unconfirmed",
+      "note": "Bush qualification and entry are not confirmed."
+    },
+    {
+      "id": "mw4-na-elite-1-qualifier",
+      "title": "NA Challengers Elite Qualifier #1",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.callofdutyleague.com/en-us/challengers/schedule",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "scheduled",
+      "bushParticipation": "unconfirmed",
+      "note": "Bush entry and match details are not confirmed."
+    },
+    {
+      "id": "mw4-na-cup-5",
+      "title": "MW4 NA Challengers Cup 5",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.faceit.com/en/codmw4/tournaments",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.callofdutyleague.com/en-us/challengers/schedule",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "startDate": "2027-01-23",
+      "endDate": null,
+      "startsAt": "2027-01-23T17:00:00Z",
+      "timeZone": "UTC",
+      "state": "scheduled",
+      "bushParticipation": "unconfirmed",
+      "note": "Bush entry and match details are not confirmed."
+    },
+    {
+      "id": "mw4-na-cup-6",
+      "title": "MW4 NA Challengers Cup 6",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.callofdutyleague.com/en-us/challengers/schedule",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "startDate": "2027-02-06",
+      "endDate": null,
+      "startsAt": null,
+      "timeZone": null,
+      "state": "scheduled",
+      "bushParticipation": "unconfirmed",
+      "note": "Bush entry and match details are not confirmed."
+    },
+    {
+      "id": "bush-5k-cup-2026",
+      "title": "Bush $5K Cup Invitational",
+      "region": "NA",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/tBushGaming",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-22",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "completed",
+      "bushParticipation": "confirmed"
+    },
+    {
+      "id": "bo7-2026-na-cup-3",
+      "title": "BO7 NA Challengers Cup 3 (2026 season)",
+      "region": "NA",
+      "startDate": "2025-12-20",
+      "endDate": "2025-12-21",
+      "startsAt": null,
+      "timeZone": null,
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:40:17Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        },
+        {
+          "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2026/Cup/3/North_America",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        }
+      ],
+      "note": "Historical Black Ops 7 season. Telluride Bush Gaming finished 1st. Four published Bush series with Capsidal data; not MW4."
+    },
+    {
+      "id": "bo7-2026-atlanta-open",
+      "title": "BO7 Challengers Atlanta Open, Major 3 (2026 season)",
+      "region": "NA",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-17",
+      "startsAt": null,
+      "timeZone": "America/New_York",
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:40:17Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/bo7/events/2026%20Major%203%20-%20Atlanta%20Open/",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        },
+        {
+          "url": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2026/Open/Atlanta",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_IhZGjtf4FE",
+          "checkedAt": "2026-12-23T17:40:17Z"
+        }
+      ],
+      "note": "Historical Black Ops 7 season. Telluride Bush Gaming won the Challengers Atlanta Open. Eleven published Bush series with Capsidal data; not MW4.",
+      "location": "Atlanta, Georgia, USA",
+      "onlineStatus": "in-person"
+    },
+    {
+      "id": "bush-owners-meeting-2026-12-28",
+      "title": "Bush Owners Meeting 65 (video release)",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137575963735027941",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "Official @tBushGaming post at 10:46 AM ET on December 28, 2026: Recording an owners meeting today, drop questions below."
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137675792733671442",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official @tBushGaming post confirms release at 6 p.m. ET."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yx-_DD7PY9U",
+          "checkedAt": "2026-12-28T23:07:36Z",
+          "label": "Published official Owners Meeting 65, video availability and chapters verified"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "checkedAt": "2026-12-28T23:07:36Z",
+          "label": "Official channel feed shows release at 6:00:25 p.m. ET."
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137685385228468588",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official X release announcement at 6:01 p.m. ET"
+        }
+      ],
+      "startDate": "2026-12-28",
+      "endDate": null,
+      "startsAt": "2026-12-28T23:00:00Z",
+      "timeZone": "America/New_York",
+      "state": "completed",
+      "bushParticipation": "confirmed",
+      "note": "Official video released at 6:00 p.m. ET; recorded Owners Meeting, not a livestream. The published video runs 50:20 and Bush discussion starts at 27:40.",
+      "onlineStatus": "online",
+      "broadcastUrl": "https://www.youtube.com/watch?v=yx-_DD7PY9U"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+import ExternalLink from './ExternalLink.astro';
+const { item, type } = Astro.props;
+const category = type || (item.kind === 'video' ? 'video' : item.kind === 'story' ? 'story' : item.platform === 'twitch' ? 'clip' : 'post');
+const platform = { twitch: 'Twitch', x: 'X', youtube: 'YouTube', reddit: 'Reddit' }[item.platform] || item.platform;
+---
+{item.thumbnail && <ExternalLink class={`thumbnail-link thumbnail-${category}`} href={item.url} aria-label={`View ${item.title} on ${platform}`}>
+  <img src={item.thumbnail.url} alt={item.thumbnail.alt || ''} loading="lazy" onerror="this.parentElement.remove()" />
+</ExternalLink>}

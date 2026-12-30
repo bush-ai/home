@@ -1,0 +1,55 @@
+---
+import { sitePath } from '../base.js';
+import ExternalLink from '../components/ExternalLink.astro';
+import EventCalendar from '../components/EventCalendar.astro';
+import Thumbnail from '../components/Thumbnail.astro';
+import Portrait from '../components/Portrait.astro';
+import Layout from '../layouts/Layout.astro';
+import TheCord from '../components/TheCord.astro';
+import FeaturedCarousel from '../components/FeaturedCarousel.astro';
+import CreatorBanner from '../components/CreatorBanner.astro';
+import { data, event, player, recent } from '../data.js';
+
+import '../styles/home.css';
+
+const today = new Date().toISOString().slice(0, 10);
+const updates = recent(data.community.filter(item => item.status === 'confirmed')).slice(0, 3);
+const next = data.events.filter(e => e.state === 'scheduled' && e.startDate && (e.endDate || e.startDate) >= today && e.bushParticipation !== 'not-entered').sort((a, b) => a.startDate.localeCompare(b.startDate))[0];
+const result = data.results.filter(r => r.score && (r.playedOn || event(r.eventId)?.startDate)).sort((a, b) => {
+  const date = r => r.playedOn || event(r.eventId).startDate;
+  return date(b).localeCompare(date(a));
+})[0];
+const lineup = data.rosters.filter(r => r.state === 'current').flatMap(r => r.members.filter(m => m.role === 'player').map(m => m.playerId));
+const dateLabel = date => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(date));
+---
+<Layout title="Home">
+  <div class="home-intro">
+    <div><span class="eyebrow">Call of Duty Challengers</span><h1>THE BUSH</h1><p class="home-deck">Independent coverage of Bush esports.</p></div>
+  </div>
+  <FeaturedCarousel nextEvent={next} />
+  <div class="hub-strip">
+    <article class="card">
+      <span class="eyebrow">Upcoming event</span>
+      {next ? <><strong class="hub-number">{dateLabel(next.startDate)}{next.endDate && next.endDate !== next.startDate && ` – ${dateLabel(next.endDate)}`}</strong><h3>{next.title}</h3><p>Bush participation {next.bushParticipation}</p></> : <p>No upcoming event dates available.</p>}
+      <a href="#schedule">Full calendar</a>
+    </article>
+    <article class="card">
+      <span class="eyebrow">Recent result</span>
+      {result ? <><strong class="hub-number" data-outcome={result.outcome}>{result.score.bush} – {result.score.opponent}</strong><h3>Bush vs. {result.opponent || 'opponent unavailable'}</h3><p>{event(result.eventId)?.title}</p></> : <p>No scored results available.</p>}
+      <a href={sitePath('events/#results')}>Tournament results</a>
+    </article>
+  </div>
+  <CreatorBanner />
+  <div class="hub-editorial">
+    <section class="section" aria-labelledby="updates-heading">
+      <div class="home-section-heading"><h2 id="updates-heading">Latest from the Bush</h2><a href={sitePath('community/')}>Community</a></div>
+      {updates.map(item => <article class="hub-update"><Thumbnail item={item} /><div><small>{item.publishedOn || 'Date unavailable'}{item.author && ` · @${item.author.replace(/^@/, '')}`}</small><h3><ExternalLink href={item.url}>{item.title}</ExternalLink></h3>{item.summary && <p>{item.summary}</p>}</div></article>)}
+    </section>
+    <section class="section" aria-labelledby="lineup-heading">
+      <div class="home-section-heading"><h2 id="lineup-heading">The roster</h2><a href={sitePath('roster/')}>Full roster</a></div>
+      <div class="hub-roster">{[...new Set(lineup)].map(id => <a href={sitePath(`players/${id}/`)}><Portrait id={id} name={player(id).handle} /><strong>{player(id).handle}</strong></a>)}</div>
+    </section>
+  </div>
+  <div id="schedule"><EventCalendar /></div>
+  <TheCord days={data.theCord} />
+</Layout>

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "bush-2027-2026-12-16",
+      "teamName": "Telluride Bush Gaming",
+      "season": "2027",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.sotwe.com/stoolgametime",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.nitter.cf/CDCIntel",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "state": "current",
+      "startedOn": "2026-12-16",
+      "endedOn": null,
+      "members": [
+        {
+          "playerId": "capsidal",
+          "role": "player"
+        },
+        {
+          "playerId": "cwadz",
+          "role": "player"
+        },
+        {
+          "playerId": "wrecks",
+          "role": "player"
+        },
+        {
+          "playerId": "ojohnny",
+          "role": "player"
+        },
+        {
+          "playerId": "robstro",
+          "role": "coach"
+        },
+        {
+          "playerId": "rayless",
+          "role": "coach"
+        },
+        {
+          "playerId": "sweggy",
+          "role": "coach"
+        }
+      ]
+    },
+    {
+      "id": "bush-b-2027-current",
+      "teamName": "Telluride Bush B",
+      "season": "2027",
+      "status": "incomplete",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://stats.omit.gg/teams/Telluride%20Bush%20B/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.sotwe.com/tBushGaming",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "state": "unknown",
+      "startedOn": null,
+      "endedOn": null,
+      "members": [],
+      "note": "No current Bush B roster confirmed; OMiT lists no current roster and its prior lineup is not assumed active."
+    },
+    {
+      "id": "bush-2027-2026-10-19",
+      "teamName": "Telluride Bush Gaming",
+      "season": "2027",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.barstoolsports.com/podcast-episode/T2s2x6DN0UqoKnpOIYWzjLtt",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://podscan.fm/podcasts/telluride-bush-gaming/episodes/bush-roster-reveal-owners-meeting-57",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-new-roster-prolute-departs",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "state": "former",
+      "startedOn": "2026-10-19",
+      "endedOn": null,
+      "members": [
+        {
+          "playerId": "aspekt",
+          "role": "player"
+        },
+        {
+          "playerId": "skil",
+          "role": "player"
+        },
+        {
+          "playerId": "exceed",
+          "role": "player"
+        },
+        {
+          "playerId": "ojohnny",
+          "role": "player"
+        }
+      ]
+    },
+    {
+      "id": "bush-2027-2026-11-17",
+      "teamName": "Telluride Bush Gaming",
+      "season": "2027",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://www.barstoolsports.com/shows/28238096/telluride-warlords/podcasts",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-roster-changes-challengers-cup-2",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HXWGmJ3W8AASN_P.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%202/NA/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/events/MW4%20Cup%203/NA/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "state": "former",
+      "startedOn": "2026-11-17",
+      "endedOn": null,
+      "members": [
+        {
+          "playerId": "fear",
+          "role": "player"
+        },
+        {
+          "playerId": "wrecks",
+          "role": "player"
+        },
+        {
+          "playerId": "ojohnny",
+          "role": "player"
+        },
+        {
+          "playerId": "exceed",
+          "role": "player"
+        }
+      ]
+    },
+    {
+      "id": "bush-b-2027-2026-10-25",
+      "teamName": "Telluride Bush B",
+      "season": "2027",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://pbs.twimg.com/media/HVcTmegXoAA6Qyk.jpg",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://barstoolbush.com/blogs/telluride-bush-b-roster-announced",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://stats.omit.gg/teams/Telluride%20Bush%20B/",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "state": "former",
+      "startedOn": "2026-10-25",
+      "endedOn": null,
+      "members": [
+        {
+          "playerId": "nekra",
+          "role": "player"
+        },
+        {
+          "playerId": "ezra",
+          "role": "player"
+        },
+        {
+          "playerId": "cwadz",
+          "role": "player"
+        },
+        {
+          "playerId": "rspi",
+          "role": "player"
+        },
+        {
+          "playerId": "sweggy",
+          "role": "coach"
+        }
+      ]
+    },
+    {
+      "id": "bush-b-2027-2026-11-24",
+      "teamName": "Telluride Bush B",
+      "season": "2027",
+      "status": "incomplete",
+      "verifiedAt": "2026-12-23T03:56:10Z",
+      "sources": [
+        {
+          "url": "https://twiscan.com/en/x/tBushGaming/2125413108428488823",
+          "checkedAt": "2026-12-23T03:56:10Z"
+        }
+      ],
+      "state": "former",
+      "startedOn": null,
+      "endedOn": null,
+      "members": [
+        {
+          "playerId": "skil",
+          "role": "player"
+        },
+        {
+          "playerId": "rspi",
+          "role": "player"
+        },
+        {
+          "playerId": "cwadz",
+          "role": "player"
+        }
+      ],
+      "note": "Official announcement listed three players; fourth player and transition dates not specified."
+    }
+  ]
+}

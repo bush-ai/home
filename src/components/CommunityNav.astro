@@ -1,0 +1,22 @@
+---
+import { sitePath } from '../base.js';
+
+const { active } = Astro.props;
+---
+
+<div class="community-heading">
+  <div class="eyebrow">BushAI / community</div>
+  <h1>Community</h1>
+  <div class="community-nav" role="navigation" aria-label="Community views">
+    <a href={sitePath('community/')} aria-current={active === 'latest' ? 'page' : undefined}>Latest Content</a>
+    <a href={sitePath('community/creators/')} aria-current={active === 'creators' ? 'page' : undefined}>Creator Spotlight</a>
+  </div>
+</div>
+
+<style>
+  :global(html:has(.community-heading)) { scrollbar-gutter: stable; }
+  .community-heading { padding-top: 28px; }
+  .community-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; border-bottom: 1px solid var(--line); margin-bottom: 24px; }
+  a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 4px; border-bottom: 2px solid transparent; color: var(--muted); font-weight: 700; }
+  a[aria-current="page"] { border-color: var(--pink); color: var(--text); }
+</style>

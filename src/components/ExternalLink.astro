@@ -1,0 +1,7 @@
+---
+import { opensInNewTab } from '../outbound-link.js';
+
+const { href, ...attributes } = Astro.props;
+const outbound = opensInNewTab(href);
+---
+<a href={href} {...attributes} target={outbound ? '_blank' : undefined} rel={outbound ? 'noopener noreferrer' : undefined}><slot /></a>

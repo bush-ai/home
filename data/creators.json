@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "bushclipper",
+      "name": "BushClipper",
+      "description": "Bush memes, clips and creative fan edits.",
+      "image": "bushclipper.jpg",
+      "authors": [
+        "BushClipper",
+        "BushClippr"
+      ],
+      "links": [
+        {
+          "platform": "x",
+          "url": "https://x.com/BushClippr",
+          "sourceUrl": "https://x.com/BushClippr/status/2135226375766217183",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/@bushclipper",
+          "sourceUrl": "https://socialblade.com/youtube/handle/bushclipper",
+          "verifiedOn": "2026-12-28"
+        }
+      ],
+      "contentIds": [
+        "x-2135226375766217183",
+        "x-2135280925218877660"
+      ]
+    },
+    {
+      "id": "deepn",
+      "name": "DeepN The Bush",
+      "description": "Bush news, analysis and YouTube Shorts.",
+      "image": "deepn.jpg",
+      "authors": [
+        "DeepN The Bush",
+        "DeepN_TheBush"
+      ],
+      "links": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCyZteYrIgUjM3q187O8-mZw",
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/DeepN_TheBush",
+          "sourceUrl": "https://x.com/DeepN_TheBush/status/2137406382374858912",
+          "verifiedOn": "2026-12-28"
+        }
+      ],
+      "contentIds": []
+    },
+    {
+      "id": "bush-secret",
+      "name": "bushSecret",
+      "description": "Highlights clipped from Mook and Jerry's Twitch streams.",
+      "image": "bush-secret.jpg",
+      "authors": [],
+      "links": [
+        {
+          "platform": "twitch",
+          "url": "https://www.twitch.tv/bushsecret",
+          "sourceUrl": "https://moddex.tv/es/cuenta/bushsecret",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/kalleyyoung",
+          "sourceUrl": "https://api.fxtwitter.com/kalleyyoung",
+          "verifiedOn": "2026-12-28"
+        }
+      ],
+      "contentIds": [
+        "twitch-alluringgrosssheepdoritoschip-ryfv5rfjshexgrlf",
+        "twitch-faintintelligenthabanerodxcat-cjim2ga7sdh3e6o",
+        "twitch-oilycrispypenguinunsane-5bvqzi78zqq5zcxj",
+        "twitch-perfecttawdrygnatanele-lfvjkrhbpbeynlt",
+        "twitch-seductivefaithfulmeerkatnononocat-frwjvx6lwygjzoaw"
+      ]
+    },
+    {
+      "id": "spicyxnuggets",
+      "name": "SPICYxNUGGETS",
+      "description": "Community clips and stream highlights.",
+      "image": "spicyxnuggets.jpg",
+      "authors": [],
+      "links": [
+        {
+          "platform": "twitch",
+          "url": "https://www.twitch.tv/spicyxnuggets",
+          "sourceUrl": "https://moddex.tv/es/cuenta/spicyxnuggets",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Spicy3Nuggets",
+          "sourceUrl": "https://x.com/Spicy3Nuggets",
+          "verifiedOn": "2026-12-28"
+        }
+      ],
+      "contentIds": [
+        "twitch-stylishplaciddeercurselit-hwrc754ywuknuf0p",
+        "twitch-kitschywimpyottereagleeye-xncyf3kjeptwdnhp"
+      ]
+    },
+    {
+      "id": "yooper",
+      "name": "Yooper",
+      "description": "Casting and Call of Duty Challengers coverage.",
+      "image": "yooper.jpg",
+      "authors": [
+        "Yooper",
+        "xYooper_"
+      ],
+      "links": [
+        {
+          "platform": "twitch",
+          "url": "https://www.twitch.tv/xyooper_",
+          "sourceUrl": "https://teapawt.org/ChallengerStats",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/channel/UCtQcqxaLOUiBF6rhx2lP-Sw",
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtQcqxaLOUiBF6rhx2lP-Sw",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/xYooper_",
+          "sourceUrl": "https://x.com/xYooper_/status/2137069281284342042",
+          "verifiedOn": "2026-12-28"
+        }
+      ],
+      "contentIds": []
+    },
+    {
+      "id": "graff",
+      "name": "Graff",
+      "description": "Competitive coverage, match VODs and highlights.",
+      "image": "graff.jpg",
+      "authors": [
+        "Graff",
+        "Caster_Graff"
+      ],
+      "links": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/@Matteo-Graff",
+          "sourceUrl": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dl8FyHq6iuLk",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "x",
+          "url": "https://x.com/Caster_Graff",
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135774659693990065",
+          "verifiedOn": "2026-12-28"
+        },
+        {
+          "platform": "twitch",
+          "url": "https://www.twitch.tv/caster_graff",
+          "sourceUrl": "https://www.teapawt.org/XP_Leagues/highlights",
+          "verifiedOn": "2026-12-28"
+        }
+      ],
+      "contentIds": [
+        "youtube-l8fyhq6iulk",
+        "youtube-nacpj3rmuk",
+        "youtube-osdf7rptzr4",
+        "youtube-7vwhwxg7ex0",
+        "youtube-buji006fbmy",
+        "youtube-e720ks4-jq4",
+        "youtube-kgx1p5jokxs",
+        "youtube-8vkkjy21ltk"
+      ]
+    }
+  ]
+}

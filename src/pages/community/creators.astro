@@ -1,0 +1,67 @@
+---
+import CommunityNav from '../../components/CommunityNav.astro';
+import CreatorAvatar from '../../components/CreatorAvatar.astro';
+import ExternalLink from '../../components/ExternalLink.astro';
+import Layout from '../../layouts/Layout.astro';
+import { creatorDirectory, data, recent } from '../../data.js';
+import { socialIdentity } from '../../social-identity.js';
+
+const platforms = { x: 'X', youtube: 'YouTube', twitch: 'Twitch' };
+const normalize = value => value?.trim().replace(/^@/, '').replace(/\s+/g, ' ').toLowerCase();
+const content = recent([...data.community, ...data.clips].filter(item => item.status === 'confirmed'));
+const creators = [...creatorDirectory].sort((a, b) => a.name.localeCompare(b.name));
+const recentContent = (creator) => {
+  const authors = new Set(creator.authors.map(normalize));
+  const matches = content.filter(item => creator.contentIds.includes(item.id) || authors.has(normalize(item.author)));
+  const byIdentity = new Map();
+  for (const item of matches) {
+    const key = socialIdentity(item.platform, item.url) || item.url;
+    if (!byIdentity.has(key)) byIdentity.set(key, item);
+  }
+  return [...byIdentity.values()].slice(0, 3);
+};
+---
+
+<Layout title="Creator Spotlight" description="Meet the independent creators, clippers and casters covering Bush Gaming and Call of Duty Challengers.">
+  <CommunityNav active="creators" />
+  <section aria-labelledby="creators-title">
+    <h2 id="creators-title">Creator Spotlight</h2>
+    <p class="creator-intro muted">Meet the independent creators, clippers and casters covering the Bush.</p>
+    <div class="creator-grid">
+      {creators.map(creator => {
+        const posts = recentContent(creator);
+        return <article class="creator-card card">
+          <div class="creator-heading">
+            <CreatorAvatar creator={creator} />
+            <div><h3>{creator.name}</h3><p>{creator.description}</p></div>
+          </div>
+          <ul class="creator-links" aria-label={`${creator.name} social links`}>
+            {creator.links.map(link => <li><ExternalLink href={link.url} aria-label={`${creator.name} on ${platforms[link.platform]}`}>{platforms[link.platform]} <span aria-hidden="true">&nearr;</span></ExternalLink></li>)}
+          </ul>
+          {posts.length > 0 && <div class="creator-recent">
+            <h4>Recent content</h4>
+            <ul>{posts.map(post => <li><ExternalLink href={post.url}>{post.title} <span aria-hidden="true">&nearr;</span></ExternalLink></li>)}</ul>
+          </div>}
+        </article>;
+      })}
+    </div>
+  </section>
+</Layout>
+
+<style>
+  #creators-title { margin-bottom: 8px; }
+  .creator-intro { margin-bottom: 24px; }
+  .creator-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-bottom: 48px; }
+  @media (max-width: 1000px) { .creator-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .creator-grid { grid-template-columns: 1fr; } }
+  .creator-card { min-width: 0; overflow-wrap: anywhere; }
+  .creator-heading { display: flex; align-items: center; gap: 14px; }
+  h3, .creator-heading p { margin: 0; }
+  .creator-heading p { margin-top: 4px; color: var(--muted); }
+  ul { margin: 0; padding: 0; list-style: none; }
+  .creator-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .creator-links a { display: inline-flex; min-height: 44px; align-items: center; gap: 5px; padding: 6px 10px; border: 1px solid var(--line); font-weight: 700; }
+  .creator-recent { margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+  h4 { margin: 0 0 6px; }
+  .creator-recent a { display: block; padding: 5px 0; }
+</style>

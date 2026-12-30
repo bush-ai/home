@@ -1,0 +1,1294 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "twitch-ugliesttriangulardurianlitfam-t5-yerewwgqxk1dp",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:05:19Z",
+      "sources": [
+        {
+          "url": "https://clips.twitch.tv/UgliestTriangularDurianLitFam-t5-YEReWwGQXk1DP",
+          "checkedAt": "2026-12-27T16:05:17Z",
+          "label": "Twitch clip page title, release timestamp and preview metadata"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6e7466f7-0b31-4d43-91e7-4bc9418e2056/landscape/thumb/thumb-0000000000-1920x1080.jpg",
+          "checkedAt": "2026-12-27T16:05:19Z",
+          "label": "Exact post/clip preview image verified HTTP 200"
+        }
+      ],
+      "title": "bush jersey",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/UgliestTriangularDurianLitFam-t5-YEReWwGQXk1DP",
+      "publishedOn": "2026-12-21",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clips.twitch.tv/UgliestTriangularDurianLitFam-t5-YEReWwGQXk1DP",
+          "observedAt": "2026-12-27T16:05:17Z",
+          "views": 52
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6e7466f7-0b31-4d43-91e7-4bc9418e2056/landscape/thumb/thumb-0000000000-1920x1080.jpg",
+        "sourceUrl": "https://clips.twitch.tv/UgliestTriangularDurianLitFam-t5-YEReWwGQXk1DP",
+        "verifiedAt": "2026-12-27T16:05:19Z"
+      }
+    },
+    {
+      "id": "twitch-boredsarcasticyakpogchamp-vowg-qldqccwxdgv",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8968c39a-9eed-41de-9cc0-22a8c64e14ac/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "Mook getting banned for Jace",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/connormook/clip/BoredSarcasticYakPogChamp-VowG_qlDqccwxDGV",
+      "publishedOn": "2026-12-16",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/connormook",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 259
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/connormook",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 245
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8968c39a-9eed-41de-9cc0-22a8c64e14ac/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-soliddirtysnakewow-ry9hi9jv5j4uw8y2",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d27b6e48-b6cc-4f45-8f23-a6099ac63ef0/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "what has happened to twitch?",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/connormook/clip/SolidDirtySnakeWow-Ry9hi9jV5J4Uw8Y2",
+      "publishedOn": "2026-12-16",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/connormook",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 119
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/connormook",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 112
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d27b6e48-b6cc-4f45-8f23-a6099ac63ef0/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-impossiblemodernjellyfishrulefive-ylq-raw7tcgpbk8i",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4230233f-7cc4-47b8-8dc4-aa179d371070/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "lu geen",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/connormook/clip/ImpossibleModernJellyfishRuleFive-yLq_Raw7tcgpbK8i",
+      "publishedOn": "2026-12-16",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/connormook",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 65
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/connormook",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 64
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4230233f-7cc4-47b8-8dc4-aa179d371070/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-vivacioussteamyudonoptimizeprime-affx-isqo-bs3qft",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/connormook",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0921f896-e4ad-4679-bfaf-18f44308093b/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "Sweggys Him",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/connormook/clip/VivaciousSteamyUdonOptimizePrime-aFFX_ISQo_Bs3qFt",
+      "publishedOn": "2026-12-17",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/connormook",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 43
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/connormook",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 43
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0921f896-e4ad-4679-bfaf-18f44308093b/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-abrasiveproudlarkkappa-hsnr5tbnxhaoaixv",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/jerseyjerry",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/def9c245-f97b-43f8-86e2-ca1c7e9e73bc/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "cbarbie",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/AbrasiveProudLarkKappa-hSnR5tbNxHaoaIXv",
+      "publishedOn": "2026-12-18",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 94
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 89
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/def9c245-f97b-43f8-86e2-ca1c7e9e73bc/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-shortexpensivecookiecoolstorybob-qlul1uvpd5ozt7n",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:33:28Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/jerseyjerry",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f37dfd27-c775-4810-bef8-485d79327cbb/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "best team in challengers",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/ShortExpensiveCookieCoolStoryBob-qLul1UVPD5ozt7N-",
+      "publishedOn": "2026-12-16",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 77
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 76
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f37dfd27-c775-4810-bef8-485d79327cbb/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:33:28Z"
+      }
+    },
+    {
+      "id": "twitch-peacefulalertgoose4head-2ilo8hb-oyiwzn8r",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/jerseyjerry",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b87dea2d-fb77-4b87-ba9d-fa3d3f593ff8/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "20v1",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/PeacefulAlertGoose4Head-2ilo8hb_oYiwZN8r",
+      "publishedOn": "2026-12-18",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 55
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 54
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b87dea2d-fb77-4b87-ba9d-fa3d3f593ff8/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-spicyhypersalsifyampenergycherry-ccbn-axi46ppsv",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/jerseyjerry",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bafcbe72-11a7-4f16-ab5b-dc4a9a1422af/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "backdoor lu",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/SpicyHyperSalsifyAMPEnergyCherry--cCbN--axi46PPSv",
+      "publishedOn": "2026-12-18",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 50
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 48
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bafcbe72-11a7-4f16-ab5b-dc4a9a1422af/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-fairhelplesschinchillakappapride-wqkaxu0evle1d66l",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/jerseyjerry",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8e8e5d25-61da-4ccb-89dc-9fde6d955cd9/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "cap",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/FairHelplessChinchillaKappaPride-wQKAxu0EVLE1D66l",
+      "publishedOn": "2026-12-16",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 35
+        },
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 35
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8e8e5d25-61da-4ccb-89dc-9fde6d955cd9/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-giftedamazinghornetimglitch-8ucz5xonxjakdybb",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T17:33:50Z",
+      "sources": [
+        {
+          "url": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Historical clip listing"
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry",
+          "checkedAt": "2026-12-23T17:33:50Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8a9325c0-32a0-4c65-88b9-33ba92865bd3/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:50Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "Johhny Scam",
+      "platform": "twitch",
+      "url": "https://clips.twitch.tv/GiftedAmazingHornetImGlitch-8uCZ5XoNXjAKDYBb",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://castaccord.com/stats/twitch/jerseyjerry",
+          "observedAt": "2026-12-22T08:50:00Z",
+          "views": 27
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8a9325c0-32a0-4c65-88b9-33ba92865bd3/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:33:50Z"
+      }
+    },
+    {
+      "id": "twitch-pricklydrabhamburgergrammarking-iam57jd3typ64d0a",
+      "status": "incomplete",
+      "note": "Exact publication date unavailable; view count observed on a public listing.",
+      "verifiedAt": "2026-12-23T17:31:46Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/ojohnnyg",
+          "checkedAt": "2026-12-23T03:55:21Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ef58ae6-a224-41eb-94d0-c382cb68d68d/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:31:46Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "Johnny streaking",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/ojohnnyg/clip/PricklyDrabHamburgerGrammarKing-IAm57JD3TyP64d0A",
+      "publishedOn": null,
+      "playerIds": [
+        "ojohnny"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/ojohnnyg",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 14
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ef58ae6-a224-41eb-94d0-c382cb68d68d/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/ojohnnyg",
+        "verifiedAt": "2026-12-23T17:31:46Z"
+      }
+    },
+    {
+      "id": "twitch-spikysuaveanacondaomgscoots-og27kjgb2wgjviwb",
+      "status": "incomplete",
+      "note": "Exact publication date unavailable; view count observed on a public listing.",
+      "verifiedAt": "2026-12-23T17:33:28Z",
+      "sources": [
+        {
+          "url": "https://twitch-tools.panda-core.net/channel/connormook",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5bbe5585-d809-4342-81d4-0f0dca180a4d/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "Picked 3 piece",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/connormook/clip/SpikySuaveAnacondaOMGScoots-oG27KJGb2wgJViWB",
+      "publishedOn": null,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://twitch-tools.panda-core.net/channel/connormook",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 35
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5bbe5585-d809-4342-81d4-0f0dca180a4d/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://twitch-tools.panda-core.net/channel/connormook",
+        "verifiedAt": "2026-12-23T17:33:28Z"
+      }
+    },
+    {
+      "id": "twitch-relatedincreduloussparrowkappawealth-irthrmiccuy9lhjt",
+      "status": "incomplete",
+      "note": "Exact publication date unavailable; view count observed on a public listing.",
+      "verifiedAt": "2026-12-23T17:33:28Z",
+      "sources": [
+        {
+          "url": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Public clip listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/756d2f19-621d-4bb7-aaa5-4b4f3c644055/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-23T17:33:28Z",
+          "label": "Verified remote still image"
+        }
+      ],
+      "title": "SKIL",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/RelatedIncredulousSparrowKappaWealth-irtHrMICcuY9Lhjt",
+      "publishedOn": null,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "observedAt": "2026-12-23T03:55:21Z",
+          "views": 50
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/756d2f19-621d-4bb7-aaa5-4b4f3c644055/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+        "verifiedAt": "2026-12-23T17:33:28Z"
+      }
+    },
+    {
+      "id": "youtube-l8fyhq6iulk",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:41:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/l8FyHq6iuLk/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube thumbnail for this video ID"
+        }
+      ],
+      "title": "Telluride Bush VS OMiT Brooklyn | BUSH 5K Cup - Losers Semifinals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+          "observedAt": "2026-12-23T19:41:15Z",
+          "views": 19
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/l8FyHq6iuLk/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
+        "verifiedAt": "2026-12-23T19:41:15Z"
+      }
+    },
+    {
+      "id": "youtube-nacpj3rmuk",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:41:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/NQacPJ3RMuk/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube thumbnail for this video ID"
+        }
+      ],
+      "title": "BUSH x Activision 5K Cup",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+      "publishedOn": "2026-12-23",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+          "observedAt": "2026-12-23T19:41:15Z",
+          "views": 4
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/NQacPJ3RMuk/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
+        "verifiedAt": "2026-12-23T19:41:15Z"
+      }
+    },
+    {
+      "id": "youtube-osdf7rptzr4",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:41:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/oSDF7rPTzR4/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:41:15Z",
+          "label": "YouTube thumbnail for this video ID"
+        }
+      ],
+      "title": "Stallions VS OMiT Brooklyn | BUSH 5K Cup - Grand Finals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+      "publishedOn": "2026-12-23",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+          "observedAt": "2026-12-23T19:41:15Z",
+          "views": 14
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/oSDF7rPTzR4/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
+        "verifiedAt": "2026-12-23T19:41:15Z"
+      }
+    },
+    {
+      "id": "x-2135226375766217183",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:23:24Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushClippr/status/2135226375766217183",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135226091589492736/img/fb6GIV_IJoL1lOFO.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        }
+      ],
+      "title": "This challengers team is gonna be the end of Jerry",
+      "platform": "x",
+      "url": "https://x.com/BushClippr/status/2135226375766217183",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushClippr/status/2135226375766217183",
+          "observedAt": "2026-12-23T19:38:34Z",
+          "views": 6676,
+          "likes": 53,
+          "reposts": 3,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushClippr/status/2135226375766217183",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 6910,
+          "likes": 54,
+          "reposts": 3,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135226091589492736/img/fb6GIV_IJoL1lOFO.jpg",
+        "sourceUrl": "https://x.com/BushClippr/status/2135226375766217183",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "x-2135280925218877660",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:23:24Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushClippr/status/2135280925218877660",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135280675460685824/img/jzhaASUXhmB8_3xF.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        }
+      ],
+      "title": "BUSH Cup has not gone to plan",
+      "platform": "x",
+      "url": "https://x.com/BushClippr/status/2135280925218877660",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushClippr/status/2135280925218877660",
+          "observedAt": "2026-12-23T19:38:34Z",
+          "views": 6601,
+          "likes": 37,
+          "reposts": 2,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushClippr/status/2135280925218877660",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 6831,
+          "likes": 36,
+          "reposts": 2,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135280675460685824/img/jzhaASUXhmB8_3xF.jpg",
+        "sourceUrl": "https://x.com/BushClippr/status/2135280925218877660",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "youtube-7vwhwxg7ex0",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:40Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+          "checkedAt": "2026-12-23T19:44:40Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7VwhWxg7EX0/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:40Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Huntsmen VS OMiT Brooklyn | BUSH 5K Cup - Losers Finals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+          "observedAt": "2026-12-23T19:44:40Z",
+          "views": 94
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/7VwhWxg7EX0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
+        "verifiedAt": "2026-12-23T19:44:40Z"
+      }
+    },
+    {
+      "id": "youtube-buji006fbmy",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:41Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=bUji006fBmY",
+          "checkedAt": "2026-12-23T19:44:41Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/bUji006fBmY/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:41Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Stallions VS Huntsmen | BUSH 5K Cup - Winners Finals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=bUji006fBmY",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=bUji006fBmY",
+          "observedAt": "2026-12-23T19:44:41Z",
+          "views": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/bUji006fBmY/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=bUji006fBmY",
+        "verifiedAt": "2026-12-23T19:44:41Z"
+      }
+    },
+    {
+      "id": "youtube-e720ks4-jq4",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+          "checkedAt": "2026-12-23T19:44:42Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/E720Ks4-JQ4/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:42Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Torn X Paradox VS Huntsmen | BUSH 5K Cup - Winners Semifinals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+          "observedAt": "2026-12-23T19:44:42Z",
+          "views": 5
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/E720Ks4-JQ4/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
+        "verifiedAt": "2026-12-23T19:44:42Z"
+      }
+    },
+    {
+      "id": "youtube-kgx1p5jokxs",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:43Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/KgX1P5JokXs/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "Team Unlimited VS Huntsmen | BUSH 5K Cup - Winners Round 2",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+          "observedAt": "2026-12-23T19:44:43Z",
+          "views": 6
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/KgX1P5JokXs/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=KgX1P5JokXs",
+        "verifiedAt": "2026-12-23T19:44:43Z"
+      }
+    },
+    {
+      "id": "youtube-8vkkjy21ltk",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:44:43Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube watch page (title, channel Graff, upload date, view count)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/8vKKJy21Ltk/hqdefault.jpg",
+          "checkedAt": "2026-12-23T19:44:43Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image"
+        }
+      ],
+      "title": "OMNiA VS Huntsmen | BUSH 5K Cup - Winners Round 1",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+      "publishedOn": "2026-12-22",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+          "observedAt": "2026-12-23T19:44:43Z",
+          "views": 9
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/8vKKJy21Ltk/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
+        "verifiedAt": "2026-12-23T19:44:43Z"
+      }
+    },
+    {
+      "id": "twitch-fairspinelesstardigradesobayed-ecxxguzq1rqdzz7j",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:53:44Z",
+      "sources": [
+        {
+          "url": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Twitch-Tools public clip listing, title and view count"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/FairSpinelessTardigradeSoBayed-eCxXGUZq1RQdZz7j",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Direct Twitch clip title and canonical link"
+        }
+      ],
+      "title": "JJ Jacky Call",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/FairSpinelessTardigradeSoBayed-eCxXGUZq1RQdZz7j",
+      "publishedOn": null,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "observedAt": "2026-12-23T19:53:44Z",
+          "views": 68
+        }
+      ]
+    },
+    {
+      "id": "twitch-smallspikyhumankappa-9emptu2jpfesvpem",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-23T19:53:44Z",
+      "sources": [
+        {
+          "url": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Twitch-Tools public clip listing, title and view count"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/SmallSpikyHumanKappa-9eMptU2JpfeSvPeM",
+          "checkedAt": "2026-12-23T19:53:44Z",
+          "label": "Direct Twitch clip title and canonical link"
+        }
+      ],
+      "title": "Rico called (post Jack call)",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/SmallSpikyHumanKappa-9eMptU2JpfeSvPeM",
+      "publishedOn": null,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://twitch-tools.panda-core.net/channel/jerseyjerry",
+          "observedAt": "2026-12-23T19:53:44Z",
+          "views": 49
+        }
+      ]
+    },
+    {
+      "id": "twitch-alluringgrosssheepdoritoschip-ryfv5rfjshexgrlf",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public Twitch clip listing: exact link, clip title, time, views and clip creator bushSecret"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/AlluringGrossSheepDoritosChip-rYFv5RFjshEXGRLf",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Canonical Twitch clip link from listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/60568c7f-81ae-4e2c-9305-633c28f3bfca/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Clip-associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Lu reacting to Sweggy haircut",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/AlluringGrossSheepDoritosChip-rYFv5RFjshEXGRLf",
+      "publishedOn": "2026-12-24",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 56
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/60568c7f-81ae-4e2c-9305-633c28f3bfca/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "twitch-faintintelligenthabanerodxcat-cjim2ga7sdh3e6o",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public Twitch clip listing: exact link, clip title, time, views and clip creator bushSecret"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/FaintIntelligentHabaneroDxCat-cJIM2ga7sdH3e6o-",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Canonical Twitch clip link from listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/35e886b5-4e88-48d7-b2dc-22013c5575dd/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Clip-associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Sweggy’s haircut: JJ reacts",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/FaintIntelligentHabaneroDxCat-cJIM2ga7sdH3e6o-",
+      "publishedOn": "2026-12-24",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 172
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/35e886b5-4e88-48d7-b2dc-22013c5575dd/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "twitch-stylishplaciddeercurselit-hwrc754ywuknuf0p",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/connormook/week?sort=newest",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public Twitch clip listing: exact link, clip title, time, views and clip creator SPICYxNUGGETS"
+        },
+        {
+          "url": "https://www.twitch.tv/connormook/clip/StylishPlacidDeerCurseLit-hwrC754yWuknUf0P",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Canonical Twitch clip link from listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d4771e1d-33f3-4a30-a693-12c6dce3e427/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Clip-associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Cwadz Route (Arcity's??)",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/connormook/clip/StylishPlacidDeerCurseLit-hwrC754yWuknUf0P",
+      "publishedOn": "2026-12-21",
+      "playerIds": [
+        "cwadz"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/connormook/week?sort=newest",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 11
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d4771e1d-33f3-4a30-a693-12c6dce3e427/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/connormook/week?sort=newest",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "twitch-oilycrispypenguinunsane-5bvqzi78zqq5zcxj",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/ojohnnyg/week?sort=newest",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public Twitch clip listing: exact link, clip title, time, views and clip creator bushSecret"
+        },
+        {
+          "url": "https://www.twitch.tv/ojohnnyg/clip/OilyCrispyPenguinUnSane-5BvqZI78ZQq5zcXJ",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Canonical Twitch clip link from listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5a523610-7ae1-4723-b577-7b2b45e4d846/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Clip-associated thumbnail returned image/jpeg"
+        },
+        {
+          "url": "https://clipradar.tv/ojohnnyg/week",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Public clip listing with current count and creator bushSecret"
+        }
+      ],
+      "title": "Johnny takeover",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/ojohnnyg/clip/OilyCrispyPenguinUnSane-5BvqZI78ZQq5zcXJ",
+      "publishedOn": "2026-12-28",
+      "playerIds": [
+        "ojohnny"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/ojohnnyg/week?sort=newest",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 5
+        },
+        {
+          "sourceUrl": "https://clipradar.tv/ojohnnyg/week",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 10
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5a523610-7ae1-4723-b577-7b2b45e4d846/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/ojohnnyg/week?sort=newest",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "twitch-perfecttawdrygnatanele-lfvjkrhbpbeynlt",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/ojohnnyg/week",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Public Twitch clip listing: title, date, views and clip creator bushSecret"
+        },
+        {
+          "url": "https://www.twitch.tv/ojohnnyg/clip/PerfectTawdryGnatANELE--lFVjkRHBpbeYNlT",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Canonical Twitch clip link from listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/597e82bb-fcc2-472c-b74e-1d9d3e04b0f1/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Clip-associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Johnny self-stun",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/ojohnnyg/clip/PerfectTawdryGnatANELE--lFVjkRHBpbeYNlT",
+      "publishedOn": "2026-12-28",
+      "playerIds": [
+        "ojohnny"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/ojohnnyg/week",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 5
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/597e82bb-fcc2-472c-b74e-1d9d3e04b0f1/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/ojohnnyg/week",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "twitch-kitschywimpyottereagleeye-xncyf3kjeptwdnhp",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/ojohnnyg/week",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Public Twitch clip listing: title, date, views and clip creator SPICYxNUGGETS"
+        },
+        {
+          "url": "https://www.twitch.tv/ojohnnyg/clip/KitschyWimpyOtterEagleEye-xnCYf3KJeptwdnHP",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Canonical Twitch clip link from listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/185978f6-a77e-409a-9ce6-1158666deb02/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Clip-associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Johnny route + 3 kills",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/ojohnnyg/clip/KitschyWimpyOtterEagleEye-xnCYf3KJeptwdnHP",
+      "publishedOn": "2026-12-28",
+      "playerIds": [
+        "ojohnny"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/ojohnnyg/week",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 5
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/185978f6-a77e-409a-9ce6-1158666deb02/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/ojohnnyg/week",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "twitch-seductivefaithfulmeerkatnononocat-frwjvx6lwygjzoaw",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://clipradar.tv/ojohnnyg/week",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Public Twitch clip listing: title, date, views and clip creator bushSecret"
+        },
+        {
+          "url": "https://www.twitch.tv/ojohnnyg/clip/SeductiveFaithfulMeerkatNononoCat-frWJvx6lWYgJZOaw",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Canonical Twitch clip link from listing"
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c2d59f9e-9100-44e6-afce-7b4658b65862/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Clip-associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Disgusting from Johnny",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/ojohnnyg/clip/SeductiveFaithfulMeerkatNononoCat-frWJvx6lWYgJZOaw",
+      "publishedOn": "2026-12-29",
+      "playerIds": [
+        "ojohnny"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/ojohnnyg/week",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c2d59f9e-9100-44e6-afce-7b4658b65862/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/ojohnnyg/week",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    }
+  ]
+}

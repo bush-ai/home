@@ -1,0 +1,13 @@
+---
+import { assetPath } from '../asset-path.js';
+const { creator } = Astro.props;
+---
+
+<span class="creator-avatar" aria-hidden="true">
+  {creator.image ? <img src={assetPath(`creators/${creator.image}`)} alt="" width="80" height="80" /> : <span>{creator.name.slice(0, 1).toUpperCase()}</span>}
+</span>
+
+<style>
+  .creator-avatar { display: grid; place-items: center; width: var(--avatar-size, 68px); aspect-ratio: 1; flex: none; overflow: hidden; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--muted); font-weight: 700; }
+  img { display: block; width: 100%; height: 100%; object-fit: cover; }
+</style>

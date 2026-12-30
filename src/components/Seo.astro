@@ -1,0 +1,61 @@
+---
+import { origin, publicPath } from '../seo.js';
+
+const { title = 'BushAI', description, image, profile, hasMatchHistory, events = [], noindex } = Astro.props;
+const path = publicPath(Astro.url.pathname, import.meta.env.BASE_URL);
+const url = new URL(path, origin).href;
+const siteDescription = 'Independent coverage of Telluride Bush Gaming in Call of Duty Challengers, including player stats, the Bush Gaming roster, tournament schedules and results.';
+const sections = {
+  '/': ['BushAI | Telluride Bush Gaming & Call of Duty Challengers', siteDescription],
+  '/events/': ['Call of Duty Challengers Schedule & Bush Results', 'Browse the Call of Duty Challengers tournament schedule, confirmed Bush participation and archived match results.'],
+  '/roster/': ['Telluride Bush Gaming Roster & Coaching Staff', 'Meet the current published Bush Gaming roster and coaching staff and explore their individual profiles.'],
+  '/stats/': ['Bush Gaming Player Stats & Match Results', 'Compare Bush player K/D, kills and damage per map across tracked Call of Duty Challengers tournaments.'],
+  '/media/': ['BushAI Media & Most Viewed Posts', 'Explore BushAI videos and posts about Telluride Bush Gaming, sorted by date or recorded views on X.'],
+  '/community/': ['Bush Gaming Community Posts & Clips', 'Browse the latest Bush Gaming community posts and clips from X, YouTube and Twitch.'],
+  '/projects/': ['BushAI Projects, Stats Tools & Games', 'Explore BushAI player reports, Call of Duty statistics tools and fan-made games.'],
+};
+const [sectionTitle, sectionDescription] = sections[path] || [];
+const pageTitle = path === '/' ? sectionTitle : `${profile ? `${profile.handle} | Call of Duty Challengers Profile${hasMatchHistory ? ' & Stats' : ''}` : sectionTitle || title} | BushAI`;
+const summary = description || (profile
+  ? `Explore ${profile.handle}'s BushAI profile for Call of Duty Challengers.${hasMatchHistory ? ' Includes tracked match history and available statistics.' : ''}`
+  : sectionDescription || `Explore ${title} on BushAI, an independent Call of Duty Challengers fan site.`);
+const preview = image ? new URL(image, origin) : new URL('/banner.png', origin);
+if (preview.origin === origin) preview.pathname = publicPath(preview.pathname, import.meta.env.BASE_URL).replace(/\/$/, '');
+const website = { '@type': 'WebSite', '@id': origin + '/#website', url: origin + '/', name: 'BushAI', description: siteDescription };
+const graph = path === '/' ? [website, {
+  '@type': 'WebPage', url, name: pageTitle, description: summary, isPartOf: { '@id': website['@id'] },
+}] : [];
+if (profile) graph.push({
+  '@type': 'ProfilePage', url, name: pageTitle, description: summary,
+  mainEntity: {
+    '@type': 'Person', name: profile.handle,
+    ...(profile.aliases.length ? { alternateName: profile.aliases } : {}),
+  },
+});
+for (const event of events) {
+  if (event.status !== 'confirmed' || !event.startDate || !event.location || event.onlineStatus !== 'in-person' || !['scheduled', 'completed'].includes(event.state)) continue;
+  graph.push({
+    '@type': 'Event', name: event.title, startDate: event.startsAt || event.startDate,
+    ...(event.endDate ? { endDate: event.endDate } : {}),
+    location: { '@type': 'Place', address: event.location },
+    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  });
+}
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+---
+<title>{pageTitle}</title>
+<meta name="description" content={summary} />
+<link rel="canonical" href={url} />
+{noindex && <meta name="robots" content="noindex" />}
+<meta property="og:site_name" content="BushAI" />
+<meta property="og:type" content={profile ? 'profile' : 'website'} />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={summary} />
+<meta property="og:url" content={url} />
+<meta property="og:image" content={preview.href} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@BushIntel1A" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={summary} />
+<meta name="twitter:image" content={preview.href} />
+{!noindex && graph.length > 0 && <script is:inline type="application/ld+json" set:html={jsonLd} />}

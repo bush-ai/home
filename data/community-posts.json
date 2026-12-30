@@ -1,0 +1,3237 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "id": "youtube-7wskjwlaf-s",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:34:46Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=7WSKJwLAf-s",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube watch page (title, channel DeepN The Bush, upload date, description, view count and like count)"
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D7WSKJwLAf-s&format=json",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube oEmbed verified title and channel"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7WSKJwLAf-s/hqdefault.jpg",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "9 Days to Telluride Bush's January Gauntlet",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=7WSKJwLAf-s",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-27",
+      "summary": "DeepN counts down to January’s Challengers events and discusses the current Bush lineup. Participation remains unconfirmed in the official schedule.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=7WSKJwLAf-s",
+          "observedAt": "2026-12-27T16:34:46Z",
+          "views": 12,
+          "likes": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/7WSKJwLAf-s/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=7WSKJwLAf-s",
+        "verifiedAt": "2026-12-27T16:34:46Z"
+      }
+    },
+    {
+      "id": "youtube-tnjb9xwfati",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:34:46Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=tnJb9xwfatI",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube watch page (title, channel DeepN The Bush, upload date, description, view count and like count)"
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DtnJb9xwfatI&format=json",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube oEmbed verified title and channel"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/tnJb9xwfatI/hqdefault.jpg",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Torn Bumps the Holiday Shootout to $150 GTD",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=tnJb9xwfatI",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-27",
+      "summary": "DeepN highlights Torn’s $150 guaranteed-prize Holiday Shootout, a 2v2 Search & Destroy event. Bush participation has not been confirmed.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=tnJb9xwfatI",
+          "observedAt": "2026-12-27T16:34:46Z",
+          "views": 224,
+          "likes": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/tnJb9xwfatI/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=tnJb9xwfatI",
+        "verifiedAt": "2026-12-27T16:34:46Z"
+      }
+    },
+    {
+      "id": "x-2137069281284342042",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:35:51Z",
+      "sources": [
+        {
+          "url": "https://x.com/xYooper_/status/2137069281284342042",
+          "checkedAt": "2026-12-27T16:34:01Z",
+          "label": "X post read via X API (user timeline and search); standalone post by Steven \"Yooper\" Koehler"
+        },
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HahlLopWEAAGmki.jpg",
+          "checkedAt": "2026-12-27T16:35:51Z",
+          "label": "Preview still of the animated GIF attached to this post; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Yooper plans a Cup 4 coverage edit",
+      "platform": "x",
+      "url": "https://x.com/xYooper_/status/2137069281284342042",
+      "author": "xYooper_",
+      "publishedOn": "2026-12-27",
+      "summary": "Yooper plans to trim the downtime from his Bush Cup 4 coverage and upload the edited broadcast to his channel.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/xYooper_/status/2137069281284342042",
+          "observedAt": "2026-12-27T16:34:01Z",
+          "views": 678,
+          "likes": 24,
+          "reposts": 2,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HahlLopWEAAGmki.jpg",
+        "sourceUrl": "https://x.com/xYooper_/status/2137069281284342042",
+        "verifiedAt": "2026-12-27T16:35:51Z"
+      }
+    },
+    {
+      "id": "youtube-xflgfa-gkh0",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:34:46Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=Xflgfa_gKH0",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube watch page (title, channel DeepN The Bush, upload date, description, view count and like count)"
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DXflgfa_gKH0&format=json",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube oEmbed verified title and channel"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Xflgfa_gKH0/hqdefault.jpg",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Barstool Brings Back THE BUSH ARE CHAMPIONS",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xflgfa_gKH0",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-26",
+      "summary": "DeepN revisits Bush’s Major III championship celebration and the Barstool Best of 2026 throwback.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=Xflgfa_gKH0",
+          "observedAt": "2026-12-27T16:34:46Z",
+          "views": 125,
+          "likes": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/Xflgfa_gKH0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=Xflgfa_gKH0",
+        "verifiedAt": "2026-12-27T16:34:46Z"
+      }
+    },
+    {
+      "id": "youtube-zgpz-4g8usy",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:34:46Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=ZGpZ_4g8USY",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube watch page (title, channel DeepN The Bush, upload date, description, view count and like count)"
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DZGpZ_4g8USY&format=json",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube oEmbed verified title and channel"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/ZGpZ_4g8USY/hqdefault.jpg",
+          "checkedAt": "2026-12-27T16:34:46Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Barstool Brings Back THE BUSH ARE CHAMPIONS + 9 Days to the January Gauntlet",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=ZGpZ_4g8USY",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-26",
+      "summary": "DeepN looks back at the May championship and previews the January Challengers schedule and BushAI’s recent projects.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=ZGpZ_4g8USY",
+          "observedAt": "2026-12-27T16:34:46Z",
+          "views": 2,
+          "likes": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/ZGpZ_4g8USY/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=ZGpZ_4g8USY",
+        "verifiedAt": "2026-12-27T16:34:46Z"
+      }
+    },
+    {
+      "id": "youtube-se-s7vbj-y4",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T00:31:09Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=SE-S7vBj_y4",
+          "checkedAt": "2026-12-27T00:26:38Z",
+          "label": "YouTube watch page (title, channel DeepN  The Bush, upload date, view and like counts)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/SE-S7vBj_y4/hqdefault.jpg",
+          "checkedAt": "2026-12-27T00:31:09Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DSE-S7vBj_y4&format=json",
+          "checkedAt": "2026-12-27T00:31:05Z",
+          "label": "YouTube oEmbed verified title and channel"
+        }
+      ],
+      "title": "Torn x Paradox (4-1) & OpTic Huntsmen (3-1): Veteran Threats in Bush's Path",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=SE-S7vBj_y4",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-26",
+      "summary": "DeepN The Bush discusses Torn x Paradox and OpTic Huntsmen as potential threats heading into upcoming Challengers events.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=SE-S7vBj_y4",
+          "observedAt": "2026-12-27T00:26:38Z",
+          "views": 3,
+          "likes": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/SE-S7vBj_y4/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=SE-S7vBj_y4",
+        "verifiedAt": "2026-12-27T00:31:09Z"
+      }
+    },
+    {
+      "id": "x-2136963079867122029",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/MDKnight2016/status/2136963079867122029",
+          "checkedAt": "2026-12-27T00:26:01Z",
+          "label": "X post read via X API (post lookup)"
+        },
+        {
+          "url": "https://x.com/CDCIntel/status/2136953465360482644",
+          "checkedAt": "2026-12-27T00:26:01Z",
+          "label": "Quoted Challengers Intel post, read via X API (post lookup)"
+        },
+        {
+          "url": "https://api.fxtwitter.com/MDKnight2016/status/2136963079867122029",
+          "checkedAt": "2026-12-27T16:03:38Z",
+          "label": "Exact post metadata and engagement snapshot"
+        }
+      ],
+      "title": "Fan counts Bush players in Challengers Intel's Stage 1 Elite look back",
+      "platform": "x",
+      "url": "https://x.com/MDKnight2016/status/2136963079867122029",
+      "author": "MDKnight2016",
+      "publishedOn": "2026-12-26",
+      "summary": "A fan counting players in a BO6 Elite Stage 1 retrospective says seven of 32 have played for the main Bush roster and three others for other Bush rosters. This is the fan’s count, not independently verified roster history.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/MDKnight2016/status/2136963079867122029",
+          "observedAt": "2026-12-27T00:26:01Z",
+          "views": 20,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/MDKnight2016/status/2136963079867122029",
+          "observedAt": "2026-12-27T00:31:04Z",
+          "views": 20,
+          "likes": 0,
+          "replies": 0,
+          "reposts": 0
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/MDKnight2016/status/2136963079867122029",
+          "observedAt": "2026-12-27T16:03:38Z",
+          "views": 44,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2136960254797901842",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/VivaLaStool/status/2136960254797901842",
+          "checkedAt": "2026-12-27T00:26:01Z",
+          "label": "X post read via X API (post lookup)"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2136965389477363984",
+          "checkedAt": "2026-12-27T00:26:01Z",
+          "label": "Official Bush repost of this post, read via X API (user timeline)"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2056101005201383424/img/ziRfGpEBKwX9yDUX.jpg",
+          "checkedAt": "2026-12-27T00:31:09Z",
+          "label": "Video poster from this post's media metadata (video first published May 2026); returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/VivaLaStool/status/2136960254797901842",
+          "checkedAt": "2026-12-27T16:03:38Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2136965410184450479",
+          "checkedAt": "2026-12-27T00:31:11Z",
+          "label": "Official Bush reply to the year-end post"
+        }
+      ],
+      "title": "Viva La Stool features Bush as champions in Best of 2026",
+      "platform": "x",
+      "url": "https://x.com/VivaLaStool/status/2136960254797901842",
+      "author": "VivaLaStool",
+      "publishedOn": "2026-12-26",
+      "summary": "Viva La Stool’s Best of 2026 revisits Bush’s Major III championship from May 2026. This is a year-end highlight, not a new tournament result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/VivaLaStool/status/2136960254797901842",
+          "observedAt": "2026-12-27T00:26:01Z",
+          "views": 38560,
+          "likes": 430,
+          "reposts": 9,
+          "replies": 3
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/VivaLaStool/status/2136960254797901842",
+          "observedAt": "2026-12-27T00:31:04Z",
+          "views": 40081,
+          "likes": 445,
+          "replies": 3,
+          "reposts": 9
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/VivaLaStool/status/2136960254797901842",
+          "observedAt": "2026-12-27T16:03:38Z",
+          "views": 126056,
+          "likes": 1410,
+          "reposts": 21,
+          "replies": 7
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2056101005201383424/img/ziRfGpEBKwX9yDUX.jpg",
+        "sourceUrl": "https://x.com/VivaLaStool/status/2136960254797901842",
+        "verifiedAt": "2026-12-27T00:31:09Z"
+      }
+    },
+    {
+      "id": "x-2135489117928804756",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:38Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/Methodz/status/2135489117928804756",
+          "checkedAt": "2026-12-27T16:03:38Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://teapawt.org/tBushGaming/reposts",
+          "checkedAt": "2026-12-25T05:10:39Z",
+          "label": "Bush Gaming’s public repost feed"
+        },
+        {
+          "url": "https://x.com/Methodz/status/2135489117928804756",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
+        }
+      ],
+      "title": "Methodz shares Jace’s hotel-room routine",
+      "platform": "x",
+      "url": "https://x.com/Methodz/status/2135489117928804756",
+      "publishedOn": "2026-12-22",
+      "summary": "Methodz recounted Jace’s two-bed hotel setup: one for meals, one for sleep. The official Bush account reposted the story, which inspired a BushAI image.",
+      "author": "Methodz",
+      "snapshots": [
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Methodz/status/2135489117928804756",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 75590,
+          "likes": 1197,
+          "reposts": 8,
+          "replies": 27
+        },
+        {
+          "sourceUrl": "https://x.com/Methodz/status/2135489117928804756",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 75847,
+          "likes": 1197,
+          "reposts": 8,
+          "replies": 27
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Methodz/status/2135489117928804756",
+          "observedAt": "2026-12-27T00:30:56Z",
+          "views": 75976,
+          "likes": 1197,
+          "replies": 27,
+          "reposts": 8
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Methodz/status/2135489117928804756",
+          "observedAt": "2026-12-27T16:03:38Z",
+          "views": 76069,
+          "likes": 1197,
+          "reposts": 8,
+          "replies": 27
+        }
+      ]
+    },
+    {
+      "id": "x-2135904416603529675",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:38Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
+          "checkedAt": "2026-12-27T16:03:38Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://teapawt.org/oJohnnyGian/status/2135904416603529675",
+          "checkedAt": "2026-12-25T01:03:17Z",
+          "label": "Public post mirror"
+        },
+        {
+          "url": "https://x.com/oJohnnyGian/status/2135904416603529675",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
+        }
+      ],
+      "title": "Capsidal and oJohnny win a 2v2 tournament",
+      "platform": "x",
+      "url": "https://x.com/oJohnnyGian/status/2135904416603529675",
+      "publishedOn": "2026-12-24",
+      "summary": "oJohnny reported a championship with Capsidal in a $300 guaranteed CK 2v2 tournament. This is separate from the numbered Challengers cups.",
+      "author": "oJohnnyGian",
+      "snapshots": [
+        {
+          "sourceUrl": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
+          "observedAt": "2026-12-25T01:03:17Z",
+          "views": 5908,
+          "likes": 76,
+          "reposts": 3,
+          "replies": 4
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 5996,
+          "likes": 76,
+          "reposts": 3,
+          "replies": 4
+        },
+        {
+          "sourceUrl": "https://x.com/oJohnnyGian/status/2135904416603529675",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 6239,
+          "likes": 76,
+          "reposts": 3,
+          "replies": 4
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 6303,
+          "likes": 76,
+          "replies": 4,
+          "reposts": 3
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/oJohnnyGian/status/2135904416603529675",
+          "observedAt": "2026-12-27T16:03:38Z",
+          "views": 6339,
+          "likes": 76,
+          "reposts": 3,
+          "replies": 4
+        }
+      ]
+    },
+    {
+      "id": "x-2135855235071389963",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:38Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135855235071389963",
+          "checkedAt": "2026-12-27T16:03:38Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://teapawt.org/tBushGaming/status/2135855235071389963",
+          "checkedAt": "2026-12-25T01:03:22Z",
+          "label": "Public post mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/BushIntel1A/status/2135851431223603345",
+          "checkedAt": "2026-12-25T01:03:09Z",
+          "label": "Original BushAI launch post"
+        },
+        {
+          "url": "https://teapawt.org/tBushGaming/reposts",
+          "checkedAt": "2026-12-25T01:03:22Z",
+          "label": "Official Bush repost listing"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135855235071389963",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
+        }
+      ],
+      "title": "Bush Gaming recognizes the BushAI launch",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135855235071389963",
+      "publishedOn": "2026-12-23",
+      "summary": "The official Bush account reposted the independent fan site announcement and replied positively.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135855235071389963",
+          "observedAt": "2026-12-25T01:03:22Z",
+          "views": 1030,
+          "likes": 15,
+          "reposts": 1,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135855235071389963",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 1069,
+          "likes": 15,
+          "reposts": 1,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135855235071389963",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 1077,
+          "likes": 15,
+          "replies": 2,
+          "reposts": 1
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135855235071389963",
+          "observedAt": "2026-12-27T16:03:38Z",
+          "views": 1087,
+          "likes": 15,
+          "reposts": 1,
+          "replies": 2
+        }
+      ]
+    },
+    {
+      "id": "x-2135830700087759095",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:02:44Z",
+      "sources": [
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "checkedAt": "2026-12-27T16:02:44Z",
+          "label": "Exact post metadata and engagement snapshot"
+        },
+        {
+          "url": "https://teapawt.org/tBushGaming/status/2135830700087759095",
+          "checkedAt": "2026-12-25T01:03:12Z",
+          "label": "Public post mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/FeLo/status/2135098140529418647",
+          "checkedAt": "2026-12-25T01:03:30Z",
+          "label": "FeLo confirms TFeL ENT lineup"
+        },
+        {
+          "url": "https://api.fxtwitter.com/FeLo/status/2135163504491741443",
+          "checkedAt": "2026-12-25T01:03:32Z",
+          "label": "FeLo confirms Bush matchup"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135830576095522817/img/bulA2yHsLJZWl3YO.jpg",
+          "checkedAt": "2026-12-25T01:03:12Z",
+          "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135830700087759095",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
+        }
+      ],
+      "title": "Inside Bush’s 250–249 Hardpoint win",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135830700087759095",
+      "publishedOn": "2026-12-23",
+      "summary": "Bush Gaming shared player comms from its one-point Hardpoint victory over FeLo’s team, TFeL ENT, at the Bush $5K Cup.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "observedAt": "2026-12-25T01:03:12Z",
+          "views": 15161,
+          "likes": 173,
+          "reposts": 4,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "observedAt": "2026-12-25T05:10:39Z",
+          "views": 15614,
+          "likes": 177,
+          "reposts": 4,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135830700087759095",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 16287,
+          "likes": 183,
+          "reposts": 5,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 16451,
+          "likes": 185,
+          "replies": 2,
+          "reposts": 5
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "observedAt": "2026-12-27T16:02:44Z",
+          "views": 16687,
+          "likes": 184,
+          "reposts": 5,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135830576095522817/img/bulA2yHsLJZWl3YO.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+        "verifiedAt": "2026-12-25T01:03:12Z",
+        "alt": "Official Bush player-comms video thumbnail"
+      }
+    },
+    {
+      "id": "x-2133267980251516948",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:23:24Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2133267980251516948",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2133267980251516948",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg?name=orig",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2133267980251516948",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
+        }
+      ],
+      "title": "The new Bush roster",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2133267980251516948",
+      "publishedOn": "2026-12-16",
+      "summary": "Capsidal, cWadz, Wrecks and oJohnny announced alongside staff Robstro, Rayless and Sweggy.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2133267980251516948",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 153359,
+          "likes": 770
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2133267980251516948",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 155485,
+          "likes": 768,
+          "reposts": 28,
+          "replies": 71
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HZrj69oWYAAlnPV.jpg?name=orig",
+        "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2133267980251516948",
+        "verifiedAt": "2026-12-23T17:34:10Z",
+        "alt": "Telluride Bush roster announcement, with the four players and three coaches"
+      }
+    },
+    {
+      "id": "x-2135302408519495711",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:38Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135302408519495711",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135302408519495711",
+          "checkedAt": "2026-12-27T16:03:38Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaIeOT4WcAANOma.jpg?name=orig",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135302408519495711",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        }
+      ],
+      "title": "OMiT Brooklyn wins the Bush $5K Cup",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135302408519495711",
+      "publishedOn": "2026-12-22",
+      "summary": "The official Bush account congratulates OMiT on winning the invitational.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135302408519495711",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 18192,
+          "likes": 238
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135302408519495711",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 20234,
+          "likes": 249,
+          "reposts": 1,
+          "replies": 9
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135302408519495711",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 20971,
+          "likes": 254,
+          "reposts": 1,
+          "replies": 9
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135302408519495711",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 21073,
+          "likes": 254,
+          "replies": 9,
+          "reposts": 1
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135302408519495711",
+          "observedAt": "2026-12-27T16:03:38Z",
+          "views": 21196,
+          "likes": 254,
+          "reposts": 1,
+          "replies": 9
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HaIeOT4WcAANOma.jpg?name=orig",
+        "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135302408519495711",
+        "verifiedAt": "2026-12-23T17:34:10Z",
+        "alt": "OMiT Brooklyn Bush $5K Cup champions graphic"
+      }
+    },
+    {
+      "id": "x-2135254755668533635",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:40Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135254755668533635",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135254755668533635",
+          "checkedAt": "2026-12-27T16:03:40Z",
+          "label": "Exact post metadata and engagement snapshot"
+        }
+      ],
+      "title": "Bush finishes top four at the $5K Cup",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135254755668533635",
+      "publishedOn": "2026-12-22",
+      "summary": "Bush confirms a 2–3 defeat to OMiT Brooklyn.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135254755668533635",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 12210,
+          "likes": 130
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135254755668533635",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 13397,
+          "likes": 134,
+          "reposts": 1,
+          "replies": 5
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135254755668533635",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 13665,
+          "likes": 135,
+          "reposts": 1,
+          "replies": 5
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135254755668533635",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 13721,
+          "likes": 135,
+          "replies": 5,
+          "reposts": 1
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135254755668533635",
+          "observedAt": "2026-12-27T16:03:40Z",
+          "views": 13768,
+          "likes": 134,
+          "reposts": 1,
+          "replies": 5
+        }
+      ]
+    },
+    {
+      "id": "x-2135189223938625821",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:40Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135189223938625821",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135189223938625821",
+          "checkedAt": "2026-12-27T16:03:40Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135189156141596672/img/XVn_Q6d25ZH6BCxo.jpg",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135189223938625821",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135830700087759095",
+          "checkedAt": "2026-12-25T01:03:12Z",
+          "label": "Official Bush identifies the opponent"
+        },
+        {
+          "url": "https://api.fxtwitter.com/FeLo/status/2135098140529418647",
+          "checkedAt": "2026-12-25T01:03:30Z",
+          "label": "FeLo confirms TFeL ENT lineup"
+        },
+        {
+          "url": "https://api.fxtwitter.com/FeLo/status/2135163504491741443",
+          "checkedAt": "2026-12-25T01:03:32Z",
+          "label": "FeLo confirms Bush matchup"
+        }
+      ],
+      "title": "Captain Cap keeps the Bush alive",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135189223938625821",
+      "publishedOn": "2026-12-22",
+      "summary": "Capsidal's three-piece helped Bush win a Hardpoint 250–249 against FeLo's TFeL ENT and force Game 5.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 23202,
+          "likes": 272
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 23732,
+          "likes": 275,
+          "reposts": 10,
+          "replies": 11
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-25T01:03:34Z",
+          "views": 24001,
+          "likes": 276,
+          "reposts": 10,
+          "replies": 11
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 24066,
+          "likes": 276,
+          "reposts": 10,
+          "replies": 11
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 24107,
+          "likes": 276,
+          "replies": 11,
+          "reposts": 10
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135189223938625821",
+          "observedAt": "2026-12-27T16:03:40Z",
+          "views": 24156,
+          "likes": 276,
+          "reposts": 10,
+          "replies": 11
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135189156141596672/img/XVn_Q6d25ZH6BCxo.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135189223938625821",
+        "verifiedAt": "2026-12-23T17:34:10Z"
+      }
+    },
+    {
+      "id": "x-2135210418222383188",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:40Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2135210418222383188",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135210418222383188",
+          "checkedAt": "2026-12-27T16:03:40Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135210342502273024/img/Kh4FVwFzLmrfSyGu.jpg",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2135210418222383188",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        }
+      ],
+      "title": "cWadz clutches Round 11",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135210418222383188",
+      "publishedOn": "2026-12-22",
+      "summary": "A round-winning Search play against Arcitys.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2135210418222383188",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 87998,
+          "likes": 334
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135210418222383188",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 97869,
+          "likes": 367,
+          "reposts": 7,
+          "replies": 4
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135210418222383188",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 100825,
+          "likes": 379,
+          "reposts": 7,
+          "replies": 4
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135210418222383188",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 100893,
+          "likes": 379,
+          "replies": 4,
+          "reposts": 7
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135210418222383188",
+          "observedAt": "2026-12-27T16:03:40Z",
+          "views": 100939,
+          "likes": 379,
+          "reposts": 7,
+          "replies": 4
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135210342502273024/img/Kh4FVwFzLmrfSyGu.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135210418222383188",
+        "verifiedAt": "2026-12-23T17:34:10Z"
+      }
+    },
+    {
+      "id": "x-2135302505366176132",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:40Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/Caster_Graff/status/2135302505366176132",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://x.com/Caster_Graff/status/2135302505366176132",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://api.fxtwitter.com/Caster_Graff/status/2135302505366176132",
+          "checkedAt": "2026-12-27T16:03:40Z",
+          "label": "Exact post metadata and engagement snapshot"
+        }
+      ],
+      "title": "OMiT’s 12-map championship streak",
+      "platform": "x",
+      "url": "https://x.com/Caster_Graff/status/2135302505366176132",
+      "publishedOn": "2026-12-22",
+      "summary": "Caster Graff reports OMiT won 12 consecutive maps to take the Bush invitational.",
+      "author": "Caster_Graff",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/Caster_Graff/status/2135302505366176132",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 8846,
+          "likes": 26
+        },
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135302505366176132",
+          "observedAt": "2026-12-23T19:38:44Z",
+          "views": 9487,
+          "likes": 27,
+          "reposts": 1,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135302505366176132",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 10189,
+          "likes": 27,
+          "reposts": 1,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Caster_Graff/status/2135302505366176132",
+          "observedAt": "2026-12-27T00:30:58Z",
+          "views": 10284,
+          "likes": 27,
+          "replies": 0,
+          "reposts": 1
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Caster_Graff/status/2135302505366176132",
+          "observedAt": "2026-12-27T16:03:40Z",
+          "views": 10458,
+          "likes": 27,
+          "reposts": 1,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2056040057752940801",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:23:24Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2056040057752940801",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2056040057752940801",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2056039884326940672/img/sk7qSynnUqhCQBNz.jpg",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2056040057752940801",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
+        }
+      ],
+      "title": "Bush sweeps FaZe Falcons at Major III",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2056040057752940801",
+      "publishedOn": "2026-05-17",
+      "summary": "Bush secures top four with a 3–0 win.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2056040057752940801",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 2407500,
+          "likes": 9658
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2056040057752940801",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 2407513,
+          "likes": 9657,
+          "reposts": 279,
+          "replies": 151
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2056039884326940672/img/sk7qSynnUqhCQBNz.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2056040057752940801",
+        "verifiedAt": "2026-12-23T17:34:10Z"
+      }
+    },
+    {
+      "id": "x-2056102509341511743",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:23:24Z",
+      "sources": [
+        {
+          "url": "https://www.nitter.gq/tBushGaming/status/2056102509341511743",
+          "checkedAt": "2026-12-23T03:55:31Z",
+          "label": "Public X mirror"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2056102509341511743",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Exact post or clip thumbnail listing"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2056102291673931776/img/MXg_-NE4IjrQlOkx.jpg",
+          "checkedAt": "2026-12-23T17:34:10Z",
+          "label": "Verified remote still image"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2056102509341511743",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API (post lookup)"
+        }
+      ],
+      "title": "Bush wins Major III Challengers",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2056102509341511743",
+      "publishedOn": "2026-05-17",
+      "summary": "The organization celebrates its championship.",
+      "author": "tBushGaming",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.nitter.gq/tBushGaming/status/2056102509341511743",
+          "observedAt": "2026-12-23T03:55:31Z",
+          "views": 738090,
+          "likes": 4221
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2056102509341511743",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 738105,
+          "likes": 4221,
+          "reposts": 210,
+          "replies": 57
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2056102291673931776/img/MXg_-NE4IjrQlOkx.jpg",
+        "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2056102509341511743",
+        "verifiedAt": "2026-12-23T17:34:10Z"
+      }
+    },
+    {
+      "id": "x-2135242408455491861",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:40Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2135242408455491861",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135242245263486976/img/Yeup5arc6oGCDeBU.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2135242408455491861",
+          "checkedAt": "2026-12-27T16:03:40Z",
+          "label": "Exact post metadata and engagement snapshot"
+        }
+      ],
+      "title": "Mook gets a noise complaint after 130 gifted subs",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2135242408455491861",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-22",
+      "summary": "Official Bush video post: Mook got so hyped after being gifted 130 subs that he got a noise complaint.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135242408455491861",
+          "observedAt": "2026-12-23T19:38:16Z",
+          "views": 53167,
+          "likes": 531,
+          "reposts": 7,
+          "replies": 17
+        },
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2135242408455491861",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 54845,
+          "likes": 535,
+          "reposts": 7,
+          "replies": 17
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135242408455491861",
+          "observedAt": "2026-12-27T00:31:00Z",
+          "views": 54895,
+          "likes": 536,
+          "replies": 17,
+          "reposts": 7
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/tBushGaming/status/2135242408455491861",
+          "observedAt": "2026-12-27T16:03:40Z",
+          "views": 54947,
+          "likes": 535,
+          "reposts": 7,
+          "replies": 17
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135242245263486976/img/Yeup5arc6oGCDeBU.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2135242408455491861",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "x-2135460395083071804",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:40Z",
+      "sources": [
+        {
+          "url": "https://x.com/Caster_Graff/status/2135460395083071804",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2135460114454687744/img/vQ7vK7K9PvoAnoRL.jpg",
+          "checkedAt": "2026-12-23T19:40:48Z",
+          "label": "Video poster image returned by the post media metadata"
+        },
+        {
+          "url": "https://api.fxtwitter.com/Caster_Graff/status/2135460395083071804",
+          "checkedAt": "2026-12-27T16:03:40Z",
+          "label": "Exact post metadata and engagement snapshot"
+        }
+      ],
+      "title": "Data spike glitch forces a reset at the Bush 5K Cup",
+      "platform": "x",
+      "url": "https://x.com/Caster_Graff/status/2135460395083071804",
+      "author": "Caster_Graff",
+      "publishedOn": "2026-12-22",
+      "summary": "Caster Graff shares a clip of AidenIconZ throwing a data spike that goes through the floor and across the map, causing a reset, and asks whether it cost Bush against OMiT Brooklyn.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135460395083071804",
+          "observedAt": "2026-12-23T19:38:44Z",
+          "views": 5171,
+          "likes": 21,
+          "reposts": 1,
+          "replies": 1
+        },
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135460395083071804",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 5259,
+          "likes": 21,
+          "reposts": 1,
+          "replies": 1
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Caster_Graff/status/2135460395083071804",
+          "observedAt": "2026-12-27T00:31:00Z",
+          "views": 5288,
+          "likes": 21,
+          "replies": 1,
+          "reposts": 1
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Caster_Graff/status/2135460395083071804",
+          "observedAt": "2026-12-27T16:03:40Z",
+          "views": 5315,
+          "likes": 20,
+          "reposts": 1,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135460114454687744/img/vQ7vK7K9PvoAnoRL.jpg",
+        "sourceUrl": "https://x.com/Caster_Graff/status/2135460395083071804",
+        "verifiedAt": "2026-12-23T19:40:48Z"
+      }
+    },
+    {
+      "id": "x-2135774659693990065",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:42Z",
+      "sources": [
+        {
+          "url": "https://x.com/Caster_Graff/status/2135774659693990065",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://api.fxtwitter.com/Caster_Graff/status/2135774659693990065",
+          "checkedAt": "2026-12-27T16:03:42Z",
+          "label": "Exact post metadata and engagement snapshot"
+        }
+      ],
+      "title": "Graff posts Bush 5K Cup VODs and match edits on YouTube",
+      "platform": "x",
+      "url": "https://x.com/Caster_Graff/status/2135774659693990065",
+      "author": "Caster_Graff",
+      "publishedOn": "2026-12-23",
+      "summary": "Caster Graff announces that the VOD and edited individual matches from the Bush x Activision 5K Cup Invitational are on his YouTube channel.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135774659693990065",
+          "observedAt": "2026-12-23T19:38:44Z",
+          "views": 556,
+          "likes": 23,
+          "reposts": 2,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/Caster_Graff/status/2135774659693990065",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 1387,
+          "likes": 44,
+          "reposts": 3,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Caster_Graff/status/2135774659693990065",
+          "observedAt": "2026-12-27T00:31:00Z",
+          "views": 1390,
+          "likes": 44,
+          "replies": 0,
+          "reposts": 3
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/Caster_Graff/status/2135774659693990065",
+          "observedAt": "2026-12-27T16:03:42Z",
+          "views": 1395,
+          "likes": 44,
+          "reposts": 3,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2135526306045731021",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-27T16:03:42Z",
+      "sources": [
+        {
+          "url": "https://x.com/CDCIntel/status/2135526306045731021",
+          "checkedAt": "2026-12-26T01:23:24Z",
+          "label": "X post read via X API"
+        },
+        {
+          "url": "https://api.fxtwitter.com/CDCIntel/status/2135526306045731021",
+          "checkedAt": "2026-12-27T16:03:42Z",
+          "label": "Exact post metadata and engagement snapshot"
+        }
+      ],
+      "title": "Former Bush players Fear and SkiL join Carolina Reapers Gaming",
+      "platform": "x",
+      "url": "https://x.com/CDCIntel/status/2135526306045731021",
+      "author": "CDCIntel",
+      "publishedOn": "2026-12-23",
+      "summary": "Challengers Intel reports that former Bush members Fear and SkiL formed a new team under Carolina Reapers Gaming with DerekTheGoat and OMiT youngster Leib, listed as the #10 NA Challengers seed. This is not a Bush roster announcement.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/CDCIntel/status/2135526306045731021",
+          "observedAt": "2026-12-23T19:38:34Z",
+          "views": 22764,
+          "likes": 261,
+          "reposts": 9,
+          "replies": 5
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/CDCIntel/status/2135526306045731021",
+          "observedAt": "2026-12-25T01:03:27Z",
+          "views": 27117,
+          "likes": 290,
+          "reposts": 9,
+          "replies": 6
+        },
+        {
+          "sourceUrl": "https://x.com/CDCIntel/status/2135526306045731021",
+          "observedAt": "2026-12-26T01:23:24Z",
+          "views": 27269,
+          "likes": 290,
+          "reposts": 9,
+          "replies": 6
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/CDCIntel/status/2135526306045731021",
+          "observedAt": "2026-12-27T00:31:00Z",
+          "views": 27355,
+          "likes": 290,
+          "replies": 6,
+          "reposts": 9
+        },
+        {
+          "sourceUrl": "https://api.fxtwitter.com/CDCIntel/status/2135526306045731021",
+          "observedAt": "2026-12-27T16:03:42Z",
+          "views": 27419,
+          "likes": 290,
+          "reposts": 9,
+          "replies": 6
+        }
+      ]
+    },
+    {
+      "id": "youtube-jecs8bswbjo",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:25:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=jEcs8bSWbJo",
+          "checkedAt": "2026-12-26T01:22:46Z",
+          "label": "YouTube watch page (title, channel DeepN  The Bush, upload date, view and like counts)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/jEcs8bSWbJo/hqdefault.jpg",
+          "checkedAt": "2026-12-26T01:25:15Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Telluride Bush Blows 2-0 Lead in Own $5K Cup, Capsidal & oJohnny Stack Back-to-Back 2v2",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jEcs8bSWbJo",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-24",
+      "summary": "DeepN The Bush community recap of the Bush x Activision $5K Cup, the 250-249 Hardpoint win, and Capsidal and oJohnny winning back-to-back 2v2 titles.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=jEcs8bSWbJo",
+          "observedAt": "2026-12-26T01:22:46Z",
+          "views": 4,
+          "likes": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/jEcs8bSWbJo/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=jEcs8bSWbJo",
+        "verifiedAt": "2026-12-26T01:25:15Z"
+      }
+    },
+    {
+      "id": "youtube-zn3qiiqtxny",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:25:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=zN3QIiQTxNY",
+          "checkedAt": "2026-12-26T01:22:45Z",
+          "label": "YouTube watch page (title, channel DeepN  The Bush, upload date, view and like counts)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/zN3QIiQTxNY/hqdefault.jpg",
+          "checkedAt": "2026-12-26T01:25:15Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "The 6 NA Challengers Rivals Telluride Bush Has to Beat in 2027",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=zN3QIiQTxNY",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-25",
+      "summary": "DeepN The Bush community scouting report on six NA Challengers teams presented as rivals Telluride Bush has to beat in 2027.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=zN3QIiQTxNY",
+          "observedAt": "2026-12-26T01:22:45Z",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/zN3QIiQTxNY/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=zN3QIiQTxNY",
+        "verifiedAt": "2026-12-26T01:25:15Z"
+      }
+    },
+    {
+      "id": "youtube-hvlw8ljk6w0",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:25:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "checkedAt": "2026-12-26T01:22:40Z",
+          "label": "YouTube watch page (title, channel Telluride Bush Gaming, upload date, view and like counts)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/HvLW8lJK6W0/hqdefault.jpg",
+          "checkedAt": "2026-12-26T01:25:15Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "BUSH $5,000 TOURNAMENT - JERSEY JERRY, SAS, AND MOOK WATCH PARTY",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-22",
+      "summary": "Official Telluride Bush Gaming watch party for the Bush $5,000 tournament, with Jersey Jerry, SAS, and Mook.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+          "observedAt": "2026-12-26T01:22:40Z",
+          "views": 46655,
+          "likes": 788
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/HvLW8lJK6W0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=HvLW8lJK6W0",
+        "verifiedAt": "2026-12-26T01:25:15Z"
+      }
+    },
+    {
+      "id": "youtube-unwrye7uqqg",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:25:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=unwrye7uqQg",
+          "checkedAt": "2026-12-26T01:22:40Z",
+          "label": "YouTube watch page (title, channel Telluride Bush Gaming, upload date, view and like counts)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/unwrye7uqQg/hqdefault.jpg",
+          "checkedAt": "2026-12-26T01:25:15Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "BUSH $5K PART 2",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=unwrye7uqQg",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-22",
+      "summary": "Official Telluride Bush Gaming stream of the first Bush Cup, winner takes all, $5000 prize.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=unwrye7uqQg",
+          "observedAt": "2026-12-26T01:22:40Z",
+          "views": 11879,
+          "likes": 160
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/unwrye7uqQg/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=unwrye7uqQg",
+        "verifiedAt": "2026-12-26T01:25:15Z"
+      }
+    },
+    {
+      "id": "youtube-82wocer8co8",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:25:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=82wOcEr8Co8",
+          "checkedAt": "2026-12-26T01:22:44Z",
+          "label": "YouTube watch page (title, channel Telluride Bush Gaming, upload date, view and like counts)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/82wOcEr8Co8/hqdefault.jpg",
+          "checkedAt": "2026-12-26T01:25:15Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "JACE 20v1 - BUSH E DATING STREAM",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=82wOcEr8Co8",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-18",
+      "summary": "Official Telluride Bush Gaming stream in which Bush GM Jace speed dates 20 contestants, hosted by Nicky Numbers and Jersey Jerry.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=82wOcEr8Co8",
+          "observedAt": "2026-12-26T01:22:44Z",
+          "views": 30014,
+          "likes": 733
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/82wOcEr8Co8/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=82wOcEr8Co8",
+        "verifiedAt": "2026-12-26T01:25:15Z"
+      }
+    },
+    {
+      "id": "youtube-bmy9s9q3soa",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-26T01:25:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=bMY9s9q3SOA",
+          "checkedAt": "2026-12-26T01:22:44Z",
+          "label": "YouTube watch page (title, channel Telluride Bush Gaming, upload date, view and like counts)"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/bMY9s9q3SOA/hqdefault.jpg",
+          "checkedAt": "2026-12-26T01:25:15Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "How We Formed The New Bush Roster - Behind The Scenes + Jersey Jerry Stream Recap",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=bMY9s9q3SOA",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-17",
+      "summary": "Official Telluride Bush Gaming behind-the-scenes video on forming the new Bush roster of Dillon Wrecks, Capsidal, Cwadz, and Johnny, plus a Jersey Jerry stream recap.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=bMY9s9q3SOA",
+          "observedAt": "2026-12-26T01:22:44Z",
+          "views": 13571,
+          "likes": 295
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/bMY9s9q3SOA/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=bMY9s9q3SOA",
+        "verifiedAt": "2026-12-26T01:25:15Z"
+      }
+    },
+    {
+      "id": "youtube-9q87tcbnpyq",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:19:52Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=9Q87tcBnpyQ",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "YouTube watch page (title, channel Telluride Bush Gaming, upload date, description, view count and like count). Public, not unlisted."
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D9Q87tcBnpyQ&format=json",
+          "checkedAt": "2026-12-27T22:44:39Z",
+          "label": "YouTube oEmbed verified title and channel Telluride Bush Gaming"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/9Q87tcBnpyQ/hqdefault.jpg",
+          "checkedAt": "2026-12-27T22:45:53Z",
+          "label": "YouTube thumbnail for this video ID; returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137316103739019580",
+          "checkedAt": "2026-12-27T22:45:52Z",
+          "label": "Official @tBushGaming post at 5:34 PM ET linking this video: Best of moments + eliminations & final decisions from the Jace 20v1 (8v1) stream"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137332189390131580",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "Official @tBushGaming reply to its own \"This is Jace's night\" post, read via X API. Published 2026-12-27 6:37 PM ET. Links https://youtu.be/9Q87tcBnpyQ."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HalUS4SWwAAI2pM.jpg",
+          "checkedAt": "2026-12-28T16:19:42Z",
+          "label": "Verified thumbnail image for this record; HTTP 200 image/jpeg and viewed"
+        }
+      ],
+      "title": "Best of Bush E Dating Stream - Jace Finds Love",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=9Q87tcBnpyQ",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-27",
+      "summary": "Official Telluride Bush Gaming upload of the best moments, eliminations, and winner from the E-dating stream for Bush GM Jace, hosted by Jersey Jerry, Mook, and Nicky Numbers. The description says they fielded 8 contestants. This is a highlights cut, separate from the December 18 full stream already on the site.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=9Q87tcBnpyQ",
+          "observedAt": "2026-12-27T22:45:58Z",
+          "views": 80,
+          "likes": 7
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/9Q87tcBnpyQ/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=9Q87tcBnpyQ",
+        "verifiedAt": "2026-12-27T22:45:53Z"
+      }
+    },
+    {
+      "id": "x-2137331738846400631",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:19:52Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137331738846400631",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "Official @tBushGaming video post, read via X API. Published 2026-12-27 6:36 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2137330685761159169/img/XR3REiiUsToONSUv.jpg",
+          "checkedAt": "2026-12-28T16:19:42Z",
+          "label": "Verified thumbnail image for this record; HTTP 200 image/jpeg and viewed"
+        }
+      ],
+      "title": "This is Jace's night",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137331738846400631",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-27",
+      "summary": "Nicky Numbers and Jace take center stage in this official clip from Bush's E-dating stream.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137331738846400631",
+          "observedAt": "2026-12-28T16:19:52Z",
+          "views": 12969,
+          "likes": 77,
+          "reposts": 4,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137330685761159169/img/XR3REiiUsToONSUv.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2137331738846400631",
+        "verifiedAt": "2026-12-28T16:19:42Z",
+        "alt": "Stream-room video call with Jace and Nicky Numbers, and Jersey Jerry in a smaller panel."
+      }
+    },
+    {
+      "id": "x-2137575963735027941",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:21:58Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137575963735027941",
+          "checkedAt": "2026-12-28T16:21:58Z",
+          "label": "Official @tBushGaming post, read via X API. Published 2026-12-28 10:46 AM ET: Recording an owners meeting today, drop questions below."
+        },
+        {
+          "url": "https://discord.com/channels/1404586163133747251/1404586164295565335/1587136273037131979",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "Bush Discord #general pinned this official post at 10:51 AM ET on Dec 28."
+        }
+      ],
+      "title": "Bush Owners Meeting: drop your questions",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137575963735027941",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-28",
+      "summary": "Bush announced it is recording an Owners Meeting on December 28 and invited fans to submit questions. No recording or release time has been announced.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137575963735027941",
+          "observedAt": "2026-12-28T16:21:58Z",
+          "views": 2782,
+          "likes": 27,
+          "reposts": 2,
+          "replies": 7
+        }
+      ]
+    },
+    {
+      "id": "x-2137328204373176686",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:19:52Z",
+      "sources": [
+        {
+          "url": "https://x.com/CDCIntel/status/2137328204373176686",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "@CDCIntel reply, read via X API. Published 2026-12-27 6:22 PM ET."
+        }
+      ],
+      "title": "Challengers Intel explains Minor seeding",
+      "platform": "x",
+      "url": "https://x.com/CDCIntel/status/2137328204373176686",
+      "author": "CDCIntel",
+      "publishedOn": "2026-12-27",
+      "summary": "CDCIntel says Challengers Pro Points determine qualifier seeding, with the top seed facing Ravens and the second seed facing Miami.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/CDCIntel/status/2137328204373176686",
+          "observedAt": "2026-12-28T16:19:52Z",
+          "views": 313,
+          "likes": 1,
+          "reposts": 0,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "youtube-vs3paa3-wow",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:19:52Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtQcqxaLOUiBF6rhx2lP-Sw",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "Yooper YouTube RSS: published 2026-12-28T02:52:27Z (9:52 PM ET Dec 27), channel Yooper, views 41, likes 6."
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DvS3pAa3-wOw&format=json",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "YouTube oEmbed verified title and channel Yooper."
+        },
+        {
+          "url": "https://x.com/xYooper_/status/2137386038196912409",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "Yooper's X post at 10:11 PM ET linking this video. @tBushGaming reposted it at 10:19 PM ET."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/vS3pAa3-wOw/hqdefault.jpg",
+          "checkedAt": "2026-12-28T16:19:42Z",
+          "label": "YouTube thumbnail for this video ID; HTTP 200 image/jpeg and viewed."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vS3pAa3-wOw",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "Canonical URL for this record"
+        }
+      ],
+      "title": "Yooper: Bush's full Cup 4 run",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=vS3pAa3-wOw",
+      "author": "Yooper",
+      "publishedOn": "2026-12-27",
+      "summary": "Watch Yooper's chaptered team coverage of Bush's Cup 4 matches, from IES Dynasties to FaZe Black.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=vS3pAa3-wOw",
+          "observedAt": "2026-12-28T16:18:00Z",
+          "views": 41,
+          "likes": 6
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/vS3pAa3-wOw/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=vS3pAa3-wOw",
+        "verifiedAt": "2026-12-28T16:19:42Z",
+        "alt": "Title card reading Telluride Bush Gaming Cup #4 Coverage with the Bush logo."
+      }
+    },
+    {
+      "id": "youtube-jvfycglvkic",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:19:52Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "DeepN The Bush YouTube RSS: published 2026-12-28T01:58:59Z (8:58 PM ET Dec 27), views 2, likes 0."
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DJvfYCglvKIc&format=json",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "YouTube oEmbed verified title and channel DeepN The Bush."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/JvfYCglvKIc/hqdefault.jpg",
+          "checkedAt": "2026-12-28T16:19:42Z",
+          "label": "YouTube thumbnail for this video ID; HTTP 200 image/jpeg and viewed."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=JvfYCglvKIc",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "Canonical URL for this record"
+        },
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2137390621321048373",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "DeepN The Bush X post, read via X API. Published 2026-12-27 10:30 PM ET. Shares the Minor 1 video."
+        }
+      ],
+      "title": "DeepN: Minor 1 qualifier preview",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=JvfYCglvKIc",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-27",
+      "summary": "DeepN discusses Bush's reported entry, the qualifying field and pro-point cutoff. Bush participation has not yet been confirmed by an official source.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=JvfYCglvKIc",
+          "observedAt": "2026-12-28T16:18:00Z",
+          "views": 2,
+          "likes": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/JvfYCglvKIc/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=JvfYCglvKIc",
+        "verifiedAt": "2026-12-28T16:19:42Z",
+        "alt": "DeepN thumbnail reading Telluride Bush locked in, with a roster graphic listing Capsidal and cWadz."
+      }
+    },
+    {
+      "id": "youtube-whm5c7wk-cq",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:19:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "DeepN The Bush YouTube RSS: short published 2026-12-28T07:28:00Z (2:28 AM ET Dec 28), views 41, likes 0."
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DwHM5c7wK_CQ&format=json",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "YouTube oEmbed verified title and channel DeepN The Bush."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=wHM5c7wK_CQ",
+          "checkedAt": "2026-12-28T16:18:00Z",
+          "label": "Canonical URL for this record"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/wHM5c7wK_CQ/hqdefault.jpg",
+          "checkedAt": "2026-12-28T16:19:42Z",
+          "label": "Verified thumbnail image for this record; HTTP 200 image/jpeg and viewed"
+        }
+      ],
+      "title": "DeepN breaks down the CDL Minor 1 bracket",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=wHM5c7wK_CQ",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-28",
+      "summary": "A creator breakdown of the different paths through the bracket for Challengers teams and OpTic Texas. Bush's bracket position is not confirmed.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=wHM5c7wK_CQ",
+          "observedAt": "2026-12-28T16:18:00Z",
+          "views": 41,
+          "likes": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/wHM5c7wK_CQ/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=wHM5c7wK_CQ",
+        "verifiedAt": "2026-12-28T16:19:42Z",
+        "alt": "DeepN thumbnail reading 5 series wins vs OpTic's 3."
+      }
+    },
+    {
+      "id": "x-2137406382374858912",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:19:52Z",
+      "sources": [
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2137406382374858912",
+          "checkedAt": "2026-12-28T16:19:52Z",
+          "label": "DeepN The Bush X post, read via X API. Published 2026-12-27 11:32 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HamXxsGWYAAy-4Y.jpg",
+          "checkedAt": "2026-12-28T16:19:42Z",
+          "label": "Verified thumbnail image for this record; HTTP 200 image/jpeg and viewed"
+        }
+      ],
+      "title": "Torn Holiday Shootout champions",
+      "platform": "x",
+      "url": "https://x.com/DeepN_TheBush/status/2137406382374858912",
+      "author": "DeepN_TheBush",
+      "publishedOn": "2026-12-27",
+      "summary": "DeepN reports iDaltonn and Collapsed went 6-0, winning the 2v2 grand final 6-3 against Ant and Crankyz.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/DeepN_TheBush/status/2137406382374858912",
+          "observedAt": "2026-12-28T16:19:52Z",
+          "views": 89,
+          "likes": 2,
+          "reposts": 2,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HamXxsGWYAAy-4Y.jpg",
+        "sourceUrl": "https://x.com/DeepN_TheBush/status/2137406382374858912",
+        "verifiedAt": "2026-12-28T16:19:42Z",
+        "alt": "Champions graphic for the 4th annual Torn 2v2 Holiday Shootout naming iDaltonn and Collapsed."
+      }
+    },
+    {
+      "id": "x-2137332942599004433",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:22:00Z",
+      "sources": [
+        {
+          "url": "https://x.com/HotMicsColdBeer/status/2137332942599004433",
+          "checkedAt": "2026-12-28T16:21:58Z",
+          "label": "Hot Mics & Cold Beers video post, read via X API. Published 2026-12-27 6:40 PM ET. 22-second video. Jace reposted it at 6:41 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2137332728655761408/img/HJPDX5g1D7F0780Z.jpg",
+          "checkedAt": "2026-12-28T16:22:00Z",
+          "label": "Video preview image; HTTP 200 image/jpeg and viewed. Shows Jace and Nicky Numbers above a Hot Mics & Cold Beers title card."
+        }
+      ],
+      "title": "Hot Mics & Cold Beers: Jace's dating dilemma",
+      "platform": "x",
+      "url": "https://x.com/HotMicsColdBeer/status/2137332942599004433",
+      "author": "HotMicsColdBeer",
+      "publishedOn": "2026-12-27",
+      "summary": "A clip from Jace's 20v1 stream raises an important compatibility question: what if the winner isn't a Drake fan?",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/HotMicsColdBeer/status/2137332942599004433",
+          "observedAt": "2026-12-28T16:21:58Z",
+          "views": 990,
+          "likes": 13,
+          "reposts": 1,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137332728655761408/img/HJPDX5g1D7F0780Z.jpg",
+        "sourceUrl": "https://x.com/HotMicsColdBeer/status/2137332942599004433",
+        "verifiedAt": "2026-12-28T16:22:00Z",
+        "alt": "Split screen of Jace and Nicky Numbers above a neon Hot Mics & Cold Beers title card."
+      }
+    },
+    {
+      "id": "x-2137557345949380942",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T16:21:58Z",
+      "sources": [
+        {
+          "url": "https://x.com/nqchris/status/2137557345949380942",
+          "checkedAt": "2026-12-28T16:21:58Z",
+          "label": "X Article post by @nqchris, read via X API. Published 2026-12-28 9:32 AM ET. Article title: CodCap — FaZe Vegas Win the Kickoff Classic & What's Next for Challengers and Warzone."
+        }
+      ],
+      "title": "CodCap: Challengers season roundup",
+      "platform": "x",
+      "url": "https://x.com/nqchris/status/2137557345949380942",
+      "author": "nqchris",
+      "publishedOn": "2026-12-28",
+      "summary": "A new independent CDL and Challengers roundup highlights OMiT Brooklyn's Bush $5K win and looks ahead to the Minor I qualifier. Its qualifier dates differ from the calendar and have not been independently verified.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/nqchris/status/2137557345949380942",
+          "observedAt": "2026-12-28T16:21:58Z",
+          "views": 472,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "note": "The post body is only a link to the X Article https://x.com/i/article/2137219714740846592. The article text was read through the X API article field."
+    },
+    {
+      "id": "x-2137675792733671442",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137675792733671442",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public original X post, independently verified"
+        }
+      ],
+      "title": "Owners Meeting releases at 6 p.m. ET",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137675792733671442",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-28",
+      "summary": "Bush announced a 6 p.m. ET release for the Owners Meeting, with a Christmas recap, NFL discussion, the upcoming Bush schedule, Major 1 and team building.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137675792733671442",
+          "observedAt": "2026-12-28T22:48:00Z",
+          "views": 2357,
+          "likes": 28,
+          "reposts": 1,
+          "replies": 2
+        }
+      ]
+    },
+    {
+      "id": "x-2137659582411383173",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137659582411383173",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public original X post, independently verified"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2137659534541742080/img/BYNIMFOfDPYl3FnQ.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Exact attached image verified as JPEG"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dCF9ej5kLGw",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official YouTube version of this clip"
+        }
+      ],
+      "title": "Lil JJ agrees with Jerry on Jace",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137659582411383173",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-28",
+      "summary": "Jerry floats firing Jace, and his son enthusiastically agrees in this official Bush clip.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137659582411383173",
+          "observedAt": "2026-12-28T22:47:00Z",
+          "views": 11081,
+          "likes": 153,
+          "reposts": 2,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137659534541742080/img/BYNIMFOfDPYl3FnQ.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2137659582411383173",
+        "verifiedAt": "2026-12-28T22:57:42Z",
+        "alt": "Call of Duty gameplay on COL Hijack with a Jerrythekid21 stream overlay."
+      }
+    },
+    {
+      "id": "x-2137656414558638216",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137656414558638216",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public original X post, independently verified"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2137656350108692482/img/eP2CFMTiEVi0Tsvi.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Exact attached image verified as JPEG"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GH_LaugkKOE",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official YouTube version of this clip"
+        }
+      ],
+      "title": "Lil JJ yells at the team",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137656414558638216",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-28",
+      "summary": "Official Bush clip of Lil JJ getting into the scrim action.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137656414558638216",
+          "observedAt": "2026-12-28T22:47:00Z",
+          "views": 11064,
+          "likes": 172,
+          "reposts": 1,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137656350108692482/img/eP2CFMTiEVi0Tsvi.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2137656414558638216",
+        "verifiedAt": "2026-12-28T22:57:42Z",
+        "alt": "ROUND LOSS screen with a Jerrythekid21 stream overlay."
+      }
+    },
+    {
+      "id": "x-2137628916919488653",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137628916919488653",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Public original X post, independently verified"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137623123142853029",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Related scrim-day announcement by @tBushGaming"
+        },
+        {
+          "url": "https://x.com/Jerrythekid21/status/2137622962740306360",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Related scrim-day announcement by @Jerrythekid21"
+        },
+        {
+          "url": "https://x.com/cWadz_/status/2137626635612680444",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Related scrim-day announcement by @cWadz_"
+        },
+        {
+          "url": "https://x.com/oJohnnyGian/status/2137626727123673370",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Related scrim-day announcement by @oJohnnyGian"
+        },
+        {
+          "url": "https://x.com/Capsidal_/status/2137628368514470137",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Related scrim-day announcement by @Capsidal_"
+        }
+      ],
+      "title": "Bush returns to scrims against M8’s Pink",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137628916919488653",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-28",
+      "summary": "Bush announced practice against M8’s Pink, with all four players’ Twitch channels and Jersey Jerry’s watch party linked in the post.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137628916919488653",
+          "observedAt": "2026-12-28T22:48:00Z",
+          "views": 8062,
+          "likes": 47,
+          "reposts": 3,
+          "replies": 2
+        }
+      ]
+    },
+    {
+      "id": "youtube-jvkjaz8eo6g",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=JVkJaZ8eO6g",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Exact video and creator verified with YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official channel RSS feed with publication time and views"
+        },
+        {
+          "url": "https://i3.ytimg.com/vi/JVkJaZ8eO6g/hqdefault.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Associated YouTube thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Will Jace Ever Find Love?",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=JVkJaZ8eO6g",
+      "author": "BushClipper",
+      "publishedOn": "2026-12-19",
+      "summary": "Independent creator BushClipper’s longer fan edit of Jace’s 20v1 dating stream.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 311
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i3.ytimg.com/vi/JVkJaZ8eO6g/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "youtube-jdq1yoflhec",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=jdQ1yOfLhec",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Exact video and creator verified with YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official channel RSS feed with publication time and views"
+        },
+        {
+          "url": "https://i3.ytimg.com/vi/jdQ1yOfLhec/hqdefault.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Associated YouTube thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Live check-in on Mook’s gameplay",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=jdQ1yOfLhec",
+      "author": "BushClipper",
+      "publishedOn": "2026-12-20",
+      "summary": "BushClipper’s short Mook gameplay highlight.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 282
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i3.ytimg.com/vi/jdQ1yOfLhec/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "youtube-2tdlr7euua4",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=2Tdlr7eUUA4",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Exact video and creator verified with YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official channel RSS feed with publication time and views"
+        },
+        {
+          "url": "https://i3.ytimg.com/vi/2Tdlr7eUUA4/hqdefault.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Associated YouTube thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "That wasn’t very nice, Sas!",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=2Tdlr7eUUA4",
+      "author": "BushClipper",
+      "publishedOn": "2026-12-09",
+      "summary": "A popular BushClipper Challengers-era Sas short.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 1477
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i3.ytimg.com/vi/2Tdlr7eUUA4/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbZ9z85BKPLm8JW9aPsM4MA",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "youtube-cnuzg-7gfn0",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=cnuZg-7GFN0",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Exact video and creator verified with YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official channel RSS feed with publication time and views"
+        },
+        {
+          "url": "https://i4.ytimg.com/vi/cnuZg-7GFN0/hqdefault.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Associated YouTube thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "DeepN: Fear and SkiL reunite",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=cnuZg-7GFN0",
+      "author": "DeepN The Bush",
+      "publishedOn": "2026-12-25",
+      "summary": "DeepN The Bush discusses the former Bush duo’s reported reunion on Carolina Reapers; creator commentary, not a Bush roster announcement.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 216
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i4.ytimg.com/vi/cnuZg-7GFN0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "youtube-r-e324xqal8",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-28T22:57:42Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=r-e324xqaL8",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Exact video and creator verified with YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtQcqxaLOUiBF6rhx2lP-Sw",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Official channel RSS feed with publication time and views"
+        },
+        {
+          "url": "https://i3.ytimg.com/vi/r-e324xqaL8/hqdefault.jpg",
+          "checkedAt": "2026-12-28T22:57:42Z",
+          "label": "Associated YouTube thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Yooper’s 2027 holiday update",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=r-e324xqaL8",
+      "author": "Yooper",
+      "publishedOn": "2026-12-28",
+      "summary": "Yooper reflects on his 2026 casting work, thanks Telluride Bush Gaming for tournament opportunities, and looks ahead to 2027.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtQcqxaLOUiBF6rhx2lP-Sw",
+          "observedAt": "2026-12-28T22:57:42Z",
+          "views": 45
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i3.ytimg.com/vi/r-e324xqaL8/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtQcqxaLOUiBF6rhx2lP-Sw",
+        "verifiedAt": "2026-12-28T22:57:42Z"
+      }
+    },
+    {
+      "id": "youtube-yx-dd7py9u",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=yx-_DD7PY9U",
+          "checkedAt": "2026-12-28T23:07:36Z",
+          "label": "Official Telluride Bush Gaming video, title, description and chapters verified directly"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official channel feed, verified publication and current view count"
+        },
+        {
+          "url": "https://i2.ytimg.com/vi/yx-_DD7PY9U/hqdefault.jpg",
+          "checkedAt": "2026-12-28T23:07:36Z",
+          "label": "Verified associated YouTube thumbnail returned image/jpeg"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137685385228468588",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official X announcement linking the released episode"
+        }
+      ],
+      "title": "Owners Meeting 65: Christmas recap & Bush business",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=yx-_DD7PY9U",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-28",
+      "summary": "Jerry, Sas and Mook recap Christmas and NFL talk before getting into Bush business at 27:40. The full 50-minute Owners Meeting is now available.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "observedAt": "2026-12-28T23:07:36Z",
+          "views": 181
+        },
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 29409
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i2.ytimg.com/vi/yx-_DD7PY9U/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=yx-_DD7PY9U",
+        "verifiedAt": "2026-12-28T23:07:36Z"
+      },
+      "note": "Official video description and chapter markers verified. No transcript was available at the time of verification; no specific meeting decisions have been inferred."
+    },
+    {
+      "id": "x-2138043981875527936",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138043981875527936",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138043744683257856/img/NaigvsXW0nO0z3Ep.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact attached X still image or video poster; image/jpeg verified"
+        }
+      ],
+      "title": "Bush take a map off Empire",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138043981875527936",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-29",
+      "summary": "Official Bush highlights a map win in practice against Empire, with Jerry celebrating. This was a scrim, not an official match result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138043981875527936",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 8139,
+          "likes": 134,
+          "reposts": 2,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138043744683257856/img/NaigvsXW0nO0z3Ep.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2138043981875527936",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "x-2138025123882148027",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138025123882148027",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2138031684549329012",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://x.com/Jerrythekid21/status/2138025412135391405",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/cwadz",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/capsidal",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/wrecksds",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/ojohnnyg",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        }
+      ],
+      "title": "Bush vs. Empire scrims",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138025123882148027",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-29",
+      "summary": "Bush announced scrims against Empire featuring Byron, Spart, Abe and TJ, with Jerry’s watch party and player POVs.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138025123882148027",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 8627,
+          "likes": 37,
+          "reposts": 3,
+          "replies": 1
+        }
+      ]
+    },
+    {
+      "id": "x-2138023755452670105",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138023755452670105",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138023631149993984/img/i41xmQcBbtVehmxS.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact attached X still image or video poster; image/jpeg verified"
+        }
+      ],
+      "title": "Johnny’s four-piece against Exceed & co.",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138023755452670105",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-29",
+      "summary": "Official Bush gameplay highlight of oJohnny’s four-piece during scrims.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138023755452670105",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 8049,
+          "likes": 67,
+          "reposts": 1,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138023631149993984/img/i41xmQcBbtVehmxS.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2138023755452670105",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "x-2137988002303676470",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137988002303676470",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://x.com/Jerrythekid21/status/2137986745253904618",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://www.twitch.tv/jerseyjerry",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/cwadz",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/capsidal",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/wrecksds",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://www.twitch.tv/ojohnnyg",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        }
+      ],
+      "title": "Jerry goes live for Bush scrims",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137988002303676470",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-29",
+      "summary": "Bush announced Jerry’s watch party for practice against Exceed’s team and Stallions.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137988002303676470",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 7394,
+          "likes": 30,
+          "reposts": 3,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2137962291110842408",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137962291110842408",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137963204232020140",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://www.youtube.com/watch?si=BCwuYykb5ZLTE-rg&v=yx-_DD7PY9U&feature=youtu.be",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://podcasts.apple.com/us/podcast/jersey-jerry-lil-sas-and-mook-recap-their-christmas/id1877184570?i=1000809983445",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://open.spotify.com/episode/0XmMczJrBYGpgFWJ348EsG?si=mlkOYFlDRA-7g-9_GI_ZEw&utm_source=copy-link",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2137962218947760128/img/7oZ9wFVQltj2qckW.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact attached X still image or video poster; image/jpeg verified"
+        }
+      ],
+      "title": "Bully raise: Owners Meeting 65",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137962291110842408",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-29",
+      "summary": "An official clip from the latest Owners Meeting. The team linked the full episode on YouTube and podcast platforms.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137962291110842408",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 13881,
+          "likes": 120,
+          "reposts": 2,
+          "replies": 3
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137962218947760128/img/7oZ9wFVQltj2qckW.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2137962291110842408",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "x-2137950321657925951",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137950321657925951",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137950567682994542",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://www.youtube.com/watch?si=tLZawtwzQi7CL4cy&v=yx-_DD7PY9U&feature=youtu.be",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2137950233669607424/img/a-sZvlnF0zuNVVj1.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact attached X still image or video poster; image/jpeg verified"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8O-wQCsuEjw",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official YouTube clip of the same story"
+        }
+      ],
+      "title": "Jerry believed in Santa until he was 14",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137950321657925951",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-29",
+      "summary": "A Christmas recap clip from Owners Meeting 65, courtesy of the official Bush account.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137950321657925951",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 9034,
+          "likes": 108,
+          "reposts": 0,
+          "replies": 4
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137950233669607424/img/a-sZvlnF0zuNVVj1.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2137950321657925951",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "x-2137688793779949784",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2137688793779949784",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://x.com/tBushGaming/status/2137688909949632851",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://www.youtube.com/watch?si=ASrRvIfovkhChNDc&v=yx-_DD7PY9U&feature=youtu.be",
+          "checkedAt": "2026-12-29T23:57:26Z",
+          "label": "Link included in the X post. Expanded URL returned by X; destination not opened."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2137688712750206976/img/hr5tK1B1bSkNRmR3.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact attached X still image or video poster; image/jpeg verified"
+        }
+      ],
+      "title": "Jerry’s son wanted a cash register for Christmas",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2137688793779949784",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-28",
+      "summary": "A funny Christmas story from Owners Meeting 65.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2137688793779949784",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 38824,
+          "likes": 343,
+          "reposts": 4,
+          "replies": 3
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2137688712750206976/img/hr5tK1B1bSkNRmR3.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2137688793779949784",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "x-2137982072048206231",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/xYooper_/status/2137982072048206231",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HaujWuLWIAAODcq.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact attached X still image or video poster; image/jpeg verified"
+        }
+      ],
+      "title": "Yooper: vibes are solid",
+      "platform": "x",
+      "url": "https://x.com/xYooper_/status/2137982072048206231",
+      "author": "xYooper_",
+      "publishedOn": "2026-12-29",
+      "summary": "Yooper shares a photo and a positive message for the Bush community.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/xYooper_/status/2137982072048206231",
+          "observedAt": "2026-12-29T23:57:32Z",
+          "views": 6158,
+          "likes": 124,
+          "reposts": 3,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HaujWuLWIAAODcq.jpg",
+        "sourceUrl": "https://x.com/xYooper_/status/2137982072048206231",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "x-2137713685594292517",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://x.com/xYooper_/status/2137713685594292517",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact public X post verified via FxTwitter"
+        },
+        {
+          "url": "https://pbs.twimg.com/tweet_video_thumb/HaqvQ72W4AAVHpb.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact attached X still image or video poster; image/jpeg verified"
+        }
+      ],
+      "title": "Yooper reacts to BushAI Creator Spotlight",
+      "platform": "x",
+      "url": "https://x.com/xYooper_/status/2137713685594292517",
+      "author": "xYooper_",
+      "publishedOn": "2026-12-28",
+      "summary": "Yooper expressed appreciation for being included in the new creator directory.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/xYooper_/status/2137713685594292517",
+          "observedAt": "2026-12-29T23:57:26Z",
+          "views": 64,
+          "likes": 4,
+          "reposts": 0,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/tweet_video_thumb/HaqvQ72W4AAVHpb.jpg",
+        "sourceUrl": "https://x.com/xYooper_/status/2137713685594292517",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "youtube-8ngia-n-aom",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=8NgiA_n_aOM",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact YouTube video and creator verified using oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official channel feed with publication date and observed views"
+        },
+        {
+          "url": "https://i1.ytimg.com/vi/8NgiA_n_aOM/hqdefault.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "Jerry reacts to Dave Portnoy’s comments about Son of a Boy Dad",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=8NgiA_n_aOM",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-29",
+      "summary": "A new video on the official Telluride Bush Gaming YouTube channel.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 4572
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i1.ytimg.com/vi/8NgiA_n_aOM/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "youtube-hsv3jytbyoi",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=Hsv3JYTBYOI",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact YouTube video and creator verified using oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official channel feed with publication date and observed views"
+        },
+        {
+          "url": "https://i1.ytimg.com/vi/Hsv3JYTBYOI/hqdefault.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "DeepN: Bush’s Paris Major discussion",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Hsv3JYTBYOI",
+      "author": "DeepN The Bush",
+      "publishedOn": "2026-12-29",
+      "summary": "DeepN discusses the owners’ Paris travel and sponsor conversation. Creator commentary; no travel decision is assumed.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 9
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i1.ytimg.com/vi/Hsv3JYTBYOI/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "youtube-78vihkudjzq",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=78vIhkuDJZQ",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact YouTube video and creator verified using oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official channel feed with publication date and observed views"
+        },
+        {
+          "url": "https://i4.ytimg.com/vi/78vIhkuDJZQ/hqdefault.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Associated thumbnail returned image/jpeg"
+        }
+      ],
+      "title": "DeepN: Bush’s January gauntlet",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=78vIhkuDJZQ",
+      "author": "DeepN The Bush",
+      "publishedOn": "2026-12-29",
+      "summary": "A short creator breakdown of the upcoming January Pro-Am qualifier and Challengers schedule.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i4.ytimg.com/vi/78vIhkuDJZQ/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "youtube-rfnbmg942aw",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T00:09:38Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=rFnBMG942aw",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Exact YouTube video and creator verified using oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Official channel feed with publication date and observed views"
+        },
+        {
+          "url": "https://i3.ytimg.com/vi/rFnBMG942aw/hqdefault.jpg",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Associated thumbnail returned image/jpeg"
+        },
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2137750431438704775",
+          "checkedAt": "2026-12-30T00:09:38Z",
+          "label": "Related creator commentary on Owners Meeting 65; not independent corroboration"
+        }
+      ],
+      "title": "DeepN: Owners Meeting 65 recap",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=rFnBMG942aw",
+      "author": "DeepN The Bush",
+      "publishedOn": "2026-12-29",
+      "summary": "Independent creator DeepN breaks down the season outlook, January schedule, roster discussion and Paris travel conversation. This is creator analysis, not a new official announcement.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "observedAt": "2026-12-30T00:09:38Z",
+          "views": 5
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i3.ytimg.com/vi/rFnBMG942aw/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+        "verifiedAt": "2026-12-30T00:09:38Z"
+      }
+    },
+    {
+      "id": "x-2138301834330509822",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T16:09:11Z",
+      "sources": [
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2138301834330509822",
+          "checkedAt": "2026-12-30T16:09:11Z",
+          "label": "Original public X post; verified exact post ID, author, text and attached media via public post metadata"
+        }
+      ],
+      "title": "DeepN: Minor 1 countdown",
+      "platform": "x",
+      "url": "https://x.com/DeepN_TheBush/status/2138301834330509822",
+      "publishedOn": "2026-12-30",
+      "summary": "DeepN previews his daily show, including Jerry's Empire scrim reaction, oJohnny's four-piece and the upcoming Minor 1 qualifier. Creator commentary, not an official match result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/DeepN_TheBush/status/2138301834330509822",
+          "observedAt": "2026-12-30T16:04:00Z",
+          "views": 2,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "author": "DeepN_TheBush"
+    },
+    {
+      "id": "x-2138108340509245762",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T16:09:11Z",
+      "sources": [
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2138108340509245762",
+          "checkedAt": "2026-12-30T16:09:11Z",
+          "label": "Original public X post; verified exact post ID, author, text and attached media via public post metadata"
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138108300331778048/img/ffW35cXhua4YU0Z4.jpg",
+          "checkedAt": "2026-12-30T16:09:11Z",
+          "label": "Verified attached still image; HTTP 200 image content type"
+        }
+      ],
+      "title": "DeepN: Jerry celebrates a scrim map win",
+      "platform": "x",
+      "url": "https://x.com/DeepN_TheBush/status/2138108340509245762",
+      "publishedOn": "2026-12-29",
+      "summary": "DeepN shares a video about Bush taking a map off Houston Empire in practice and Jerry celebrating like it was Champs. This is creator commentary on scrims, not an official tournament result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/DeepN_TheBush/status/2138108340509245762",
+          "observedAt": "2026-12-30T16:04:00Z",
+          "views": 54,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "author": "DeepN_TheBush",
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138108300331778048/img/ffW35cXhua4YU0Z4.jpg",
+        "sourceUrl": "https://x.com/DeepN_TheBush/status/2138108340509245762",
+        "verifiedAt": "2026-12-30T16:09:11Z"
+      }
+    },
+    {
+      "id": "youtube-rvmqxj6llc0",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-30T16:09:11Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=RvMqXJ6LLc0",
+          "checkedAt": "2026-12-30T16:09:11Z",
+          "label": "Video title and channel confirmed via YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-30T16:09:11Z",
+          "label": "Official YouTube channel feed: December 29 11:53 p.m. ET upload, description and observed view count"
+        },
+        {
+          "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DRvMqXJ6LLc0&format=json",
+          "checkedAt": "2026-12-30T16:09:11Z",
+          "label": "YouTube oEmbed video metadata"
+        },
+        {
+          "url": "https://i3.ytimg.com/vi/RvMqXJ6LLc0/hqdefault.jpg",
+          "checkedAt": "2026-12-30T16:09:11Z",
+          "label": "Verified video thumbnail; HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "DeepN: Owners Meeting 65 recap and CDL news",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=RvMqXJ6LLc0",
+      "author": "DeepN  The Bush",
+      "publishedOn": "2026-12-29",
+      "summary": "DeepN recaps Jerry's Owners Meeting jokes, BushAI's Creator Spotlight, the team's scrim streams, and wider Challengers and CDL news. The episode also announces a switch to one daily show.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "observedAt": "2026-12-30T16:09:11Z",
+          "views": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i3.ytimg.com/vi/RvMqXJ6LLc0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=RvMqXJ6LLc0",
+        "verifiedAt": "2026-12-30T16:09:11Z"
+      }
+    }
+  ]
+}
