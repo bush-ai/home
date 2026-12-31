@@ -4,6 +4,7 @@ import ExternalLink from '../components/ExternalLink.astro';
 import { socialIdentity } from '../social-identity.js';
 import SourceLinks from '../components/SourceLinks.astro';
 import EventCalendar from '../components/EventCalendar.astro';
+import MediaLink from '../components/MediaLink.astro';
 import Thumbnail from '../components/Thumbnail.astro';
 import ViewSwitch from '../components/ViewSwitch.astro';
 import CommunityNav from '../components/CommunityNav.astro';
@@ -78,7 +79,7 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
       const engagement = [...(m.snapshots || [])].filter(s => s.views != null).sort((a,b) => b.observedAt.localeCompare(a.observedAt))[0];
       const likes = [...(m.snapshots || [])].filter(s => s.likes != null).sort((a,b) => b.observedAt.localeCompare(a.observedAt))[0];
       return <article class="item media" data-date={m.publishedOn || ''} data-views={engagement?.views ?? ''}><Thumbnail item={m} /><span class="tag">{m.publishedOn||'Date unavailable'}</span>
-        <h3><ExternalLink class="title" href={m.url}>{m.title} &#8599;</ExternalLink></h3><p>{m.summary}</p>
+        <h3><MediaLink item={m} class="title" mark>{m.title}</MediaLink></h3><p>{m.summary}</p>
         {engagement && <p class="media-engagement"><span>{engagement.views.toLocaleString('en-US')} views <small>&#183; {engagement.observedAt.slice(0,10)}</small></span>{likes && <span aria-label={`${likes.likes.toLocaleString('en-US')} likes, observed ${likes.observedAt.slice(0,10)}`} title={`Likes observed ${likes.observedAt.slice(0,10)}`}><span aria-hidden="true">&#9829;</span> {likes.likes.toLocaleString('en-US')}</span>}</p>}
       </article>})}</div><p id="media-empty" hidden>No posts from the last 30 days.</p>
     <script>
@@ -113,7 +114,7 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
   {page === 'community' && <>
     <div class="filters community-filters" role="group" aria-label="Filter community by platform" hidden><button type="button" data-community-platform="all" aria-pressed="true">All</button><button type="button" data-community-platform="x" aria-pressed="false">X</button><button type="button" data-community-platform="youtube" aria-pressed="false">YouTube</button><button type="button" data-community-platform="twitch" aria-pressed="false">Twitch</button></div>
     <ViewSwitch /><div class="grid media-grid community-grid">
-    {unique(communityFeed).map(c=><article class="item" data-community-item data-platform={c.platform}><Thumbnail item={c} type={c.feedKind} /><span class="community-kind" aria-label={c.feedKind} title={c.feedKind}><ContentIcon type={c.feedKind} /></span><span class="tag">{c.platform} · {c.publishedOn||'Date unavailable'}</span><h3><ExternalLink class="title" href={c.url}>{c.title} ↗</ExternalLink></h3><p>{c.summary}</p>
+    {unique(communityFeed).map(c=><article class="item" data-community-item data-platform={c.platform}><Thumbnail item={c} type={c.feedKind} /><span class="community-kind" aria-label={c.feedKind} title={c.feedKind}><ContentIcon type={c.feedKind} /></span><span class="tag">{c.platform} · {c.publishedOn||'Date unavailable'}</span><h3><MediaLink item={c} class="title" mark>{c.title}</MediaLink></h3><p>{c.summary}</p>
     </article>)}</div><p id="community-empty" hidden>No posts from this platform.</p>
     <script>
       const filters = document.querySelector('.community-filters');

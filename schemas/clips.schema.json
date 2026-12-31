@@ -89,6 +89,14 @@
               }
             ]
           },
+          "hasVideo": {
+            "type": "boolean"
+          },
+          "aspectRatio": {
+            "enum": [
+              "9:16"
+            ]
+          },
           "playerIds": {
             "type": "array",
             "items": {

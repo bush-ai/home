@@ -39,6 +39,12 @@ if (panel && widget && openButton) {
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
       }
+      if (item.media) {
+        link.dataset.media = item.title;
+        if (item.media.ratio) link.dataset.mediaRatio = item.media.ratio;
+        if (item.media.video) link.dataset.mediaVideo = '';
+        link.setAttribute('aria-haspopup', 'dialog');
+      }
       type.className = 'search-result-type';
       type.textContent = item.type;
       title.textContent = item.title;

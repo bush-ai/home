@@ -40,6 +40,17 @@ node scripts/handoff-merge.mjs ../handoff-inbox/YYYY-MM-DD-batch
 
 Review its counts and conflicts. Once the dry run passes and the upstream base is integrated, add `--apply` to merge the reviewed records into the live data. Run `npm run build`, record the result and any gaps in the review log, and leave the changes for human review before pushing. The command ignores other files in the batch, including candidate archives. It does not fetch upstream or verify the manifest base, so check those separately.
 
+## Video details in handoffs
+
+Videos open in an on-page player, so each record must show whether it has one. See [the playback fields](../docs/DATA_SCHEMAS.md#files-and-fields).
+
+- Max: on X records outside BushAI media, add `"hasVideo": true` when the post itself has a video. Keep `kind` accurate for BushAI media (`video` or `story`). Record this from the same lookup; no extra searches.
+- Dot: add `"aspectRatio": "9:16"` to YouTube Shorts, and confirm `hasVideo` or a video thumbnail on X video posts. Run `node scripts/media-check.mjs` after merging.
+
+## YouTube and Twitch discovery
+
+Dot collects YouTube and Twitch. Before each refresh, follow [the discovery guide](topics/video-discovery.md) for sources, search steps, limits and check dates. Bush content comes first. Save videos that are not about Bush in `clips.json` only, because new `community-posts.json` records appear on the homepage automatically. The library has a soft limit of 500 videos, and only the [retention policy](../docs/VIDEO_RETENTION.md) may archive any. Max's X and Discord collection is unchanged.
+
 ## The Cord editorial approach
 
 Keep coverage constructive, light and focused on the Bush team and community. Favor interesting team discussion, memorable moments and good-natured jokes. Omit personal disputes, insults, callouts and negative commentary about fan creators or BushAI itself; do not give interpersonal drama additional attention. Legitimate match, roster or practice discussion can be included neutrally when it matters to fans. Never present speculation as confirmed news.

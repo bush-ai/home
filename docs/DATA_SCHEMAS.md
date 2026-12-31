@@ -9,7 +9,7 @@ Version 1 reflects Dot's confirmed source audit. The examples are illustrative.
 | Events | Public Challengers schedules and FACEIT tournament pages. Use explicit team entries or official announcements for confirmed Bush participation. |
 | Results and stats | OMiT for published match results and available Bush map stats. Existing GitHub player stats may corroborate or supplement a value when the player, match or map, metric definition, and scope agree. Prefer a stable, commit-pinned GitHub file link for evidence. Keep broader aggregates out of match and map rows. |
 | Players and rosters | Official Bush roster announcements establish membership and changes. OMiT and existing GitHub stats can corroborate identities and aliases. A match lineup alone cannot establish the current roster. |
-| Clips and community posts | Public Twitch clip listings, X posts, Reddit posts, and YouTube videos relevant to Bush or Call of Duty Challengers, with engagement recorded as dated snapshots. Eligible Reddit sources include r/CoDCompetitive and Bush-focused communities; eligible YouTube sources include official Bush and Call of Duty/Challengers channels, players, organizers, and relevant community creators. Verify the exact post or video and its relevance before adding it; these categories are not a claim that every source has been audited. X access is inconsistent. |
+| Clips and community posts | Public Twitch clip listings, X posts, Reddit posts, and YouTube videos relevant to Bush or Call of Duty Challengers, with engagement recorded as dated snapshots. Eligible Reddit sources include r/CoDCompetitive and Bush-focused communities; eligible YouTube sources include official Bush, Challengers and CDL channels, players, organizers, podcasts, and relevant competitive Call of Duty creators. The [video discovery guide](../ai-output/topics/video-discovery.md) lists the channels in use. Verify the exact post or video and its relevance before adding it; these categories are not a claim that every source has been audited. X access is inconsistent. |
 | BushAI media | Verified posts from @BushIntel1A. Keep original post URLs and use the community feed for other accounts. |
 | Facts and projects | Verify historical claims against original evidence. Use verified deployed HTML application URLs for project records; keep GitHub repository links only in sources. Do not publish a repository link as a project destination. |
 
@@ -50,6 +50,19 @@ Snapshot = {sourceUrl: URL, observedAt: Timestamp, views?: Count, likes?: Count,
 | `fun-facts.json` | `title:String, text:String, kind:"fact"\|"anniversary"\|"record", occurredOn:Date\|null, recordScope?:String` |
 | `projects.json` | `title:String, kind:"stats"\|"game"\|"directory", url:URL, summary?:String, description?:String` |
 | `player-matches.json` | Player match history across teams, with match and event IDs, player, team, opponent, score, outcome, maps, stat rows and sources. See `schemas/player-matches.schema.json` for the full contract. |
+
+Clips and community posts may also contain two optional playback fields, `hasVideo?:Boolean` and `aspectRatio?:"9:16"`. The site uses them in its on-page player, which opens YouTube and Twitch videos and all X posts.
+
+- `hasVideo` applies to X posts, whose URLs do not show whether a video is attached. Set it to `true` when the post itself has a video, and `false` when it does not but other fields suggest one. Ignore photos, GIFs, link cards and videos that appear only in a quoted post. It is not needed when the record has a video thumbnail (`pbs.twimg.com/amplify_video_thumb/` or `ext_tw_video_thumb/`). BushAI media uses `kind:"video"` instead. When the media type was not observed, omit the field and the post is shown without a play button.
+- `aspectRatio` is `"9:16"` for YouTube Shorts and omitted otherwise. Canonical `watch?v=` URLs hide this, so check `https://www.youtube.com/shorts/VIDEO_ID`: a Short stays at that address, and a standard video redirects to `/watch`. Without the field, a Short still plays with bars at the sides.
+
+### Wider competitive videos
+
+YouTube and Twitch videos that are not about Bush go in `clips.json`, never `community-posts.json`, because the homepage shows the newest community posts automatically. Use an empty `playerIds` array and a `note` such as `Video library: podcast. Scope: cdl. Channel: Breaking Point.` with one category (`match`, `highlights`, `coverage`, `commentary` or `podcast`) and one scope (`challengers` or `cdl`). Keep older videos even when the original becomes unavailable. Only the [retention policy](VIDEO_RETENTION.md) may move a YouTube or Twitch video out of the active files, and it keeps the full record in an archive.
+
+### Playback and thumbnails
+
+YouTube videos and Twitch clips need no other playback metadata. Run `node scripts/media-check.mjs` to check URL detection and see how many records are playable.
 
 Clips, community posts and BushAI media may also contain `thumbnail?:Thumbnail`. Store a verified public still image or video poster that is matched to the exact post or clip identity, not an avatar, generic placeholder or guessed URL.
 

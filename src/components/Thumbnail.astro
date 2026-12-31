@@ -1,9 +1,13 @@
 ---
-import ExternalLink from './ExternalLink.astro';
+import MediaLink from './MediaLink.astro';
+import PlayBadge from './PlayBadge.astro';
+import { isVideo, platformNames, resolveMedia } from '../media/resolve.js';
 const { item, type } = Astro.props;
 const category = type || (item.kind === 'video' ? 'video' : item.kind === 'story' ? 'story' : item.platform === 'twitch' ? 'clip' : 'post');
-const platform = { twitch: 'Twitch', x: 'X', youtube: 'YouTube', reddit: 'Reddit' }[item.platform] || item.platform;
+const platform = platformNames[item.platform] || (item.platform === 'reddit' ? 'Reddit' : item.platform);
+const playable = isVideo(resolveMedia(item));
 ---
-{item.thumbnail && <ExternalLink class={`thumbnail-link thumbnail-${category}`} href={item.url} aria-label={`View ${item.title} on ${platform}`}>
+{item.thumbnail && <MediaLink item={item} class={`thumbnail-link thumbnail-${category}`} aria-label={playable ? `Play ${item.title}` : `View ${item.title} on ${platform}`}>
   <img src={item.thumbnail.url} alt={item.thumbnail.alt || ''} loading="lazy" onerror="this.parentElement.remove()" />
-</ExternalLink>}
+  {playable && <PlayBadge />}
+</MediaLink>}

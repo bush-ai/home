@@ -93,6 +93,14 @@
               }
             ]
           },
+          "hasVideo": {
+            "type": "boolean"
+          },
+          "aspectRatio": {
+            "enum": [
+              "9:16"
+            ]
+          },
           "summary": {
             "type": "string",
             "minLength": 1,

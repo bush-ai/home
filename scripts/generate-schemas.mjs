@@ -11,13 +11,14 @@ const map=object({id,number:{type:'integer',minimum:1},name:nullable(text),mode:
 const playerStat=object({playerId:id,mapId:nullable(id),metrics,status:choice('confirmed','incomplete'),sourceUrl:url,verifiedAt:timestamp,note:text},['playerId','mapId','metrics','status','sourceUrl','verifiedAt']);
 const common={id,status:choice('confirmed','incomplete'),verifiedAt:timestamp,sources:array(source,{minItems:1}),note:text};
 const eventDetails={location:text,onlineStatus:choice('online','in-person','hybrid'),bracketUrl:url,broadcastUrl:url};
+const playback={hasVideo:{type:'boolean'},aspectRatio:choice('9:16')};
 const definitions={
  'events':[{title:text,region:text,startDate:nullable(date),endDate:nullable(date),startsAt:nullable(timestamp),timeZone:nullable(text),state:choice('scheduled','postponed','cancelled','completed'),bushParticipation:choice('confirmed','unconfirmed','not-entered'),...eventDetails},['title','startDate','endDate','startsAt','timeZone','state','bushParticipation']],
  'results':[{eventId:id,rosterId:id,opponent:nullable(text),playedOn:nullable(date),outcome:choice('win','loss','draw','forfeit-win','forfeit-loss','unknown'),score:nullable(score),maps:array(map),playerStats:array(playerStat),...eventDetails},['eventId','opponent','playedOn','outcome','score','maps','playerStats']],
  'players':[{handle:text,aliases:array(text,{uniqueItems:true}),bio:text,links:array(object({label:text,url}))},['handle','aliases','links']],
  'rosters':[{teamName:text,season:text,state:choice('current','former','unknown'),startedOn:nullable(date),endedOn:nullable(date),members:array(object({playerId:id,role:choice('player','substitute','coach')}))},['teamName','season','state','startedOn','endedOn','members']],
- 'clips':[{title:text,platform:choice('twitch','x','youtube','reddit'),url,publishedOn:nullable(date),playerIds:array(id,{uniqueItems:true}),snapshots:array(snapshot)},['title','platform','url','publishedOn','playerIds','snapshots']],
- 'community-posts':[{title:text,platform:choice('x','youtube','reddit'),url,author:text,publishedOn:nullable(date),summary:text,snapshots:array(snapshot)},['title','platform','url','author','publishedOn','snapshots']],
+ 'clips':[{title:text,platform:choice('twitch','x','youtube','reddit'),url,publishedOn:nullable(date),...playback,playerIds:array(id,{uniqueItems:true}),snapshots:array(snapshot)},['title','platform','url','publishedOn','playerIds','snapshots']],
+ 'community-posts':[{title:text,platform:choice('x','youtube','reddit'),url,author:text,publishedOn:nullable(date),...playback,summary:text,snapshots:array(snapshot)},['title','platform','url','author','publishedOn','snapshots']],
  'bushai-media':[{title:text,kind:choice('video','story'),platform:choice('x'),url,publishedOn:nullable(date),summary:text,snapshots:array(snapshot)},['title','kind','platform','url','publishedOn','snapshots']],
  'fun-facts':[{title:text,text,kind:choice('fact','anniversary','record'),occurredOn:nullable(date),recordScope:text},['title','text','kind','occurredOn']],
  'projects':[{title:text,kind:choice('stats','game','directory'),url,summary:text,description:text},['title','kind','url']]

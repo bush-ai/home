@@ -35,6 +35,8 @@ try {
       if (!existing) { current.records.push(incoming); added++; continue; }
       for (const [key, value] of Object.entries(incoming)) {
         if (['sources', 'snapshots', 'verifiedAt'].includes(key)) continue;
+        // Playback details may be observed after a record was first added.
+        if (['hasVideo', 'aspectRatio'].includes(key) && existing[key] === undefined) { existing[key] = value; continue; }
         if (JSON.stringify(existing[key]) !== JSON.stringify(value)) throw new Error(`${name} ${incoming.id}: conflicting ${key}; review manually`);
       }
       for (const source of incoming.sources) {
@@ -58,6 +60,8 @@ try {
     merged.set(name, contents);
     console.log(`${name}: ${added} added, ${updated} matched, ${excluded} skipped`);
   }
+  // The validator also confirms that creator profile images exist.
+  fs.cpSync(path.join(root, 'public', 'creators'), path.join(temp, 'public', 'creators'), { recursive: true });
   // Run the normal validator with a temporary data directory and the project's schemas and dependencies.
   fs.cpSync(path.join(root, 'schemas'), path.join(temp, 'schemas'), { recursive: true });
   fs.cpSync(path.join(root, 'src', 'social-identity.js'), path.join(temp, 'social-identity.js'));

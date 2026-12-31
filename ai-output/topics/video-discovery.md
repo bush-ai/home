@@ -1,0 +1,98 @@
+# YouTube and Twitch video discovery
+
+- **Status:** In Progress
+- **Created:** 2026-12-31
+- **Last updated:** 2026-12-31
+
+## Objective
+
+Build a larger library of competitive Call of Duty videos over time, for possible use in a future BushAI TV feature. BushAI TV is not approved for implementation.
+
+## Current summary
+
+Dot owns YouTube and Twitch discovery, as before. Max collects X and Discord only and takes no part in this. Follow the steps below on each normal data refresh.
+
+### What to collect
+
+1. **Bush first.** Finish the Bush sources before anything else: matches, streams, players, owners, staff and the creators who cover them.
+2. **Then the wider scene.** Challengers and CDL matches, highlights, tournament coverage, commentary, podcasts and established competitive Call of Duty creators.
+
+Skip general Call of Duty, Warzone and pub gameplay, other games, giveaways, reaction reposts, re-uploads of someone else's video, and clips with no clear competitive subject. When a full video and a Short show the same moment, keep the more useful one.
+
+### Where to save it
+
+The homepage's "Latest from the Bush" shows the three newest records in `community-posts.json`, whatever they are about. The file therefore decides whether a video can reach the homepage.
+
+| Video | File |
+| --- | --- |
+| About Bush: the team, its players, owners, staff or matches | `community-posts.json`, or `clips.json` for clips and match videos, as today |
+| Anything else, including non-Bush videos by Bush creators | `clips.json` only |
+
+- Never put a non-Bush video in `community-posts.json`, and do not suggest one for the homepage carousel unless the owner asks.
+- `clips.json` records do appear on the Community page and in search. Add **no more than 10 non-Bush videos per refresh** so they do not bury Bush content.
+- Give each non-Bush record a `note` in this form, so the library can be sorted and scored later: `Video library: match. Scope: challengers. Channel: Call of Duty Challengers.` Use one category (`match`, `highlights`, `coverage`, `commentary` or `podcast`) and one scope (`challengers` or `cdl`). Bush videos need no scope.
+- Leave existing records in the files they are in.
+
+### How to collect
+
+1. Read the source table below. Look only at uploads newer than each source's **Checked through** date.
+2. For YouTube, start with the channel feed, `https://www.youtube.com/feeds/videos.xml?channel_id=CHANNEL_ID`. It lists only the 15 latest uploads, so open the channel's Videos, Shorts and Live tabs if the oldest feed entry is newer than the last check, or if the feed fails.
+3. For Twitch, check each channel's clips through its clip page and `https://clipradar.tv/CHANNEL/week?sort=newest`. Save the clip only after its own Twitch link and thumbnail are confirmed. Twitch VODs cannot be stored yet because validation accepts clips only. Use the YouTube upload of a broadcast when there is one.
+4. Run up to three YouTube searches per refresh for channels not in the table, rotating through: `Telluride Bush Gaming`, `Bush Challengers MW4`, `CoD Challengers` with the current event name, `Challengers Cup` with a team name, and `CDL` with the current event name. Limit results to the period since the last refresh.
+5. Search all three feed files, and `data/archive/videos.json` once it exists, for the video or clip ID before adding it. Skip anything already archived or blocked. Compare IDs, not titles. Twitch clip names are case-sensitive in links.
+6. Open the exact video. Confirm its title, channel, date and subject, and that YouTube's oEmbed address returns 200. A 401 or 403 there means it cannot play on the site, so skip it unless it is important Bush content.
+7. Fill in the record using the [data contract](../../docs/DATA_SCHEMAS.md), including `aspectRatio: "9:16"` for Shorts. Record views only when they are visible in the same lookup. Do not revisit older videos just to refresh counts. If the video is clearly `major` or `notable`, add its ID to `importanceById` in the [retention settings](../../docs/VIDEO_RETENTION.md#importance).
+8. Run `npm run build` and `node scripts/media-check.mjs`. Add its YouTube and Twitch counts together for the library size, and put that number in the review log. Update the source table and list what was added, skipped and blocked in the review log.
+
+**Older videos:** once new uploads are done, one source per refresh may be extended further back, within the same 10-video limit. Start with the current MW4 season, then the 2026 Challengers Finals. Do not scan whole channels in one pass.
+
+**Library size:** the soft limit is 500 YouTube and Twitch videos combined. Below 400, there is nothing to do and no need to open the retention policy. From 400, follow the [cleanup steps](../../docs/VIDEO_RETENTION.md#cleanup-steps). Keep collecting as normal either way.
+
+**Keep history:** never delete a video or drop one because of its age. The only way a video leaves the active library is the retention policy, which moves it to an archive. If a video is removed, private or blocked, keep the record and its earlier evidence, and mention it in the review log. Remove a video only when the owner asks. Do not re-import anything the owner has removed.
+
+**When a source fails:** try it once more at most, leave its date unchanged, and report it. Do not use paid services or API keys, and do not download videos.
+
+### Sources
+
+Use the channel ID, not the name. Several similarly named channels belong to other people. "Not set" means there is no recorded check, so begin with the latest uploads.
+
+| Priority | YouTube channel | Channel ID | Covers | Checked through |
+| --- | --- | --- | --- | --- |
+| Bush | Telluride Bush Gaming | `UCN7z0S0GJCcfdJlLCXPedsQ` | Official team | 2026-12-31 |
+| Bush | DeepN The Bush | `UCyZteYrIgUjM3q187O8-mZw` | Daily show, some wider CDL news | 2026-12-31 |
+| Bush | BushClipper | `UCbZ9z85BKPLm8JW9aPsM4MA` | Clips | 2026-12-31 |
+| Bush | Yooper | `UCtQcqxaLOUiBF6rhx2lP-Sw` | Team coverage; also posts other games | 2026-12-31 |
+| Bush | Graff | `UC_8jTALflF0fCsSEW_Ka00g` | Challengers casts | 2026-12-31 |
+| Wider | Call of Duty Challengers | `UC7wgPEGIa0chVyyz5Twuy1g` | Official matches; last upload July 2026 when added | Not set |
+| Wider | Call of Duty League | `UCbLIqv9Puhyp9_ZjVtfOy7w` | Official matches and highlights | Not set |
+| Wider | Breaking Point | `UCi-nd4Y4U8DbxbO9SJTYG2A` | Dope Check podcast, commentary | Not set |
+| Wider | ZooMaa | `UCLF-hR7gDrpUnEm3NdKAb6g` | The Flank podcast | Not set |
+| Wider | Ego Chall Podcast | `UCydcaBgvv0YEBD8JVM1S1Sg` | Podcast | Not set |
+| Wider | OpTic Methodz | `UCQJaDHNzEw4_DewBVDFyUsQ` | CDL watch parties and commentary; also other content | Not set |
+| Wider | OpTic Texas | `UChqj4Jg3avpM_MgG4jCCNOg` | Team content; competitive videos only | Not set |
+
+| Priority | Twitch channel | Checked through |
+| --- | --- | --- |
+| Bush | `jerseyjerry`, `connormook` | 2026-12-31, partly inaccessible |
+| Bush | `ojohnnyg`, `cwadz`, `capsidal`, `wrecksds` | 2026-12-31, partly inaccessible |
+| Bush creators | `xyooper_`, `caster_graff`, `bushsecret`, `spicyxnuggets` | Not set |
+
+The YouTube channels named "Connor Mook", "Ego Chall" and "CallofDutyLeague" are not the people or league their names suggest. Do not use them.
+
+Dot may add a source after confirming the channel ID, that it is active, and that it regularly covers competitive Call of Duty. Adding a source here does not add anyone to the Creator Spotlight, which still needs the owner's approval.
+
+## Open questions or tasks
+
+- Dot: confirm the exact Dec. 31 Twitch coverage, since the last review log did not name the channels it reached.
+- Dot: when the library reaches 400 videos, tell the owner the retention script is needed. It held 62 on Dec. 31.
+- Later, if BushAI TV is approved: decide on a proper category field, Twitch VOD support, and whether wider videos should have their own section instead of appearing on the Community page.
+
+## Discussion log
+
+### 2026-12-31 13:05 ET | Claude Code | Decision
+
+The owner asked for more thorough YouTube and Twitch discovery, widened to relevant competitive Call of Duty, with Bush first and no automatic homepage promotion. Agent responsibilities and the X and Discord workflows are unchanged. Each YouTube channel ID was checked against its live channel page or feed on Dec. 31. Checked-through dates for Bush sources come from the Dec. 31 12:04 a.m. ET review log. The 10-video limit and the file rule are Claude Code's recommendations, for the owner to adjust.
+
+### 2026-12-31 13:10 ET | Claude Code | Decision
+
+The owner set a soft limit of 500 active YouTube and Twitch videos, scored by Bush relevance (35%), popularity (30%), historical importance (20%) and recency (15%). The lowest-scoring eligible videos are archived only when the library is over the limit. See the [retention policy](../../docs/VIDEO_RETENTION.md). Documentation only: nothing was archived, and no script or archive file was created. The half-life, relevance tiers, peer groups and 400-video notice are Claude Code's starting values, for the owner to adjust.

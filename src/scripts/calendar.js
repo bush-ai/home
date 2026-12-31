@@ -1,3 +1,4 @@
+import { parseMediaUrl } from '../media/resolve.js';
 import { Calendar } from '@fullcalendar/core';
 import dayGridPlugin from '@fullcalendar/daygrid';
 import listPlugin from '@fullcalendar/list';
@@ -60,6 +61,8 @@ if (calendarElement && dataElement) {
       anchor.target = '_blank';
       anchor.rel = 'noopener noreferrer';
       anchor.textContent = sourceLabel(url, label) + ' ↗';
+      // Video links open in the shared player.
+      if (['youtube', 'twitch'].includes(parseMediaUrl(url)?.provider)) anchor.dataset.media = label;
       const paragraph = document.createElement('p');
       paragraph.append(anchor);
       details.append(paragraph);

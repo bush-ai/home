@@ -2,6 +2,7 @@
 import CommunityNav from '../../components/CommunityNav.astro';
 import CreatorAvatar from '../../components/CreatorAvatar.astro';
 import ExternalLink from '../../components/ExternalLink.astro';
+import MediaLink from '../../components/MediaLink.astro';
 import Layout from '../../layouts/Layout.astro';
 import { creatorDirectory, data, recent } from '../../data.js';
 import { socialIdentity } from '../../social-identity.js';
@@ -40,7 +41,7 @@ const recentContent = (creator) => {
           </ul>
           {posts.length > 0 && <div class="creator-recent">
             <h4>Recent content</h4>
-            <ul>{posts.map(post => <li><ExternalLink href={post.url}>{post.title} <span aria-hidden="true">&nearr;</span></ExternalLink></li>)}</ul>
+            <ul>{posts.map(post => <li><MediaLink item={post} mark>{post.title}</MediaLink></li>)}</ul>
           </div>}
         </article>;
       })}

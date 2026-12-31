@@ -435,3 +435,63 @@ main :is(.filters,.stats-filters) button[aria-pressed=true] {
   .profile-intro { gap:20px; padding-bottom:24px; }
   .project-detail { margin:24px 0; }
 }
+
+/* Video player */
+.play-badge { position:absolute; left:12px; bottom:12px; display:grid; place-items:center; width:38px; height:38px; border-radius:50%; background:rgba(8,9,12,.78); box-shadow:0 0 0 1px rgba(244,236,220,.22); color:#f4ecdc; }
+.play-badge svg { width:14px; height:14px; margin-left:2px; }
+a:hover > .play-badge { background:var(--pink); color:var(--bg); }
+.hub-update .play-badge, html[data-view="list"] main:not(.fixed-card-view) .grid .play-badge { left:6px; bottom:6px; width:28px; height:28px; }
+.hub-update .play-badge svg, html[data-view="list"] main:not(.fixed-card-view) .grid .play-badge svg { width:10px; height:10px; }
+.play-mark { width:.62em; height:.62em; }
+.featured-play { position:absolute; inset:0; }
+.featured-play:focus-visible { outline-offset:-4px; }
+.featured-play .play-badge { left:20px; bottom:20px; width:56px; height:56px; }
+.featured-play .play-badge svg { width:20px; height:20px; margin-left:3px; }
+
+/* The script pads the page instead, so the backdrop also covers the scrollbar's space. */
+html.player-open { overflow:hidden; scrollbar-gutter:auto !important; }
+.player {
+  --chrome:104px;
+  width:min(1120px, calc(100vw - 32px), calc((100dvh - var(--chrome)) * var(--ratio)));
+  max-width:none;
+  max-height:none;
+  margin:auto;
+  padding:0;
+  border:0;
+  overflow:visible;
+  background:transparent;
+  color:#f4ecdc;
+  opacity:0;
+  transform:translateY(8px);
+  transition:opacity .18s ease-out, transform .18s ease-out, overlay .18s allow-discrete, display .18s allow-discrete;
+}
+.player::backdrop { background:rgba(8,9,12,.84); opacity:0; transition:opacity .18s ease-out, overlay .18s allow-discrete, display .18s allow-discrete; }
+.player[open] { opacity:1; transform:none; }
+.player[open]::backdrop { opacity:1; }
+@starting-style {
+  .player[open] { opacity:0; transform:translateY(8px); }
+  .player[open]::backdrop { opacity:0; }
+}
+.player-bar { display:flex; align-items:center; justify-content:space-between; min-height:44px; }
+.player-source { padding:10px 0; color:#c9c4ba; font-size:13px; }
+.player-source:hover { color:#f4ecdc; }
+.player-close { display:grid; place-items:center; width:44px; height:44px; margin-right:-10px; padding:11px; border:0; border-radius:50%; color:#f4ecdc; }
+.player-close:hover { color:#ff2d91; }
+.player :is(a,button):focus-visible { outline-color:#00d9e8; }
+.player-bar :focus-visible { outline-offset:-5px; }
+.player-stage { position:relative; aspect-ratio:var(--ratio); background:#000; }
+.player-stage iframe { display:block; border:0; }
+.player:not([data-provider=x]) .player-stage iframe { position:absolute; inset:0; width:100%; height:100%; }
+.player[data-provider=x] { width:min(550px, calc(100vw - 32px)); }
+.player[data-provider=x] .player-stage { aspect-ratio:auto; min-height:min(300px, 50dvh); max-height:calc(100dvh - var(--chrome)); overflow-y:auto; background:transparent; }
+.player[data-provider=x] .twitter-tweet { margin:0 auto !important; }
+.player[data-state=loading] .player-stage::before { content:""; position:absolute; inset:0; margin:auto; width:28px; height:28px; border:2px solid rgba(244,236,220,.25); border-top-color:#f4ecdc; border-radius:50%; }
+@media (prefers-reduced-motion:no-preference) {
+  .player[data-state=loading] .player-stage::before { animation:player-spin .8s linear infinite; }
+  @keyframes player-spin { to { rotate:1turn; } }
+}
+@media (prefers-reduced-motion:reduce) { .player::backdrop { transition:none; } }
+.player-message { display:none; }
+.player[data-state=error] .player-message { position:absolute; inset:44px 0 0; display:grid; place-content:center; justify-items:center; padding:24px; text-align:center; }
+.player[data-state=error] .player-stage { background:#101116; }
+.player-message .button { border-radius:32px; background:#ff2d91; color:#08090c; }

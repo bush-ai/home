@@ -1,13 +1,14 @@
 import { data, event } from '../data.js';
 import { socialIdentity } from '../social-identity.js';
 import { sitePath } from '../base.js';
+import { isVideo, resolveMedia } from '../media/resolve.js';
 
 export const prerender = true;
 
 export function GET() {
   const entries = [];
-  const add = (title, type, context, href, terms = '') => {
-    if (title && href) entries.push({ title, type, context: context || '', href, terms });
+  const add = (title, type, context, href, terms = '', media) => {
+    if (title && href) entries.push({ title, type, context: context || '', href, terms, media });
   };
 
   for (const person of data.players) {
@@ -52,7 +53,8 @@ export function GET() {
       if (seen.has(identity)) continue;
       seen.add(identity);
       const context = [item.publishedOn || 'Date unavailable', item.author ? `@${item.author.replace(/^@/, '')}` : item.platform, item.summary].filter(Boolean).join(' · ');
-      add(item.title, type, context, item.url, item.summary || '');
+      const media = resolveMedia(item);
+      add(item.title, type, context, item.url, item.summary || '', media ? { ratio: item.aspectRatio, video: isVideo(media) } : undefined);
     }
   }
 

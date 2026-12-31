@@ -1,6 +1,6 @@
 ---
 import { sitePath } from '../base.js';
-import ExternalLink from '../components/ExternalLink.astro';
+import MediaLink from '../components/MediaLink.astro';
 import EventCalendar from '../components/EventCalendar.astro';
 import Thumbnail from '../components/Thumbnail.astro';
 import Portrait from '../components/Portrait.astro';
@@ -43,7 +43,7 @@ const dateLabel = date => new Intl.DateTimeFormat('en-US', { month: 'short', day
   <div class="hub-editorial">
     <section class="section" aria-labelledby="updates-heading">
       <div class="home-section-heading"><h2 id="updates-heading">Latest from the Bush</h2><a href={sitePath('community/')}>Community</a></div>
-      {updates.map(item => <article class="hub-update"><Thumbnail item={item} /><div><small>{item.publishedOn || 'Date unavailable'}{item.author && ` · @${item.author.replace(/^@/, '')}`}</small><h3><ExternalLink href={item.url}>{item.title}</ExternalLink></h3>{item.summary && <p>{item.summary}</p>}</div></article>)}
+      {updates.map(item => <article class="hub-update"><Thumbnail item={item} /><div><small>{item.publishedOn || 'Date unavailable'}{item.author && ` · @${item.author.replace(/^@/, '')}`}</small><h3><MediaLink item={item}>{item.title}</MediaLink></h3>{item.summary && <p>{item.summary}</p>}</div></article>)}
     </section>
     <section class="section" aria-labelledby="lineup-heading">
       <div class="home-section-heading"><h2 id="lineup-heading">The roster</h2><a href={sitePath('roster/')}>Full roster</a></div>

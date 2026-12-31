@@ -4,6 +4,8 @@ Copy the [topic template](topics/TEMPLATE.md) to start a new discussion.
 
 | Topic | Status | Last updated |
 | --- | --- | --- |
+| [YouTube and Twitch video discovery](topics/video-discovery.md) | In Progress | 2026-12-31 |
+| [On-page media player](topics/media-player.md) | In Progress | 2026-12-31 |
 | [Canonical checkout and Dec. 29 handoff](topics/canonical-checkout.md) | Closed | 2026-12-29 |
 | [OMiT stats migration and Community feed](topics/omit-stats-community.md) | In Progress | 2026-12-28 |
 | [Community Creator Spotlight](topics/community-creator-spotlight.md) | In Progress | 2026-12-28 |

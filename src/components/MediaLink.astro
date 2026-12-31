@@ -1,0 +1,13 @@
+---
+import ExternalLink from './ExternalLink.astro';
+import { isVideo, resolveMedia } from '../media/resolve.js';
+
+// Links a content record. Videos and X posts open in the player; everything else stays a normal link.
+const { item, mark = false, ...attributes } = Astro.props;
+const media = resolveMedia(item);
+const video = isVideo(media);
+const open = media && { 'data-media': item.title, 'data-media-ratio': media.ratio, 'data-media-video': video ? '' : undefined, 'aria-haspopup': 'dialog' };
+---
+<ExternalLink href={item.url} {...attributes} {...open}><slot />{mark && (video
+  ? <>&#8288;&nbsp;<svg class="play-mark" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M2.5 1v10L11 6z"/></svg></>
+  : !media && <span aria-hidden="true">&nbsp;↗</span>)}</ExternalLink>
