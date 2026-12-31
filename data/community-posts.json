@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2138700254094540949",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:16Z",
+      "sources": [
+        {
+          "url": "https://x.com/cptkramer/status/2138700254094540949",
+          "checkedAt": "2026-12-31T18:45:16Z",
+          "label": "Exact public post by @cptkramer, published 2026-12-31 13:14 ET, metadata verified via FXTwitter."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha4wS-KWIAE_TCx.jpg?name=orig",
+          "checkedAt": "2026-12-31T18:45:16Z",
+          "label": "Exact attached photo returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Robstro makes snow angels",
+      "platform": "x",
+      "url": "https://x.com/cptkramer/status/2138700254094540949",
+      "author": "cptkramer",
+      "publishedOn": "2026-12-31",
+      "summary": "cptkramer shares a funny Bush scrim story: after Wrecks allegedly arrived late, Robstro had to make snow angels. The team is getting icy, apparently.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/cptkramer/status/2138700254094540949",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 263,
+          "likes": 4,
+          "reposts": 0,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha4wS-KWIAE_TCx.jpg?name=orig",
+        "sourceUrl": "https://x.com/cptkramer/status/2138700254094540949",
+        "verifiedAt": "2026-12-31T18:45:16Z"
+      }
+    },
+    {
       "id": "youtube-v1jgijxuwbk",
       "status": "confirmed",
       "verifiedAt": "2026-12-31T05:09:00Z",
@@ -253,7 +291,7 @@
       "url": "https://x.com/CDCIntel/status/2138360420519879154",
       "author": "CDCIntel",
       "publishedOn": "2026-12-30",
-      "summary": "CDC Intel reported official streams for the qualifier. Broadcast details were still unclear at the time of this post.",
+      "summary": "CDC Intel reported official streams for the qualifier. The league has since confirmed broadcasts on Twitch and YouTube.",
       "snapshots": [],
       "thumbnail": {
         "url": "https://pbs.twimg.com/media/Haz7d8_WcAAy3DH.jpg",

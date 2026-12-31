@@ -26,7 +26,12 @@ This block is the only place these values are set. The owner can change any of t
     "newestCommunity": 3,
     "ids": []
   },
-  "importanceById": {}
+  "importanceById": {
+    "youtube-igbc788bmvi": "major",
+    "youtube-xuhdf4zxuxy": "major",
+    "youtube-v0-mh18srym": "major",
+    "youtube-dn56mbqn9y8": "notable"
+  }
 }
 ```
 

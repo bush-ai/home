@@ -2,6 +2,52 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2138527644693954751",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:08Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2138527644693954751",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Original @BushIntel1A post identity, text, date and attachment verified via public FXTwitter metadata; Max snapshot retained."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha2TjvMXQAAat-V.jpg?name=orig",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact attached photo returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "The future has two names.",
+      "kind": "story",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2138527644693954751",
+      "publishedOn": "2026-12-31",
+      "summary": "BushAI fan graphic featuring Ethan and Wrecks as two predicted future Call of Duty standouts.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138527644693954751",
+          "observedAt": "2026-12-31T18:41:00Z",
+          "views": 1491,
+          "likes": 8,
+          "reposts": 0,
+          "replies": 2
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138527644693954751",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 1511,
+          "likes": 8,
+          "reposts": 0,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha2TjvMXQAAat-V.jpg?name=orig",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2138527644693954751",
+        "verifiedAt": "2026-12-31T18:45:08Z"
+      }
+    },
+    {
       "id": "x-2138498818010468826",
       "status": "confirmed",
       "verifiedAt": "2026-12-31T05:07:49Z",

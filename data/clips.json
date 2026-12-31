@@ -2,6 +2,416 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "youtube-v0-mh18srym",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:55Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=V0_mH18sRYM",
+          "checkedAt": "2026-12-31T18:45:55Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/V0_mH18sRYM/maxresdefault.webp?v=6ad67c80",
+          "checkedAt": "2026-12-31T18:45:55Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "BUSH ROSTER REVEAL - Owner's Meeting 57",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=V0_mH18sRYM",
+      "publishedOn": "2026-10-19",
+      "durationSeconds": 2978,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=V0_mH18sRYM",
+          "observedAt": "2026-12-31T18:45:55Z",
+          "views": 28764,
+          "likes": 852
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi_webp/V0_mH18sRYM/maxresdefault.webp?v=6ad67c80",
+        "sourceUrl": "https://www.youtube.com/watch?v=V0_mH18sRYM",
+        "verifiedAt": "2026-12-31T18:45:55Z"
+      },
+      "note": "Video library: coverage. Channel: Telluride Bush Gaming."
+    },
+    {
+      "id": "youtube-dn56mbqn9y8",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:55Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=dn56MBqN9Y8",
+          "checkedAt": "2026-12-31T18:45:55Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/dn56MBqN9Y8/maxresdefault.jpg",
+          "checkedAt": "2026-12-31T18:45:55Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "BUSH vs. RIYADH FALCONS & GENTLEMATES ACADEMY IN MODERN WARFARE 4 KICKOFF TOURNAMENT",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=dn56MBqN9Y8",
+      "publishedOn": "2026-10-23",
+      "durationSeconds": 1344,
+      "playerIds": [
+        "aspekt",
+        "skil",
+        "ojohnny",
+        "exceed"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=dn56MBqN9Y8",
+          "observedAt": "2026-12-31T18:45:55Z",
+          "views": 12544,
+          "likes": 158
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/dn56MBqN9Y8/maxresdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=dn56MBqN9Y8",
+        "verifiedAt": "2026-12-31T18:45:55Z"
+      },
+      "note": "Video library: match. Channel: Telluride Bush Gaming."
+    },
+    {
+      "id": "youtube-ek1ik-1awvu",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:55Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=Ek1iK-1aWvU",
+          "checkedAt": "2026-12-31T18:45:55Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/Ek1iK-1aWvU/maxresdefault.webp",
+          "checkedAt": "2026-12-31T18:45:55Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "Bush vs. OpTic Mercules, Shotzzy, and Huke - 3v3 Elite Tournament",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=Ek1iK-1aWvU",
+      "publishedOn": "2026-10-26",
+      "durationSeconds": 1845,
+      "playerIds": [
+        "exceed",
+        "skil",
+        "ojohnny"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=Ek1iK-1aWvU",
+          "observedAt": "2026-12-31T18:45:55Z",
+          "views": 13786,
+          "likes": 331
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi_webp/Ek1iK-1aWvU/maxresdefault.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=Ek1iK-1aWvU",
+        "verifiedAt": "2026-12-31T18:45:55Z"
+      },
+      "note": "Video library: match. Channel: Telluride Bush Gaming."
+    },
+    {
+      "id": "youtube-6pxs1moswbm",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:10Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=6PxS1MoSWBM",
+          "checkedAt": "2026-12-31T18:45:10Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/6PxS1MoSWBM/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYbCBsKGwwDw==&rs=AOn4CLDnyEAEjbwCgC-w0azYAWQ2sFqyWw",
+          "checkedAt": "2026-12-31T18:45:10Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "Huntsmen BEAT FaZe in MW4!",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=6PxS1MoSWBM",
+      "publishedOn": "2026-11-06",
+      "durationSeconds": 22,
+      "playerIds": [],
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/6PxS1MoSWBM/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYbCBsKGwwDw==&rs=AOn4CLDnyEAEjbwCgC-w0azYAWQ2sFqyWw",
+        "sourceUrl": "https://www.youtube.com/watch?v=6PxS1MoSWBM",
+        "verifiedAt": "2026-12-31T18:45:10Z"
+      },
+      "note": "Video library: highlights. Scope: cdl. Channel: OpTic Texas.",
+      "aspectRatio": "9:16"
+    },
+    {
+      "id": "youtube-vzclkfwp1yq",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:08Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=VZclkfwP1yQ",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/VZclkfwP1yQ/maxresdefault.jpg",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "CDL 2027 WISHLIST/NEW YEAR'S RESOLUTIONS | Ego Chall Podcast Ep. 274",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=VZclkfwP1yQ",
+      "publishedOn": "2026-12-24",
+      "durationSeconds": 6778,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=VZclkfwP1yQ",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 59
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/VZclkfwP1yQ/maxresdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=VZclkfwP1yQ",
+        "verifiedAt": "2026-12-31T18:45:08Z"
+      },
+      "note": "Video library: podcast. Scope: cdl. Channel: Ego Chall Podcast."
+    },
+    {
+      "id": "youtube-dqfi9kyvdnu",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:08Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=DQFi9kyvDnU",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/DQFi9kyvDnU/maxresdefault.webp",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "FAZE SUPERTEAM DOMINANCE! | ARE GENTLEMATES COOKED? | THE FLANK CDL KICKOFF CLASSIC",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=DQFi9kyvDnU",
+      "publishedOn": "2026-12-13",
+      "durationSeconds": 5229,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=DQFi9kyvDnU",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 89410
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi_webp/DQFi9kyvDnU/maxresdefault.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=DQFi9kyvDnU",
+        "verifiedAt": "2026-12-31T18:45:08Z"
+      },
+      "note": "Video library: podcast. Scope: cdl. Channel: ZooMaa."
+    },
+    {
+      "id": "youtube-au7-81b93w4",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:08Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=aU7_81B93w4",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi_webp/aU7_81B93w4/maxresdefault.webp",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "FaZe UNSTOPPABLE, OpTic Problems, Pred vs Clay 💥 Dope Check Ep. 119 (ft. Attach)",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=aU7_81B93w4",
+      "publishedOn": "2026-12-14",
+      "durationSeconds": 7490,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=aU7_81B93w4",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 26584
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi_webp/aU7_81B93w4/maxresdefault.webp",
+        "sourceUrl": "https://www.youtube.com/watch?v=aU7_81B93w4",
+        "verifiedAt": "2026-12-31T18:45:08Z"
+      },
+      "note": "Video library: podcast. Scope: cdl. Channel: Breaking Point."
+    },
+    {
+      "id": "youtube-l-der43bngy",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:08Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=L-DeR43bNgY",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/L-DeR43bNgY/maxresdefault.jpg",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "2027 Kickoff Classic Top 5 Plays | Bracket Play",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=L-DeR43bNgY",
+      "publishedOn": "2026-12-15",
+      "durationSeconds": 125,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=L-DeR43bNgY",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 12156
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/L-DeR43bNgY/maxresdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=L-DeR43bNgY",
+        "verifiedAt": "2026-12-31T18:45:08Z"
+      },
+      "note": "Video library: highlights. Scope: cdl. Channel: Call of Duty League."
+    },
+    {
+      "id": "youtube-xuhdf4zxuxy",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:08Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=XuHDF4ZxUXY",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/XuHDF4ZxUXY/maxresdefault.jpg",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "@FaZeVegas vs @teamgentlemates | Kickoff Classic | #MonsterMatchup GrandFinals",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=XuHDF4ZxUXY",
+      "publishedOn": "2026-12-13",
+      "durationSeconds": 5100,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=XuHDF4ZxUXY",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 106359
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/XuHDF4ZxUXY/maxresdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=XuHDF4ZxUXY",
+        "verifiedAt": "2026-12-31T18:45:08Z"
+      },
+      "note": "Video library: match. Scope: cdl. Channel: Call of Duty League."
+    },
+    {
+      "id": "youtube-igbc788bmvi",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:08Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=IgBC788bMVI",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/IgBC788bMVI/maxresdefault.jpg?v=6a5d0ba0",
+          "checkedAt": "2026-12-31T18:45:08Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        }
+      ],
+      "title": "The Challengers Global Finals 2026",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=IgBC788bMVI",
+      "publishedOn": "2026-07-19",
+      "durationSeconds": 9030,
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=IgBC788bMVI",
+          "observedAt": "2026-12-31T18:45:08Z",
+          "views": 14689
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/IgBC788bMVI/maxresdefault.jpg?v=6a5d0ba0",
+        "sourceUrl": "https://www.youtube.com/watch?v=IgBC788bMVI",
+        "verifiedAt": "2026-12-31T18:45:08Z"
+      },
+      "note": "Video library: coverage. Scope: challengers. Channel: Call of Duty Challengers."
+    },
+    {
+      "id": "youtube-pi-z-wg1vr8",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T18:45:15Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=pI-Z_WG1VR8",
+          "checkedAt": "2026-12-31T18:45:15Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pI-Z_WG1VR8/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBgKD4wDw==&rs=AOn4CLBm5_7bb_zORZM8Bs51BkpLtwWQqw",
+          "checkedAt": "2026-12-31T18:45:15Z",
+          "label": "Exact video-associated image from watch page; HTTP 200."
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-31T18:45:15Z",
+          "label": "DeepN official RSS shows publication 2026-12-31 00:49:15 ET."
+        }
+      ],
+      "title": "oJOHNNY 4 PIECE",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=pI-Z_WG1VR8",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 19,
+      "playerIds": [
+        "ojohnny"
+      ],
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=pI-Z_WG1VR8",
+          "observedAt": "2026-12-31T18:45:15Z",
+          "views": 40
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/pI-Z_WG1VR8/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYciBgKD4wDw==&rs=AOn4CLBm5_7bb_zORZM8Bs51BkpLtwWQqw",
+        "sourceUrl": "https://www.youtube.com/watch?v=pI-Z_WG1VR8",
+        "verifiedAt": "2026-12-31T18:45:15Z"
+      },
+      "aspectRatio": "9:16"
+    },
+    {
       "id": "twitch-tubularvastcheesecakedogface-aib1lkiikxlgqh8",
       "status": "confirmed",
       "verifiedAt": "2026-12-31T05:07:00Z",

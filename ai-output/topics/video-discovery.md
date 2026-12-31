@@ -58,23 +58,25 @@ Use the channel ID, not the name. Several similarly named channels belong to oth
 
 | Priority | YouTube channel | Channel ID | Covers | Checked through |
 | --- | --- | --- | --- | --- |
-| Bush | Telluride Bush Gaming | `UCN7z0S0GJCcfdJlLCXPedsQ` | Official team | 2026-12-31 |
-| Bush | DeepN The Bush | `UCyZteYrIgUjM3q187O8-mZw` | Daily show, some wider CDL news | 2026-12-31 |
-| Bush | BushClipper | `UCbZ9z85BKPLm8JW9aPsM4MA` | Clips | 2026-12-31 |
-| Bush | Yooper | `UCtQcqxaLOUiBF6rhx2lP-Sw` | Team coverage; also posts other games | 2026-12-31 |
-| Bush | Graff | `UC_8jTALflF0fCsSEW_Ka00g` | Challengers casts | 2026-12-31 |
-| Wider | Call of Duty Challengers | `UC7wgPEGIa0chVyyz5Twuy1g` | Official matches; last upload July 2026 when added | Not set |
-| Wider | Call of Duty League | `UCbLIqv9Puhyp9_ZjVtfOy7w` | Official matches and highlights | Not set |
-| Wider | Breaking Point | `UCi-nd4Y4U8DbxbO9SJTYG2A` | Dope Check podcast, commentary | Not set |
-| Wider | ZooMaa | `UCLF-hR7gDrpUnEm3NdKAb6g` | The Flank podcast | Not set |
-| Wider | Ego Chall Podcast | `UCydcaBgvv0YEBD8JVM1S1Sg` | Podcast | Not set |
-| Wider | OpTic Methodz | `UCQJaDHNzEw4_DewBVDFyUsQ` | CDL watch parties and commentary; also other content | Not set |
-| Wider | OpTic Texas | `UChqj4Jg3avpM_MgG4jCCNOg` | Team content; competitive videos only | Not set |
+| Bush | Telluride Bush Gaming | `UCN7z0S0GJCcfdJlLCXPedsQ` | Official team | 2026-12-31 13:45 ET |
+| Bush | DeepN The Bush | `UCyZteYrIgUjM3q187O8-mZw` | Daily show, some wider CDL news | 2026-12-31 13:45 ET |
+| Bush | BushClipper | `UCbZ9z85BKPLm8JW9aPsM4MA` | Clips | 2026-12-31 13:45 ET |
+| Bush | Yooper | `UCtQcqxaLOUiBF6rhx2lP-Sw` | Team coverage; also posts other games | 2026-12-31 13:45 ET |
+| Bush | Graff | `UC_8jTALflF0fCsSEW_Ka00g` | Challengers casts | 2026-12-31 13:45 ET |
+| Wider | Call of Duty Challengers | `UC7wgPEGIa0chVyyz5Twuy1g` | Official matches; last upload July 2026 when added | 2026-12-31 13:45 ET |
+| Wider | Call of Duty League | `UCbLIqv9Puhyp9_ZjVtfOy7w` | Official matches and highlights | 2026-12-31 13:45 ET |
+| Wider | Breaking Point | `UCi-nd4Y4U8DbxbO9SJTYG2A` | Dope Check podcast, commentary | 2026-12-31 13:45 ET |
+| Wider | ZooMaa | `UCLF-hR7gDrpUnEm3NdKAb6g` | The Flank podcast | 2026-12-31 13:45 ET |
+| Wider | Ego Chall Podcast | `UCydcaBgvv0YEBD8JVM1S1Sg` | Podcast | 2026-12-31 13:45 ET |
+| Wider | OpTic Methodz | `UCQJaDHNzEw4_DewBVDFyUsQ` | CDL watch parties and commentary; also other content | 2026-12-31 13:45 ET |
+| Wider | OpTic Texas | `UChqj4Jg3avpM_MgG4jCCNOg` | Team content; competitive videos only | 2026-12-31 13:45 ET |
 
 | Priority | Twitch channel | Checked through |
 | --- | --- | --- |
-| Bush | `jerseyjerry`, `connormook` | 2026-12-31, partly inaccessible |
-| Bush | `ojohnnyg`, `cwadz`, `capsidal`, `wrecksds` | 2026-12-31, partly inaccessible |
+| Bush | `jerseyjerry` | 2026-12-31, partly inaccessible |
+| Bush | `connormook` | 2026-12-31 13:45 ET |
+| Bush | `ojohnnyg`, `cwadz`, `capsidal` | 2026-12-31, partly inaccessible |
+| Bush | `wrecksds` | 2026-12-31 13:45 ET |
 | Bush creators | `xyooper_`, `caster_graff`, `bushsecret`, `spicyxnuggets` | Not set |
 
 The YouTube channels named "Connor Mook", "Ego Chall" and "CallofDutyLeague" are not the people or league their names suggest. Do not use them.
@@ -83,8 +85,8 @@ Dot may add a source after confirming the channel ID, that it is active, and tha
 
 ## Open questions or tasks
 
-- Dot: confirm the exact Dec. 31 Twitch coverage, since the last review log did not name the channels it reached.
-- Dot: when the library reaches 400 videos, tell the owner the retention script is needed. It held 62 on Dec. 31.
+- Dot: retry Twitch channels with incomplete coverage on a later normal refresh; see Dec. 31 afternoon log.
+- Dot: when the library reaches 400 videos, tell the owner the retention script is needed. It holds 73 saved records (70 confirmed in Bush TV) after the Dec. 31 afternoon refresh.
 - Later: decide on a proper category field, Twitch VOD support, and whether wider videos should have their own section instead of appearing on the Community page.
 
 ## Discussion log
@@ -96,3 +98,7 @@ The owner asked for more thorough YouTube and Twitch discovery, widened to relev
 ### 2026-12-31 13:10 ET | Claude Code | Decision
 
 The owner set a soft limit of 500 active YouTube and Twitch videos, scored by Bush relevance (35%), popularity (30%), historical importance (20%) and recency (15%). The lowest-scoring eligible videos are archived only when the library is over the limit. See the [retention policy](../../docs/VIDEO_RETENTION.md). Documentation only: nothing was archived, and no script or archive file was created. The half-life, relevance tiers, peer groups and 400-video notice are Claude Code's starting values, for the owner to adjust.
+
+### 2026-12-31 13:47 ET | Dot | Update
+
+All five Bush and seven wider YouTube feeds checked, plus two Bush discovery searches; added 1 new Bush Short, 3 official Bush backfill videos, and 7 wider competitive videos to clips. No non-Bush records in the homepage feed. Twitch: all ten attempted; Mook existing only and Wrecks empty, Jerry/Johnny errors, cWadz/Cap stale, Yooper/Graff/Spicy inaccessible, bushSecret error. Left incomplete source dates unchanged. 73 saved, 70 confirmed TV entries (three existing incomplete Twitch records remain in data). No archive, no count-only refresh. Added important historic video tags. Build, media resolver and queue passed; Spotlight unchanged.

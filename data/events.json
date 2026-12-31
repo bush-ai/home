@@ -102,7 +102,7 @@
       "title": "NA Minor I Challengers Qualifier",
       "region": "NA",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:56:10Z",
+      "verifiedAt": "2026-12-31T18:45:00Z",
       "sources": [
         {
           "url": "https://www.callofdutyleague.com/en-us/news/2027-call-of-duty-challengers-season-announcement",
@@ -115,6 +115,21 @@
         {
           "url": "https://teapawt.net/FACEIT/reposts",
           "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.faceit.com/en/championship/5601ab83-c38e-4076-be3d-9bff5a849965/Call%20of%20Duty%20Minor%201%20Challengers%20Qualifier",
+          "checkedAt": "2026-12-31T18:45:00Z",
+          "label": "Official FACEIT championship listing for this qualifier."
+        },
+        {
+          "url": "https://api.faceit.com/championships/v1/championship/5601ab83-c38e-4076-be3d-9bff5a849965",
+          "checkedAt": "2026-12-31T18:45:00Z",
+          "label": "Official championship metadata: start Jan 4 21:00 UTC; registration open; final entrants and seeding not verified."
+        },
+        {
+          "url": "https://x.com/CODLeague/status/2138349410023342083",
+          "checkedAt": "2026-12-31T18:45:00Z",
+          "label": "Official CDL announcement confirms Jan 4–5 qualifier, 16 NA teams competing for four Minor I spots, with broadcasts on Twitch CallofDuty_Esports and YouTube CODChallengers; broadcast start not stated."
         }
       ],
       "startDate": "2027-01-04",
@@ -123,7 +138,9 @@
       "timeZone": "UTC",
       "state": "scheduled",
       "bushParticipation": "unconfirmed",
-      "note": "Bush entry and match details are not confirmed."
+      "note": "FACEIT lists tournament start at 4 p.m. ET January 4. Official CDL announcement names Twitch CallofDuty_Esports and YouTube CODChallengers as broadcasts, but does not specify broadcast start time. Bush entry, seed, and match details remain unconfirmed.",
+      "bracketUrl": "https://www.faceit.com/en/championship/5601ab83-c38e-4076-be3d-9bff5a849965/Call%20of%20Duty%20Minor%201%20Challengers%20Qualifier",
+      "broadcastUrl": "https://www.twitch.tv/CallofDuty_Esports"
     },
     {
       "id": "mw4-minor-1-pro-am",

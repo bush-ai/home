@@ -2,6 +2,32 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "cord-2026-12-31",
+      "date": "2026-12-31",
+      "headline": "Year of the Bully Bush and some snow angels",
+      "highlights": [
+        {
+          "title": "The year of the Bully Bush",
+          "summary": "Fans started New Year’s Eve already looking ahead to 2027. Some were so ready for more Bush matches that even the holiday downtime had them craving scrims."
+        },
+        {
+          "title": "Mook makes the podcast rounds",
+          "summary": "The chat shared a new episode of A New Untold Story and riffed on Mook’s apparent intern rivalry. Even away from the scrim room, there was plenty to joke about."
+        },
+        {
+          "title": "New year, new conversation starters",
+          "summary": "Fans wanted to get more people involved and bring back the lively team discussions from last season. The morning roll call is just the warmup."
+        },
+        {
+          "title": "The snow angel penalty",
+          "summary": "A post about Wrecks running late and Robstro making snow angels had fans asking for the team to film more of these moments. Apparently Bush practice has entered winter training camp."
+        }
+      ],
+      "sourceLabel": "Bush Discord #general (curated community discussion)",
+      "reviewedAt": "2026-12-31T18:46:49Z",
+      "coverageNote": "Partial day through 1:40 p.m. ET (last captured discussion); channel checked through 1:41 p.m. ET."
+    },
+    {
       "id": "cord-2026-12-30",
       "date": "2026-12-30",
       "headline": "Scrim watch, qualifier hype and a dinner break",
@@ -225,28 +251,6 @@
       ],
       "sourceLabel": "Bush Discord #general (curated community discussion)",
       "reviewedAt": "2026-12-27T01:53:27Z"
-    },
-    {
-      "id": "cord-2026-12-24",
-      "date": "2026-12-24",
-      "headline": "Waiting for the next chapter",
-      "highlights": [
-        {
-          "title": "Holiday downtime",
-          "summary": "With the Cup behind them, fans were hoping for a stream to fill the Christmas Eve downtime and looking forward to the next event."
-        },
-        {
-          "title": "Sweggy watch",
-          "summary": "Sweggy's haircut continued to get some attention. Even the holiday break has its own storylines."
-        },
-        {
-          "title": "College football crossover",
-          "summary": "Bowl games and hopes for a Bush win in the new year kept the holiday conversation going."
-        }
-      ],
-      "sourceLabel": "Bush Discord #general (curated community discussion)",
-      "reviewedAt": "2026-12-27T01:53:27Z",
-      "reportedMessageCount": 417
     }
   ]
 }
