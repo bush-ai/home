@@ -1,16 +1,16 @@
 ---
 import ExternalLink from './ExternalLink.astro';
 import { sitePath } from '../base.js';
+import { assetPath } from '../asset-path.js';
 import { data } from '../data.js';
 
 const { nextEvent } = Astro.props;
 const featured = [
-  [data.media, 'x-2137987052838752735'],
+  [data.projects, 'duck-dash'],
   [data.community, 'x-2137982072048206231'],
-  [data.community, 'youtube-hsv3jytbyoi'],
-  [data.community, 'youtube-yx-dd7py9u'],
-  [data.media, 'x-2137197644422234568'],
-  [data.community, 'x-2136960254797901842'],
+  [data.community, 'x-2138360420519879154'],
+  [data.community, 'youtube-qcuqg7wkbe8'],
+  [data.community, 'youtube-x1dw5d8khtc'],
 ] as const;
 const eventDateFormat = new Intl.DateTimeFormat('en-US', {
   month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC',
@@ -21,7 +21,7 @@ const eventSummary = nextEvent && [
 ].join('. ');
 const slides = featured.flatMap(([records, id]) => {
   const item = records.find(item => item.id === id && item.status === 'confirmed');
-  return item ? [{ date: item.publishedOn, title: item.title, summary: item.summary, href: item.url, image: item.thumbnail?.url }] : [];
+  return item ? [{ date: item.publishedOn, title: item.title, summary: item.summary, href: item.url, image: records === data.projects ? assetPath(`project-thumbnails/${id}.webp`) : item.thumbnail?.url }] : [];
 });
 if (nextEvent && slides.length < 5) {
   slides.push({ date: nextEvent.startDate, title: nextEvent.title, summary: eventSummary, href: sitePath('events/'), image: undefined });

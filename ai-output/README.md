@@ -39,3 +39,7 @@ node scripts/handoff-merge.mjs ../handoff-inbox/YYYY-MM-DD-batch
 ```
 
 Review its counts and conflicts. Once the dry run passes and the upstream base is integrated, add `--apply` to merge the reviewed records into the live data. Run `npm run build`, record the result and any gaps in the review log, and leave the changes for human review before pushing. The command ignores other files in the batch, including candidate archives. It does not fetch upstream or verify the manifest base, so check those separately.
+
+## The Cord editorial approach
+
+Keep coverage constructive, light and focused on the Bush team and community. Favor interesting team discussion, memorable moments and good-natured jokes. Omit personal disputes, insults, callouts and negative commentary about fan creators or BushAI itself; do not give interpersonal drama additional attention. Legitimate match, roster or practice discussion can be included neutrally when it matters to fans. Never present speculation as confirmed news.

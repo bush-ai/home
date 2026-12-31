@@ -2,6 +2,28 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "duck-dash",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://bush-ai.github.io/duck-dash/",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Published game returned HTTP 200; HTML title Jerry’s Duck Derby"
+        },
+        {
+          "url": "https://github.com/bush-ai/duck-dash/blob/main/README.md",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Game mechanics and title from current project README"
+        }
+      ],
+      "title": "Jerry's Duck Derby",
+      "kind": "game",
+      "url": "https://bush-ai.github.io/duck-dash/",
+      "summary": "Race Jerry against four rival ducks by typing Bush-themed stories as quickly and accurately as you can.",
+      "description": "Hit the river in a Bush-themed typing race. Choose your difficulty, type the story as accurately and quickly as possible, and guide Jerry past four CPU-controlled ducks. Every race draws a passage and opponents, so the competition stays fresh."
+    },
+    {
       "id": "jace-santa-game",
       "status": "confirmed",
       "verifiedAt": "2026-12-25T04:14:12Z",

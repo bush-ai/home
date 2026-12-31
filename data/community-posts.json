@@ -2,6 +2,551 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2138433899613114764",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/JaceHumberson/status/2138433899613114764",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @JaceHumberson. Published 2026-12-30 7:35 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha0-S-lWIAAUy3I.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/JaceHumberson/status/2138433899613114764",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Jace reflects on his year in the Bush",
+      "platform": "x",
+      "url": "https://x.com/JaceHumberson/status/2138433899613114764",
+      "author": "JaceHumberson",
+      "publishedOn": "2026-12-30",
+      "summary": "Jace shared photos and thanked the people who made 2026 special, looking ahead to 2027.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/JaceHumberson/status/2138433899613114764",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 5480,
+          "likes": 111,
+          "reposts": 1,
+          "replies": 8
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha0-S-lWIAAUy3I.jpg",
+        "sourceUrl": "https://x.com/JaceHumberson/status/2138433899613114764",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
+      "id": "youtube-qcuqg7wkbe8",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:24:30Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=qCuQg7WkbE8",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Exact title and channel verified using YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Official channel RSS: publication 2026-12-30T23:49:51Z and observed views"
+        },
+        {
+          "url": "https://i2.ytimg.com/vi/qCuQg7WkbE8/hqdefault.jpg",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Video-associated thumbnail returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "DeepN: Jerry Goes Tarps Off on Empire",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=qCuQg7WkbE8",
+      "author": "DeepN The Bush",
+      "publishedOn": "2026-12-30",
+      "summary": "DeepN's daily show recaps the Empire scrims, oJohnny's four-piece against Exceed's team, Creator Spotlight, and the Minor 1 qualifier countdown.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
+          "observedAt": "2026-12-31T02:23:00Z",
+          "views": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i2.ytimg.com/vi/qCuQg7WkbE8/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=qCuQg7WkbE8",
+        "verifiedAt": "2026-12-31T02:24:30Z"
+      }
+    },
+    {
+      "id": "x-2138405513931141442",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2138405513931141442",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @DeepN_TheBush. Published 2026-12-30 5:42 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha0kex8XgAA7IoR.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/DeepN_TheBush/status/2138405513931141442",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "DeepN: Bush vs Huntsmen scrim recap",
+      "platform": "x",
+      "url": "https://x.com/DeepN_TheBush/status/2138405513931141442",
+      "author": "DeepN_TheBush",
+      "publishedOn": "2026-12-30",
+      "summary": "DeepN reported a 3-6 practice block against Huntsmen, with Bush winning Hardpoint on Lotus, Rooftops and Sentry. This is creator-reported practice, not an official match result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/DeepN_TheBush/status/2138405513931141442",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 10,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha0kex8XgAA7IoR.jpg",
+        "sourceUrl": "https://x.com/DeepN_TheBush/status/2138405513931141442",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
+      "id": "x-2138393606742548556",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138393606742548556",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-30 4:55 PM ET."
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2138393606742548556",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Bush practices against Torn",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138393606742548556",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-30",
+      "summary": "The official team account announced the second practice set of the day against Torn.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138393606742548556",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 14681,
+          "likes": 22,
+          "reposts": 2,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2138378953509507502",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/CDCIntel/status/2138378953509507502",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @CDCIntel. Published 2026-12-30 3:57 PM ET."
+        },
+        {
+          "url": "https://api.fxtwitter.com/CDCIntel/status/2138378953509507502",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "CDC Intel: Minor 1 qualifier casting and schedule",
+      "platform": "x",
+      "url": "https://x.com/CDCIntel/status/2138378953509507502",
+      "author": "CDCIntel",
+      "publishedOn": "2026-12-30",
+      "summary": "CDC Intel reported that FACEIT plans to cast all qualifier matches, with the early rounds on Jan. 4 and remaining rounds on Jan. 5. Bush participation is not confirmed.",
+      "snapshots": []
+    },
+    {
+      "id": "x-2138360420519879154",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/CDCIntel/status/2138360420519879154",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @CDCIntel. Published 2026-12-30 2:43 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Haz7d8_WcAAy3DH.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/CDCIntel/status/2138360420519879154",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "CDC Intel: Minor 1 qualifier matches to be streamed",
+      "platform": "x",
+      "url": "https://x.com/CDCIntel/status/2138360420519879154",
+      "author": "CDCIntel",
+      "publishedOn": "2026-12-30",
+      "summary": "CDC Intel reported official streams for the qualifier. Broadcast details were still unclear at the time of this post.",
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Haz7d8_WcAAy3DH.jpg",
+        "sourceUrl": "https://x.com/CDCIntel/status/2138360420519879154",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
+      "id": "x-2138359888237433015",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138359888237433015",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-30 2:41 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138359850966892544/img/-lXFpwmj4mYKbgZ4.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2138359888237433015",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Cap called game",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138359888237433015",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-30",
+      "summary": "Official Bush gameplay highlight featuring Capsidal.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138359888237433015",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 8922,
+          "likes": 103,
+          "reposts": 0,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138359850966892544/img/-lXFpwmj4mYKbgZ4.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2138359888237433015",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
+      "id": "x-2138351820552405171",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138351820552405171",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-30 2:09 PM ET."
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2138351820552405171",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Bush scrims against Huntsmen",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138351820552405171",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-30",
+      "summary": "The official team account announced practice against Huntsmen and linked Jerry, Mook and all four players’ Twitch streams.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138351820552405171",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 30394,
+          "likes": 19,
+          "reposts": 2,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "youtube-x1dw5d8khtc",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:24:30Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=x1dw5d8khtc",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Exact title and channel verified using YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Official channel RSS: publication 2026-12-30T19:00:03Z and observed views"
+        },
+        {
+          "url": "https://i1.ytimg.com/vi/x1dw5d8khtc/hqdefault.jpg",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Video-associated thumbnail returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Jersey Jerry Sends INSANE Text To Former Bush Player",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=x1dw5d8khtc",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-30",
+      "summary": "Official Bush video revisits Jerry's message to former Bush player Abe after practice against Houston Empire.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "observedAt": "2026-12-31T02:23:00Z",
+          "views": 5155
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i1.ytimg.com/vi/x1dw5d8khtc/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=x1dw5d8khtc",
+        "verifiedAt": "2026-12-31T02:24:30Z"
+      }
+    },
+    {
+      "id": "x-2138337359670256056",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138337359670256056",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-30 1:12 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138337313608359936/img/46BwpEMWSOTLHbZV.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2138337359670256056",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Jerry gives a fan some motivation",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138337359670256056",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-30",
+      "summary": "Official Bush video of Jerry offering a motivational message to a chatter.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138337359670256056",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 7394,
+          "likes": 96,
+          "reposts": 2,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138337313608359936/img/46BwpEMWSOTLHbZV.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2138337359670256056",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
+      "id": "youtube-mmytkowc91c",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:24:30Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=MMyTkowc91c",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Exact title and channel verified using YouTube oEmbed"
+        },
+        {
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Official channel RSS: publication 2026-12-30T17:46:56Z and observed views"
+        },
+        {
+          "url": "https://i2.ytimg.com/vi/MMyTkowc91c/hqdefault.jpg",
+          "checkedAt": "2026-12-31T02:24:30Z",
+          "label": "Video-associated thumbnail returned HTTP 200 image/jpeg"
+        }
+      ],
+      "title": "Bush Beat Houston Empire In A Scrim and Jerry Goes Tarp Off",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=MMyTkowc91c",
+      "author": "Telluride Bush Gaming",
+      "publishedOn": "2026-12-30",
+      "summary": "Official Bush video captures Jerry's celebration during practice against Houston Empire. This is a scrim highlight, not a tournament result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
+          "observedAt": "2026-12-31T02:23:00Z",
+          "views": 1410
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i2.ytimg.com/vi/MMyTkowc91c/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=MMyTkowc91c",
+        "verifiedAt": "2026-12-31T02:24:30Z"
+      }
+    },
+    {
+      "id": "x-2138329705098977488",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138329705098977488",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-30 12:41 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138329606767652864/img/SFdXaDXDsN8REphx.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2138329705098977488",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Jerry texts Abe after the Empire scrim",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138329705098977488",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-30",
+      "summary": "Official Bush video about Jerry’s message to Abe following practice against Houston Empire.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138329705098977488",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 20346,
+          "likes": 304,
+          "reposts": 2,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138329606767652864/img/SFdXaDXDsN8REphx.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2138329705098977488",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
+      "id": "x-2138328420786270222",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138328420786270222",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-30 12:36 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/HazeXaxXYAAzNyz.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/tBushGaming/status/2138328420786270222",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Shiesty JJ",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138328420786270222",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-30",
+      "summary": "Official Bush photo of Jerry promoting the afternoon scrim stream.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138328420786270222",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 5886,
+          "likes": 131,
+          "reposts": 0,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/HazeXaxXYAAzNyz.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2138328420786270222",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
+      "id": "x-2138325788353278043",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T02:26:27Z",
+      "sources": [
+        {
+          "url": "https://x.com/Jerrythekid21/status/2138325788353278043",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Public X post by @Jerrythekid21. Published 2026-12-30 12:26 PM ET."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Hazb-L9WgAA3MpH.jpg",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact post-associated still-image URL returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://api.fxtwitter.com/Jerrythekid21/status/2138325788353278043",
+          "checkedAt": "2026-12-31T02:26:27Z",
+          "label": "Exact X post identity, text and attached-media metadata corroborated"
+        }
+      ],
+      "title": "Jerry goes live for Bush scrims",
+      "platform": "x",
+      "url": "https://x.com/Jerrythekid21/status/2138325788353278043",
+      "author": "Jerrythekid21",
+      "publishedOn": "2026-12-30",
+      "summary": "Jerry promoted his Twitch stream with a Bush photo.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/Jerrythekid21/status/2138325788353278043",
+          "observedAt": "2026-12-31T02:16:00Z",
+          "views": 17275,
+          "likes": 33,
+          "reposts": 2,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Hazb-L9WgAA3MpH.jpg",
+        "sourceUrl": "https://x.com/Jerrythekid21/status/2138325788353278043",
+        "verifiedAt": "2026-12-31T02:26:27Z"
+      }
+    },
+    {
       "id": "youtube-7wskjwlaf-s",
       "status": "confirmed",
       "verifiedAt": "2026-12-27T16:34:46Z",
