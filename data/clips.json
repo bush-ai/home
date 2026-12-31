@@ -4,7 +4,7 @@
     {
       "id": "twitch-tubularvastcheesecakedogface-aib1lkiikxlgqh8",
       "status": "confirmed",
-      "verifiedAt": "2026-12-31T02:26:27Z",
+      "verifiedAt": "2026-12-31T05:07:00Z",
       "sources": [
         {
           "url": "https://clipradar.tv/connormook/week",
@@ -20,6 +20,11 @@
           "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4784b804-fbce-45b6-b994-47a69c994368/landscape/thumb/thumb-0000000000-480x272.jpg",
           "checkedAt": "2026-12-31T02:26:27Z",
           "label": "Clip-associated thumbnail returned HTTP 200 image/jpeg"
+        },
+        {
+          "url": "https://clipradar.tv/connormook/week?sort=newest",
+          "checkedAt": "2026-12-31T05:07:00Z",
+          "label": "Public ClipRadar newest listing, indexed today; observed 20 views for exact clip. This is a listing snapshot, not live Twitch analytics."
         }
       ],
       "title": "Cap calls game",
@@ -34,6 +39,11 @@
           "sourceUrl": "https://clipradar.tv/connormook/week",
           "observedAt": "2026-12-31T02:25:00Z",
           "views": 17
+        },
+        {
+          "sourceUrl": "https://clipradar.tv/connormook/week?sort=newest",
+          "observedAt": "2026-12-31T05:07:00Z",
+          "views": 20
         }
       ],
       "thumbnail": {

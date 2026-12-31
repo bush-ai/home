@@ -2,6 +2,41 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "youtube-v1jgijxuwbk",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T05:09:00Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=V1JGIjXuWbk",
+          "checkedAt": "2026-12-31T05:09:00Z",
+          "label": "YouTube watch page verified title, DeepN The Bush channel, description, publication 2026-12-31T03:24:50Z and 129 observed views."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/V1JGIjXuWbk/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLCbd5d689-gIBqgMYogW935UMGMPg",
+          "checkedAt": "2026-12-31T05:09:00Z",
+          "label": "Exact video-associated JPEG from watch page; HTTP 200."
+        }
+      ],
+      "title": "BUSHAI MADE cWADZ A ROCKSTAR",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=V1JGIjXuWbk",
+      "author": "DeepN The Bush",
+      "publishedOn": "2026-12-30",
+      "summary": "DeepN highlights BushAI's cWadz music-video fan edit, COMË N GO.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=V1JGIjXuWbk",
+          "observedAt": "2026-12-31T05:09:00Z",
+          "views": 129
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/V1JGIjXuWbk/maxres2.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYZSBlKGUwDw==&rs=AOn4CLCbd5d689-gIBqgMYogW935UMGMPg",
+        "sourceUrl": "https://www.youtube.com/watch?v=V1JGIjXuWbk",
+        "verifiedAt": "2026-12-31T05:09:00Z"
+      }
+    },
+    {
       "id": "x-2138433899613114764",
       "status": "confirmed",
       "verifiedAt": "2026-12-31T02:26:27Z",
@@ -47,12 +82,12 @@
     {
       "id": "youtube-qcuqg7wkbe8",
       "status": "confirmed",
-      "verifiedAt": "2026-12-31T02:24:30Z",
+      "verifiedAt": "2026-12-31T05:09:00Z",
       "sources": [
         {
           "url": "https://www.youtube.com/watch?v=qCuQg7WkbE8",
-          "checkedAt": "2026-12-31T02:24:30Z",
-          "label": "Exact title and channel verified using YouTube oEmbed"
+          "checkedAt": "2026-12-31T05:09:00Z",
+          "label": "Exact title, channel and current view count verified from YouTube watch-page metadata."
         },
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
@@ -76,6 +111,11 @@
           "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyZteYrIgUjM3q187O8-mZw",
           "observedAt": "2026-12-31T02:23:00Z",
           "views": 1
+        },
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=qCuQg7WkbE8",
+          "observedAt": "2026-12-31T05:09:00Z",
+          "views": 4
         }
       ],
       "thumbnail": {
@@ -297,12 +337,12 @@
     {
       "id": "youtube-x1dw5d8khtc",
       "status": "confirmed",
-      "verifiedAt": "2026-12-31T02:24:30Z",
+      "verifiedAt": "2026-12-31T05:09:00Z",
       "sources": [
         {
           "url": "https://www.youtube.com/watch?v=x1dw5d8khtc",
-          "checkedAt": "2026-12-31T02:24:30Z",
-          "label": "Exact title and channel verified using YouTube oEmbed"
+          "checkedAt": "2026-12-31T05:09:00Z",
+          "label": "Exact title, channel and current view count verified from YouTube watch-page metadata."
         },
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
@@ -326,6 +366,11 @@
           "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
           "observedAt": "2026-12-31T02:23:00Z",
           "views": 5155
+        },
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=x1dw5d8khtc",
+          "observedAt": "2026-12-31T05:09:00Z",
+          "views": 6073
         }
       ],
       "thumbnail": {
@@ -380,12 +425,12 @@
     {
       "id": "youtube-mmytkowc91c",
       "status": "confirmed",
-      "verifiedAt": "2026-12-31T02:24:30Z",
+      "verifiedAt": "2026-12-31T05:09:00Z",
       "sources": [
         {
           "url": "https://www.youtube.com/watch?v=MMyTkowc91c",
-          "checkedAt": "2026-12-31T02:24:30Z",
-          "label": "Exact title and channel verified using YouTube oEmbed"
+          "checkedAt": "2026-12-31T05:09:00Z",
+          "label": "Exact title, channel and current view count verified from YouTube watch-page metadata."
         },
         {
           "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
@@ -409,6 +454,11 @@
           "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ",
           "observedAt": "2026-12-31T02:23:00Z",
           "views": 1410
+        },
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=MMyTkowc91c",
+          "observedAt": "2026-12-31T05:09:00Z",
+          "views": 1590
         }
       ],
       "thumbnail": {

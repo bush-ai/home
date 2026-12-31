@@ -2,6 +2,98 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2138498818010468826",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T05:07:49Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2138498818010468826",
+          "checkedAt": "2026-12-31T05:07:49Z",
+          "label": "Exact original post and engagement verified via FXTwitter public metadata; earlier Max observation retained."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138498241486323712/img/8324X2C1OreoLCzG.jpg",
+          "checkedAt": "2026-12-31T05:07:49Z",
+          "label": "Exact attached image or video poster returned by post metadata; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Sweggy gets his shot in Bush scrims.",
+      "kind": "video",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2138498818010468826",
+      "publishedOn": "2026-12-30",
+      "summary": "A Rudy-inspired fan edit imagining Sweggy getting his underdog moment in Bush scrims.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138498818010468826",
+          "observedAt": "2026-12-31T05:05:00Z",
+          "views": 41,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138498818010468826",
+          "observedAt": "2026-12-31T05:07:49Z",
+          "views": 57,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138498241486323712/img/8324X2C1OreoLCzG.jpg",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2138498818010468826",
+        "verifiedAt": "2026-12-31T05:07:49Z"
+      }
+    },
+    {
+      "id": "x-2138467783222374836",
+      "status": "confirmed",
+      "verifiedAt": "2026-12-31T05:07:49Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2138467783222374836",
+          "checkedAt": "2026-12-31T05:07:49Z",
+          "label": "Exact original post and engagement verified via FXTwitter public metadata; earlier Max observation retained."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha1cH_TXgAADLh5.jpg?name=orig",
+          "checkedAt": "2026-12-31T05:07:49Z",
+          "label": "Exact attached image or video poster returned by post metadata; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Jerry's Duck Derby is officially live!",
+      "kind": "story",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2138467783222374836",
+      "publishedOn": "2026-12-30",
+      "summary": "The Bush-themed typing race is live. Race Jerry against four rival ducks; the faster and more accurately you type, the faster your duck moves. The launch post links to the BushAI project page.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138467783222374836",
+          "observedAt": "2026-12-31T05:05:00Z",
+          "views": 215,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
+        },
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138467783222374836",
+          "observedAt": "2026-12-31T05:07:49Z",
+          "views": 219,
+          "likes": 2,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha1cH_TXgAADLh5.jpg?name=orig",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2138467783222374836",
+        "verifiedAt": "2026-12-31T05:07:49Z"
+      }
+    },
+    {
       "id": "x-2137240938716291215",
       "status": "confirmed",
       "verifiedAt": "2026-12-27T22:45:42Z",
