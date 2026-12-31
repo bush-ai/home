@@ -6,7 +6,7 @@
 
 ## Objective
 
-Build a larger library of competitive Call of Duty videos over time, for possible use in a future BushAI TV feature. BushAI TV is not approved for implementation.
+Build a larger library of competitive Call of Duty videos over time, for the [Bush TV](bush-tv.md) channel.
 
 ## Current summary
 
@@ -41,7 +41,7 @@ The homepage's "Latest from the Bush" shows the three newest records in `communi
 4. Run up to three YouTube searches per refresh for channels not in the table, rotating through: `Telluride Bush Gaming`, `Bush Challengers MW4`, `CoD Challengers` with the current event name, `Challengers Cup` with a team name, and `CDL` with the current event name. Limit results to the period since the last refresh.
 5. Search all three feed files, and `data/archive/videos.json` once it exists, for the video or clip ID before adding it. Skip anything already archived or blocked. Compare IDs, not titles. Twitch clip names are case-sensitive in links.
 6. Open the exact video. Confirm its title, channel, date and subject, and that YouTube's oEmbed address returns 200. A 401 or 403 there means it cannot play on the site, so skip it unless it is important Bush content.
-7. Fill in the record using the [data contract](../../docs/DATA_SCHEMAS.md), including `aspectRatio: "9:16"` for Shorts. Record views only when they are visible in the same lookup. Do not revisit older videos just to refresh counts. If the video is clearly `major` or `notable`, add its ID to `importanceById` in the [retention settings](../../docs/VIDEO_RETENTION.md#importance).
+7. Fill in the record using the [data contract](../../docs/DATA_SCHEMAS.md), including `durationSeconds` when the length is visible and `aspectRatio: "9:16"` for Shorts. Record views only when they are visible in the same lookup. Do not revisit older videos just to refresh counts. If the video is clearly `major` or `notable`, add its ID to `importanceById` in the [retention settings](../../docs/VIDEO_RETENTION.md#importance).
 8. Run `npm run build` and `node scripts/media-check.mjs`. Add its YouTube and Twitch counts together for the library size, and put that number in the review log. Update the source table and list what was added, skipped and blocked in the review log.
 
 **Older videos:** once new uploads are done, one source per refresh may be extended further back, within the same 10-video limit. Start with the current MW4 season, then the 2026 Challengers Finals. Do not scan whole channels in one pass.
@@ -85,7 +85,7 @@ Dot may add a source after confirming the channel ID, that it is active, and tha
 
 - Dot: confirm the exact Dec. 31 Twitch coverage, since the last review log did not name the channels it reached.
 - Dot: when the library reaches 400 videos, tell the owner the retention script is needed. It held 62 on Dec. 31.
-- Later, if BushAI TV is approved: decide on a proper category field, Twitch VOD support, and whether wider videos should have their own section instead of appearing on the Community page.
+- Later: decide on a proper category field, Twitch VOD support, and whether wider videos should have their own section instead of appearing on the Community page.
 
 ## Discussion log
 

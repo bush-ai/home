@@ -51,10 +51,16 @@ Snapshot = {sourceUrl: URL, observedAt: Timestamp, views?: Count, likes?: Count,
 | `projects.json` | `title:String, kind:"stats"\|"game"\|"directory", url:URL, summary?:String, description?:String` |
 | `player-matches.json` | Player match history across teams, with match and event IDs, player, team, opponent, score, outcome, maps, stat rows and sources. See `schemas/player-matches.schema.json` for the full contract. |
 
-Clips and community posts may also contain two optional playback fields, `hasVideo?:Boolean` and `aspectRatio?:"9:16"`. The site uses them in its on-page player, which opens YouTube and Twitch videos and all X posts.
+Clips and community posts may also contain three optional playback fields, `hasVideo?:Boolean`, `aspectRatio?:"9:16"` and `durationSeconds?:Integer`. The site uses them in its on-page player, which opens YouTube and Twitch videos and all X posts.
 
 - `hasVideo` applies to X posts, whose URLs do not show whether a video is attached. Set it to `true` when the post itself has a video, and `false` when it does not but other fields suggest one. Ignore photos, GIFs, link cards and videos that appear only in a quoted post. It is not needed when the record has a video thumbnail (`pbs.twimg.com/amplify_video_thumb/` or `ext_tw_video_thumb/`). BushAI media uses `kind:"video"` instead. When the media type was not observed, omit the field and the post is shown without a play button.
 - `aspectRatio` is `"9:16"` for YouTube Shorts and omitted otherwise. Canonical `watch?v=` URLs hide this, so check `https://www.youtube.com/shorts/VIDEO_ID`: a Short stays at that address, and a standard video redirects to `/watch`. Without the field, a Short still plays with bars at the sides.
+
+- `durationSeconds` is the length of a YouTube or Twitch video in whole seconds, rounded up. Bush TV shows it in the queue. Twitch clips do not report when they finish, so Bush TV also uses it to know when to move on; without it, a clip gets the 60-second maximum. Use the length shown on the video or clip listing. Omit it when it was not observed.
+
+### Bush TV
+
+Bush TV (`/bush-tv/`) plays every confirmed YouTube and Twitch record in a random order. New records join at the next build, with no other setup. It never uses X posts. To keep a video off Bush TV, it has to leave the active library.
 
 ### Wider competitive videos
 

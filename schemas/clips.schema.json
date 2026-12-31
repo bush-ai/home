@@ -97,6 +97,10 @@
               "9:16"
             ]
           },
+          "durationSeconds": {
+            "type": "integer",
+            "minimum": 1
+          },
           "playerIds": {
             "type": "array",
             "items": {

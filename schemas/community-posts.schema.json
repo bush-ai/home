@@ -101,6 +101,10 @@
               "9:16"
             ]
           },
+          "durationSeconds": {
+            "type": "integer",
+            "minimum": 1
+          },
           "summary": {
             "type": "string",
             "minLength": 1,

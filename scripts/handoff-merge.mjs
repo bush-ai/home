@@ -36,7 +36,7 @@ try {
       for (const [key, value] of Object.entries(incoming)) {
         if (['sources', 'snapshots', 'verifiedAt'].includes(key)) continue;
         // Playback details may be observed after a record was first added.
-        if (['hasVideo', 'aspectRatio'].includes(key) && existing[key] === undefined) { existing[key] = value; continue; }
+        if (['hasVideo', 'aspectRatio', 'durationSeconds'].includes(key) && existing[key] === undefined) { existing[key] = value; continue; }
         if (JSON.stringify(existing[key]) !== JSON.stringify(value)) throw new Error(`${name} ${incoming.id}: conflicting ${key}; review manually`);
       }
       for (const source of incoming.sources) {

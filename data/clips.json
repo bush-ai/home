@@ -31,6 +31,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/connormook/clip/TubularVastCheesecakeDogFace-aIB1LKIikXlGqh8-",
       "publishedOn": "2026-12-30",
+      "durationSeconds": 26,
       "playerIds": [
         "capsidal"
       ],
@@ -72,6 +73,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/UgliestTriangularDurianLitFam-t5-YEReWwGQXk1DP",
       "publishedOn": "2026-12-21",
+      "durationSeconds": 30,
       "playerIds": [],
       "snapshots": [
         {
@@ -111,6 +113,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/connormook/clip/BoredSarcasticYakPogChamp-VowG_qlDqccwxDGV",
       "publishedOn": "2026-12-16",
+      "durationSeconds": 60,
       "playerIds": [],
       "snapshots": [
         {
@@ -155,6 +158,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/connormook/clip/SolidDirtySnakeWow-Ry9hi9jV5J4Uw8Y2",
       "publishedOn": "2026-12-16",
+      "durationSeconds": 60,
       "playerIds": [],
       "snapshots": [
         {
@@ -199,6 +203,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/connormook/clip/ImpossibleModernJellyfishRuleFive-yLq_Raw7tcgpbK8i",
       "publishedOn": "2026-12-16",
+      "durationSeconds": 60,
       "playerIds": [],
       "snapshots": [
         {
@@ -243,6 +248,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/connormook/clip/VivaciousSteamyUdonOptimizePrime-aFFX_ISQo_Bs3qFt",
       "publishedOn": "2026-12-17",
+      "durationSeconds": 43,
       "playerIds": [],
       "snapshots": [
         {
@@ -287,6 +293,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/AbrasiveProudLarkKappa-hSnR5tbNxHaoaIXv",
       "publishedOn": "2026-12-18",
+      "durationSeconds": 40,
       "playerIds": [],
       "snapshots": [
         {
@@ -331,6 +338,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/ShortExpensiveCookieCoolStoryBob-qLul1UVPD5ozt7N-",
       "publishedOn": "2026-12-16",
+      "durationSeconds": 36,
       "playerIds": [],
       "snapshots": [
         {
@@ -375,6 +383,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/PeacefulAlertGoose4Head-2ilo8hb_oYiwZN8r",
       "publishedOn": "2026-12-18",
+      "durationSeconds": 38,
       "playerIds": [],
       "snapshots": [
         {
@@ -419,6 +428,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/SpicyHyperSalsifyAMPEnergyCherry--cCbN--axi46PPSv",
       "publishedOn": "2026-12-18",
+      "durationSeconds": 60,
       "playerIds": [],
       "snapshots": [
         {
@@ -463,6 +473,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/FairHelplessChinchillaKappaPride-wQKAxu0EVLE1D66l",
       "publishedOn": "2026-12-16",
+      "durationSeconds": 40,
       "playerIds": [],
       "snapshots": [
         {
@@ -507,6 +518,7 @@
       "platform": "twitch",
       "url": "https://clips.twitch.tv/GiftedAmazingHornetImGlitch-8uCZ5XoNXjAKDYBb",
       "publishedOn": "2026-12-22",
+      "durationSeconds": 45,
       "playerIds": [],
       "snapshots": [
         {
@@ -542,6 +554,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/ojohnnyg/clip/PricklyDrabHamburgerGrammarKing-IAm57JD3TyP64d0A",
       "publishedOn": null,
+      "durationSeconds": 51,
       "playerIds": [
         "ojohnny"
       ],
@@ -579,6 +592,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/connormook/clip/SpikySuaveAnacondaOMGScoots-oG27KJGb2wgJViWB",
       "publishedOn": null,
+      "durationSeconds": 47,
       "playerIds": [],
       "snapshots": [
         {
@@ -614,6 +628,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/RelatedIncredulousSparrowKappaWealth-irtHrMICcuY9Lhjt",
       "publishedOn": null,
+      "durationSeconds": 60,
       "playerIds": [],
       "snapshots": [
         {
@@ -648,6 +663,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=l8FyHq6iuLk",
       "publishedOn": "2026-12-22",
+      "durationSeconds": 3796,
       "playerIds": [],
       "snapshots": [
         {
@@ -682,6 +698,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=NQacPJ3RMuk",
       "publishedOn": "2026-12-23",
+      "durationSeconds": 39721,
       "playerIds": [],
       "snapshots": [
         {
@@ -716,6 +733,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=oSDF7rPTzR4",
       "publishedOn": "2026-12-23",
+      "durationSeconds": 4900,
       "playerIds": [],
       "snapshots": [
         {
@@ -840,6 +858,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=7VwhWxg7EX0",
       "publishedOn": "2026-12-22",
+      "durationSeconds": 2422,
       "playerIds": [],
       "snapshots": [
         {
@@ -874,6 +893,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=bUji006fBmY",
       "publishedOn": "2026-12-22",
+      "durationSeconds": 2814,
       "playerIds": [],
       "snapshots": [
         {
@@ -908,6 +928,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=E720Ks4-JQ4",
       "publishedOn": "2026-12-22",
+      "durationSeconds": 2221,
       "playerIds": [],
       "snapshots": [
         {
@@ -942,6 +963,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=KgX1P5JokXs",
       "publishedOn": "2026-12-22",
+      "durationSeconds": 2207,
       "playerIds": [],
       "snapshots": [
         {
@@ -976,6 +998,7 @@
       "platform": "youtube",
       "url": "https://www.youtube.com/watch?v=8vKKJy21Ltk",
       "publishedOn": "2026-12-22",
+      "durationSeconds": 2889,
       "playerIds": [],
       "snapshots": [
         {
@@ -1010,6 +1033,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/FairSpinelessTardigradeSoBayed-eCxXGUZq1RQdZz7j",
       "publishedOn": null,
+      "durationSeconds": 60,
       "playerIds": [],
       "snapshots": [
         {
@@ -1039,6 +1063,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/SmallSpikyHumanKappa-9eMptU2JpfeSvPeM",
       "publishedOn": null,
+      "durationSeconds": 40,
       "playerIds": [],
       "snapshots": [
         {
@@ -1073,6 +1098,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/AlluringGrossSheepDoritosChip-rYFv5RFjshEXGRLf",
       "publishedOn": "2026-12-24",
+      "durationSeconds": 60,
       "playerIds": [],
       "snapshots": [
         {
@@ -1112,6 +1138,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/jerseyjerry/clip/FaintIntelligentHabaneroDxCat-cJIM2ga7sdH3e6o-",
       "publishedOn": "2026-12-24",
+      "durationSeconds": 54,
       "playerIds": [],
       "snapshots": [
         {
@@ -1151,6 +1178,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/connormook/clip/StylishPlacidDeerCurseLit-hwrC754yWuknUf0P",
       "publishedOn": "2026-12-21",
+      "durationSeconds": 40,
       "playerIds": [
         "cwadz"
       ],
@@ -1197,6 +1225,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/ojohnnyg/clip/OilyCrispyPenguinUnSane-5BvqZI78ZQq5zcXJ",
       "publishedOn": "2026-12-28",
+      "durationSeconds": 41,
       "playerIds": [
         "ojohnny"
       ],
@@ -1243,6 +1272,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/ojohnnyg/clip/PerfectTawdryGnatANELE--lFVjkRHBpbeYNlT",
       "publishedOn": "2026-12-28",
+      "durationSeconds": 12,
       "playerIds": [
         "ojohnny"
       ],
@@ -1284,6 +1314,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/ojohnnyg/clip/KitschyWimpyOtterEagleEye-xnCYf3KJeptwdnHP",
       "publishedOn": "2026-12-28",
+      "durationSeconds": 40,
       "playerIds": [
         "ojohnny"
       ],
@@ -1325,6 +1356,7 @@
       "platform": "twitch",
       "url": "https://www.twitch.tv/ojohnnyg/clip/SeductiveFaithfulMeerkatNononoCat-frWJvx6lWYgJZOaw",
       "publishedOn": "2026-12-29",
+      "durationSeconds": 15,
       "playerIds": [
         "ojohnny"
       ],

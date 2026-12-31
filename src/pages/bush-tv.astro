@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { sitePath } from '../base.js';
+import { tvLibrary } from '../media/tv-library.js';
+import '../styles/bush-tv.css';
+
+const videos = tvLibrary();
+const library = JSON.stringify(videos).replace(/</g, '\\u003c');
+---
+<Layout title="Bush TV">
+  <div class="tv" data-tv data-state="idle">
+    <section class="tv-set" aria-label="Bush TV player">
+      <div class="tv-rail">
+        <h1 class="tv-mark">Bush <span>TV</span></h1>
+        <p class="tv-notice" role="status" data-tv-notice></p>
+      </div>
+      <div class="tv-screen" data-tv-screen>
+        <div class="tv-stage" data-tv-stage></div>
+        <div class="tv-cover" data-tv-cover>
+          <p class="tv-mark" aria-hidden="true">Bush <span>TV</span></p>
+          <p data-tv-message>{videos.length} videos, shuffled and played back to back.</p>
+          <button class="tv-start" type="button" data-tv-start hidden>Start watching</button>
+          <noscript><p>Bush TV needs JavaScript. You can still <a href={sitePath('community/')}>browse the videos</a>.</p></noscript>
+        </div>
+      </div>
+      <div class="tv-panel">
+        <div class="tv-now">
+          <h2 data-tv-title>Nothing playing yet</h2>
+          <p><span data-tv-creator></span><a target="_blank" rel="noopener noreferrer" data-tv-source hidden></a></p>
+        </div>
+        <div class="tv-controls" role="group" aria-label="Bush TV controls">
+          <button type="button" data-tv-previous disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14L8 12zM5 5h2v14H5z"/></svg><span>Previous</span></button>
+          <button type="button" data-tv-next disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l11-7zM17 5h2v14h-2z"/></svg><span>Next</span></button>
+          <button type="button" data-tv-shuffle disabled><svg class="tv-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3c5 0 6 10 11 10h4M3 17h3c1.7 0 2.9-1.1 4-2.7M13.5 9.5C14.5 8 15.6 7 17 7h4M18 4l3 3-3 3M18 14l3 3-3 3"/></svg><span>Shuffle</span></button>
+          <button type="button" data-tv-fullscreen hidden><svg class="tv-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>Fullscreen</span></button>
+        </div>
+      </div>
+    </section>
+    <section class="tv-queue" aria-labelledby="tv-queue-title">
+      <div class="tv-queue-inner">
+        <h2 id="tv-queue-title">Up next</h2>
+        <ol data-tv-queue tabindex="0" aria-labelledby="tv-queue-title"></ol>
+      </div>
+    </section>
+  </div>
+  <script type="application/json" id="tv-library" set:html={library} is:inline></script>
+  <script>import '../scripts/bush-tv.js';</script>
+</Layout>

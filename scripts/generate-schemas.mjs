@@ -11,7 +11,7 @@ const map=object({id,number:{type:'integer',minimum:1},name:nullable(text),mode:
 const playerStat=object({playerId:id,mapId:nullable(id),metrics,status:choice('confirmed','incomplete'),sourceUrl:url,verifiedAt:timestamp,note:text},['playerId','mapId','metrics','status','sourceUrl','verifiedAt']);
 const common={id,status:choice('confirmed','incomplete'),verifiedAt:timestamp,sources:array(source,{minItems:1}),note:text};
 const eventDetails={location:text,onlineStatus:choice('online','in-person','hybrid'),bracketUrl:url,broadcastUrl:url};
-const playback={hasVideo:{type:'boolean'},aspectRatio:choice('9:16')};
+const playback={hasVideo:{type:'boolean'},aspectRatio:choice('9:16'),durationSeconds:{type:'integer',minimum:1}};
 const definitions={
  'events':[{title:text,region:text,startDate:nullable(date),endDate:nullable(date),startsAt:nullable(timestamp),timeZone:nullable(text),state:choice('scheduled','postponed','cancelled','completed'),bushParticipation:choice('confirmed','unconfirmed','not-entered'),...eventDetails},['title','startDate','endDate','startsAt','timeZone','state','bushParticipation']],
  'results':[{eventId:id,rosterId:id,opponent:nullable(text),playedOn:nullable(date),outcome:choice('win','loss','draw','forfeit-win','forfeit-loss','unknown'),score:nullable(score),maps:array(map),playerStats:array(playerStat),...eventDetails},['eventId','opponent','playedOn','outcome','score','maps','playerStats']],
