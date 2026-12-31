@@ -4,8 +4,8 @@ import { platformNames } from '../media/resolve.js';
 
 const root = document.querySelector('[data-tv]');
 const part = name => root.querySelector(`[data-tv-${name}]`);
-const [screen, stage, message, start, notice, title, creator, source, list, previous, next, shuffle, fullscreen] =
-  ['screen', 'stage', 'message', 'start', 'notice', 'title', 'creator', 'source', 'queue', 'previous', 'next', 'shuffle', 'fullscreen'].map(part);
+const [screen, stage, message, start, notice, title, creator, source, list, previous, next, shuffle, fullscreen, autoplay] =
+  ['screen', 'stage', 'message', 'start', 'notice', 'title', 'creator', 'source', 'queue', 'previous', 'next', 'shuffle', 'fullscreen', 'autoplay'].map(part);
 const queue = createQueue(JSON.parse(document.querySelector('#tv-library').textContent));
 
 const VISIBLE_QUEUE = 30;
@@ -20,7 +20,13 @@ const SESSION_KEY = 'bush-tv';
 const saveSession = () => { try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(queue.save())); } catch {} };
 const restoreSession = () => { try { return queue.restore(JSON.parse(sessionStorage.getItem(SESSION_KEY))); } catch { return false; } };
 
+// The visitor's only saved preference.
+const AUTOPLAY_KEY = 'bush-tv-autoplay';
+autoplay.checked = true;
+try { autoplay.checked = localStorage.getItem(AUTOPLAY_KEY) !== 'off'; } catch {}
+
 let unmount;
+let applyAutoplay; // Tells the current video that the switch changed.
 let failures = 0;
 let started = false; // True once playback has begun, so later videos may start by themselves.
 
@@ -38,6 +44,7 @@ const element = (tag, className, text) => {
 function stop() {
   unmount?.();
   unmount = null;
+  applyAutoplay = null;
   notice.replaceChildren();
 }
 
@@ -97,8 +104,7 @@ function hold(text, label) {
 }
 
 // Counts down a video that cannot report its own ending. The visitor can cancel it.
-function advanceAfter(seconds) {
-  const deadline = Date.now() + (seconds + LOAD_ALLOWANCE) * 1000;
+function advanceAt(deadline) {
   const time = element('span');
   const stay = element('button', '', 'Stay on this video');
   stay.type = 'button';
@@ -116,7 +122,10 @@ function advanceAfter(seconds) {
   time.setAttribute('aria-hidden', 'true'); // Otherwise announced every second.
   notice.replaceChildren(time, stay);
   tick();
-  return () => clearInterval(timer);
+  return () => {
+    clearInterval(timer);
+    notice.replaceChildren();
+  };
 }
 
 function play() {
@@ -166,11 +175,21 @@ function play() {
       started = true;
       failures = 0;
     }),
-    onEnded: live(advance),
+    onEnded: live(() => {
+      if (autoplay.checked) return advance();
+      applyAutoplay = () => { if (autoplay.checked) advance(); };
+    }),
     onAutoplayBlocked: live(() => hold('', started ? 'Continue watching' : 'Start watching')),
     onUntracked: live(() => {
       const seconds = item.seconds || (item.media.type === 'clip' ? CLIP_LIMIT : 0);
-      if (started && seconds) cancelTimer = advanceAfter(seconds);
+      if (!started || !seconds) return;
+      const deadline = Date.now() + (seconds + LOAD_ALLOWANCE) * 1000;
+      applyAutoplay = () => {
+        cancelTimer?.();
+        // Leave a moment to react when the switch is turned on after the clip has finished.
+        cancelTimer = autoplay.checked ? advanceAt(Math.max(deadline, Date.now() + 5000)) : null;
+      };
+      applyAutoplay();
     }),
   });
 }
@@ -188,6 +207,10 @@ start.addEventListener('click', () => {
 });
 next.addEventListener('click', () => { started = true; advance(); });
 previous.addEventListener('click', () => { started = true; queue.previous(); play(); });
+autoplay.addEventListener('change', () => {
+  try { localStorage.setItem(AUTOPLAY_KEY, autoplay.checked ? 'on' : 'off'); } catch {}
+  applyAutoplay?.();
+});
 shuffle.addEventListener('click', () => { queue.shuffle(); render(); });
 list.addEventListener('click', event => {
   const target = event.target.closest('button[data-id]');

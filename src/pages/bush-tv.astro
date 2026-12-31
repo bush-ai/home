@@ -29,6 +29,7 @@ const library = JSON.stringify(videos).replace(/</g, '\\u003c');
           <p><span data-tv-creator></span><a target="_blank" rel="noopener noreferrer" data-tv-source hidden></a></p>
         </div>
         <div class="tv-controls" role="group" aria-label="Bush TV controls">
+          <label class="tv-auto"><input type="checkbox" role="switch" checked data-tv-autoplay /><span>Autoplay next</span></label>
           <button type="button" data-tv-previous disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14L8 12zM5 5h2v14H5z"/></svg><span>Previous</span></button>
           <button type="button" data-tv-next disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l11-7zM17 5h2v14h-2z"/></svg><span>Next</span></button>
           <button type="button" data-tv-shuffle disabled><svg class="tv-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3c5 0 6 10 11 10h4M3 17h3c1.7 0 2.9-1.1 4-2.7M13.5 9.5C14.5 8 15.6 7 17 7h4M18 4l3 3-3 3M18 14l3 3-3 3"/></svg><span>Shuffle</span></button>

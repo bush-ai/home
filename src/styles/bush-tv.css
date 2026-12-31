@@ -38,6 +38,14 @@
 .tv-controls button:disabled { opacity:.38; cursor:default; }
 .tv-controls svg { width:21px; height:21px; fill:currentColor; }
 .tv-controls .tv-line { fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+.tv-auto { display:grid; justify-items:center; align-content:center; gap:3px; min-width:62px; min-height:48px; padding:6px; border-radius:8px; font-size:11px; white-space:nowrap; cursor:pointer; }
+.tv-auto:hover { background:color-mix(in srgb, var(--text) 9%, transparent); }
+.tv-auto input { appearance:none; position:relative; width:34px; height:18px; margin:2px 0 1px; border:2px solid var(--muted); border-radius:18px; cursor:pointer; }
+.tv-auto input::before { content:""; position:absolute; top:2px; left:2px; width:10px; height:10px; border-radius:50%; background:var(--muted); transition:transform .15s; }
+.tv-auto input:checked { border-color:var(--text); background:var(--text); }
+.tv-auto input:checked::before { transform:translateX(16px); background:var(--panel); }
+.tv-auto input:focus-visible { outline:2px solid var(--cyan); outline-offset:2px; }
+@media (prefers-reduced-motion:reduce) { .tv-auto input::before { transition:none; } }
 
 /* The queue takes its height from the set and scrolls inside it. */
 .tv-queue { position:relative; min-width:0; min-height:360px; }
@@ -67,7 +75,8 @@ button.tv-row:focus-visible { outline-offset:-2px; }
 @container (max-width:620px) {
   .tv-panel { flex-direction:column; align-items:stretch; }
   .tv-controls { justify-content:space-between; }
-  .tv-controls button { flex:1; }
+  .tv-controls > * { flex:1 1 auto; padding-inline:4px; }
+  .tv-controls :is(button,label) { min-width:0; }
 }
 @media (max-width:760px) {
   .tv { padding-top:12px; }
