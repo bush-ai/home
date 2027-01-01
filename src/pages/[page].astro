@@ -19,6 +19,8 @@ const {page}=Astro.params;
 const titles={events:'Events & results',roster:'The roster',stats:'Player statistics',media:'BushAI media',community:'Community',projects:'Projects'};
 
 const unique = (items) => [...new Map(recent(items).map(item => [socialIdentity(item.platform, item.url) || item.url, item])).values()];
+// X post IDs increase over time, so they order posts from the same day.
+const newestPost = (a, b) => (b.publishedOn || '').localeCompare(a.publishedOn || '') || b.id.localeCompare(a.id, 'en', { numeric: true });
 const clipIdentities = new Set(data.clips.map(item => socialIdentity(item.platform, item.url)).filter(Boolean));
 const communityFeed = recent([
   ...data.clips.map(item => ({ ...item, feedKind: 'clip' })),
@@ -72,44 +74,10 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
   {page === 'roster' && !data.rosters.some(r=>r.state === 'current') && <p class="muted">No current roster is available.</p>}
   {page === 'stats' && <StatsDashboard />}
   {page === 'media' && <>
-    <div class="filters media-sort" role="group" aria-label="Sort media" hidden><button type="button" data-media-sort="newest" aria-pressed="true">Newest</button><button type="button" data-media-sort="month" aria-pressed="false">Popular this month</button><button type="button" data-media-sort="views" aria-pressed="false">Most viewed all time</button></div>
-    <p class="muted media-sort-note">Popular this month ranks posts from the last 30 days by their recorded views. Counts are snapshots, not live.</p>
     <ViewSwitch />
-    <div class="grid media-grid" id="bushai-media">{unique(data.media).map(m=>{
-      const engagement = [...(m.snapshots || [])].filter(s => s.views != null).sort((a,b) => b.observedAt.localeCompare(a.observedAt))[0];
-      const likes = [...(m.snapshots || [])].filter(s => s.likes != null).sort((a,b) => b.observedAt.localeCompare(a.observedAt))[0];
-      return <article class="item media" data-date={m.publishedOn || ''} data-views={engagement?.views ?? ''}><Thumbnail item={m} /><span class="tag">{m.publishedOn||'Date unavailable'}</span>
+    <div class="grid media-grid" id="bushai-media">{unique(data.media).sort(newestPost).map(m=><article class="item media"><Thumbnail item={m} /><span class="tag">{m.publishedOn||'Date unavailable'}</span>
         <h3><MediaLink item={m} class="title" mark>{m.title}</MediaLink></h3><p>{m.summary}</p>
-        {engagement && <p class="media-engagement"><span>{engagement.views.toLocaleString('en-US')} views <small>&#183; {engagement.observedAt.slice(0,10)}</small></span>{likes && <span aria-label={`${likes.likes.toLocaleString('en-US')} likes, observed ${likes.observedAt.slice(0,10)}`} title={`Likes observed ${likes.observedAt.slice(0,10)}`}><span aria-hidden="true">&#9829;</span> {likes.likes.toLocaleString('en-US')}</span>}</p>}
-      </article>})}</div><p id="media-empty" hidden>No posts from the last 30 days.</p>
-    <script>
-      const controls = document.querySelector('.media-sort');
-      const grid = document.querySelector('#bushai-media');
-      const empty = document.querySelector('#media-empty');
-      if (controls && grid && empty) {
-        controls.hidden = false;
-        const cards = [...grid.querySelectorAll('.media')];
-        const byDate = (a, b) => (b.dataset.date || '').localeCompare(a.dataset.date || '');
-        const byViews = (a, b) => {
-          const av = a.dataset.views === '' ? null : Number(a.dataset.views);
-          const bv = b.dataset.views === '' ? null : Number(b.dataset.views);
-          return av === null ? (bv === null ? byDate(a,b) : 1) : bv === null ? -1 : bv - av || byDate(a,b);
-        };
-        controls.querySelectorAll('button').forEach(button => button.addEventListener('click', () => {
-          const mode = button.dataset.mediaSort;
-          const today = new Date();
-          const end = today.toISOString().slice(0,10);
-          today.setUTCDate(today.getUTCDate() - 29);
-          const start = today.toISOString().slice(0,10);
-          controls.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-          cards.sort(mode === 'newest' ? byDate : byViews).forEach(card => {
-            card.hidden = mode === 'month' && (!card.dataset.date || card.dataset.date < start || card.dataset.date > end);
-            grid.append(card);
-          });
-          empty.hidden = cards.some(card => !card.hidden);
-        }));
-      }
-    </script>
+      </article>)}</div>
   </>}
   {page === 'community' && <>
     <div class="filters community-filters" role="group" aria-label="Filter community by platform" hidden><button type="button" data-community-platform="all" aria-pressed="true">All</button><button type="button" data-community-platform="x" aria-pressed="false">X</button><button type="button" data-community-platform="youtube" aria-pressed="false">YouTube</button><button type="button" data-community-platform="twitch" aria-pressed="false">Twitch</button></div>

@@ -2,15 +2,15 @@
 
 - **Status:** In Progress
 - **Created:** 2026-12-27
-- **Last updated:** 2026-12-27
+- **Last updated:** 2026-12-31
 
 ## Current summary
 
-Nick requested one combined BushAI media gallery, defaulting to newest, with popular in the past 30 days and most viewed all time. Show recorded views and a small likes count when available, with observation dates. Keep video/story metadata and existing collection contracts for future use; no scraper changes are requested.
+BushAI Media shows every post newest first, without view or like counts or popularity sorting. Do not refresh engagement for posts that are already collected. New posts may keep counts seen in the same lookup, and all existing snapshots stay in the data. This replaces the Dec. 27 sorting and snapshot-refresh decisions below. The "NEXT!" removal still applies.
 
 ## Open questions or tasks
 
-- Review and publish the site changes when authorized.
+- Owner review of the simplified page.
 
 ## Discussion
 
@@ -25,3 +25,7 @@ Nick deleted the BushAI X post "NEXT!" (ID `x-2133346265077600480`, dated 2026-1
 ### 2026-12-27 12:10 UTC-05:00 | Codex | Decision
 
 Nick prefers agent-led collection and static deployments, with no site API integrations. During BushAI media handoffs, refresh verified view snapshots when convenient to support the media sorts; retain prior values and their dates when fresh counts are unavailable. Do not require additional Community engagement collection for the platform filters; existing community metrics may be retained when already collected.
+
+### 2026-12-31 14:15 ET | Claude Code | Decision
+
+The owner asked for a chronological Media page so collection can be incremental. Removed the counts, sorts and related code. Data files, schemas, Community, Bush TV and the retention policy are unchanged.

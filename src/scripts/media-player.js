@@ -1,5 +1,6 @@
 import { adapters } from '../media/adapters.js';
 import { isVideo, platformNames } from '../media/resolve.js';
+import { openModal, setupModal } from './modal.js';
 
 let ui;
 let unmount;
@@ -18,20 +19,8 @@ function build() {
     <div class="player-message" role="status"></div>`;
   const [source, close, stage, message] = ['.player-source', '.player-close', '.player-stage', '.player-message'].map(name => dialog.querySelector(name));
 
-  close.addEventListener('click', () => dialog.close());
-  // Clicks on the backdrop target the dialog itself. Ignore drags that began inside it.
-  let pressedBackdrop = false;
-  dialog.addEventListener('pointerdown', event => { pressedBackdrop = event.target === dialog; });
-  dialog.addEventListener('click', event => {
-    event.stopPropagation();
-    if (event.target === dialog && pressedBackdrop) dialog.close();
-  });
-  // Keep Escape from also closing the search panel or menu behind the player.
-  dialog.addEventListener('keydown', event => event.stopPropagation());
-  dialog.addEventListener('close', () => {
-    clear();
-    unlockScroll();
-  });
+  setupModal(dialog, close);
+  dialog.addEventListener('close', clear);
   document.body.append(dialog);
   return { dialog, source, stage, message };
 }
@@ -39,19 +28,6 @@ function build() {
 function clear() {
   unmount?.();
   unmount = null;
-}
-
-function lockScroll() {
-  const root = document.documentElement;
-  const width = root.clientWidth;
-  root.classList.add('player-open');
-  // Fill the space left by a classic scrollbar so the page does not shift.
-  document.body.style.paddingRight = `${root.clientWidth - width}px`;
-}
-
-function unlockScroll() {
-  document.documentElement.classList.remove('player-open');
-  document.body.style.paddingRight = '';
 }
 
 export function openPlayer(media, title) {
@@ -80,10 +56,7 @@ export function openPlayer(media, title) {
     render?.();
   };
 
-  if (!dialog.open) {
-    lockScroll();
-    dialog.showModal();
-  }
+  openModal(dialog);
   const cleanup = adapters[media.provider](target, media, {
     theme: document.documentElement.dataset.theme === 'light' ? 'light' : 'dark',
     signal: controller.signal,
