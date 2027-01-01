@@ -40,17 +40,17 @@
     {
       "id": "youtube-o8joujvpteo",
       "status": "confirmed",
-      "verifiedAt": "2027-01-01T04:15:26Z",
+      "verifiedAt": "2027-01-01T04:39:08Z",
       "sources": [
         {
           "url": "https://www.youtube.com/watch?v=O8jouJvPtEo",
-          "checkedAt": "2027-01-01T04:15:26Z",
+          "checkedAt": "2027-01-01T04:39:08Z",
           "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
         },
         {
-          "url": "https://i.ytimg.com/vi/O8jouJvPtEo/hqdefault.jpg",
-          "checkedAt": "2027-01-01T04:15:26Z",
-          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+          "url": "https://i.ytimg.com/vi/O8jouJvPtEo/sddefault.jpg",
+          "checkedAt": "2027-01-01T04:39:08Z",
+          "label": "Largest available video thumbnail, 640x480; HTTP 200 image/jpeg."
         }
       ],
       "title": "Lu After Dark",
@@ -61,14 +61,14 @@
       "snapshots": [
         {
           "sourceUrl": "https://www.youtube.com/watch?v=O8jouJvPtEo",
-          "observedAt": "2027-01-01T04:15:26Z",
+          "observedAt": "2027-01-01T04:39:08Z",
           "views": 0
         }
       ],
       "thumbnail": {
-        "url": "https://i.ytimg.com/vi/O8jouJvPtEo/hqdefault.jpg",
+        "url": "https://i.ytimg.com/vi/O8jouJvPtEo/sddefault.jpg",
         "sourceUrl": "https://www.youtube.com/watch?v=O8jouJvPtEo",
-        "verifiedAt": "2027-01-01T04:15:26Z"
+        "verifiedAt": "2027-01-01T04:39:08Z"
       },
       "playerIds": [],
       "note": "Video library: highlights. Channel: It's Bush AI."

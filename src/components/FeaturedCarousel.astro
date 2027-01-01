@@ -33,7 +33,7 @@ const visibleSlides = slides.slice(0, 5);
 ---
 {visibleSlides.length > 0 && <section class="spot" aria-label="Spotlight">
     {visibleSlides.map((slide, index) => <article>
-      <div class="pic">
+      <div class:list={['pic', { 'pic-youtube': index === 0 && slide.media?.provider === 'youtube' }]}>
         {slide.image && <img src={slide.image} alt="" loading={index === 0 ? 'eager' : 'lazy'} style={slide.focus} onerror="this.hidden=true" />}
         {slide.media
           ? <MediaLink item={slide.item} class="spot-play" aria-label={`${isVideo(slide.media) ? 'Play' : 'View'} ${slide.title}`}>{isVideo(slide.media) && <PlayBadge />}</MediaLink>

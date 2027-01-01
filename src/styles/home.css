@@ -36,6 +36,7 @@
 .spot article:not(:first-child) p { display:none; }
 .spot article:first-child { grid-row:span 2; margin-right:clamp(12px,.9vw,18px); }
 .spot article:first-child .pic { flex:none; aspect-ratio:2.1; }
+.spot article:first-child .pic-youtube { background:none; & img { width:85%; height:auto; aspect-ratio:16/9; margin:auto; } & .play-badge { left:calc(7.5% + 20px); } }
 .spot article:first-child h2 { min-height:0; margin:18px 0 8px; font:900 clamp(38px,3.6vw,72px)/.95 var(--display); letter-spacing:-.008em; word-spacing:.06em; text-transform:uppercase; text-wrap:balance; }
 .spot article:first-child p { max-width:66ch; color:var(--muted); font-size:17px; }
 .spot article:first-child .play-badge { left:20px; bottom:20px; width:56px; height:56px; & svg { width:20px; height:20px; margin-left:3px; } }
