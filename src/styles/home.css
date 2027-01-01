@@ -1,11 +1,16 @@
-/* Score and schedule strip */
-.ticker { display:flex; padding:0 var(--pad); border-block:1px solid var(--line); background:var(--panel); }
-.ticker a { flex:1 1 auto; display:grid; align-content:center; min-height:90px; padding:10px 20px; border-right:1px solid var(--line); white-space:nowrap; }
+/* Spacing shared by the homepage sections. This file loads on the homepage only. */
+main { --space-section:72px; --space-head:28px; --space-row:28px; --space-caption:14px; }
+main > .section { padding-top:var(--space-section); }
+main .head { align-items:last baseline; margin-bottom:var(--space-head); }
+
+/* Score and schedule strip. Every column shares the same three rows. */
+.ticker { display:flex; padding:16px var(--pad); border-block:1px solid var(--line); background:var(--panel); }
+.ticker a { flex:1 1 auto; display:grid; grid-template-rows:20px 26px 22px; align-items:center; padding:0 20px; border-right:1px solid var(--line); white-space:nowrap; }
 .ticker a:first-child { padding-left:0; }
 .ticker a:last-child { border:0; padding-right:0; }
-.ticker small { font-size:13px; font-weight:500; }
+.ticker small { font-size:13px; line-height:1; }
 .ticker :is(strong,b) { font-family:var(--display); text-transform:uppercase; letter-spacing:-.008em; word-spacing:.06em; }
-.ticker strong { font-size:26px; line-height:1.1; }
+.ticker strong { font-size:26px; line-height:1; }
 .ticker a > span { font-size:14px; font-weight:600; line-height:1.35; }
 .ticker .next strong { color:var(--cyan); }
 .ticker a:hover > span { color:var(--pink); }
@@ -15,7 +20,7 @@
 .final b { font-size:23px; line-height:1.05; }
 
 /* Roster banner. Columns match the content grid and the outer panels run on to the screen edges. */
-.pano { --h:clamp(200px,max(120px + 11.9vw,30vw - 228px),560px); --col:calc((100% - 2*var(--pad))/var(--n)); display:flex; overflow:hidden; }
+.pano { --h:clamp(200px,max(120px + 11.9vw,30vw - 228px),560px); --col:calc((100% - 2*var(--pad))/var(--n)); display:flex; margin-top:20px; overflow:hidden; }
 .pano > a { flex:0 0 var(--col); min-width:0; }
 .pano > a:first-child { flex-basis:calc(var(--col) + var(--pad)); }
 .pano > a:last-child { flex:1; }
@@ -27,22 +32,24 @@
 .pano a:hover strong { color:var(--pink); }
 
 /* Spotlight: one lead story, and the rest in rows that end level with it. */
-.spot { display:grid; grid-template-columns:minmax(0,2.5fr) minmax(0,1fr) minmax(0,1fr); grid-template-rows:1fr 1fr; gap:22px var(--gap); padding-top:36px; }
+.spot { display:grid; grid-template-columns:minmax(0,2.5fr) minmax(0,1fr) minmax(0,1fr); grid-template-rows:1fr 1fr; gap:var(--space-row) var(--gap); padding-top:52px; }
 .spot article { display:flex; flex-direction:column; min-width:0; }
 .spot .pic { flex:1; aspect-ratio:auto; min-height:150px; background:linear-gradient(115deg,var(--purple),#ff2d91); }
 .spot-play { position:absolute; inset:0; }
 .spot-play:focus-visible { outline-offset:-4px; }
-.spot h2 { min-height:2.56em; margin-top:10px; font:700 clamp(17px,1vw,20px)/1.28 Inter,Arial,sans-serif; letter-spacing:-.02em; word-spacing:normal; text-transform:none; text-wrap:wrap; }
+.spot h2 { min-height:2.56em; margin-top:var(--space-caption); font:700 clamp(17px,1vw,20px)/1.28 Inter,Arial,sans-serif; letter-spacing:-.02em; word-spacing:normal; text-transform:none; text-wrap:wrap; }
 .spot article:not(:first-child) p { display:none; }
 .spot article:first-child { grid-row:span 2; margin-right:clamp(12px,.9vw,18px); }
 .spot article:first-child .pic { flex:none; aspect-ratio:2.1; }
 .spot article:first-child .pic-youtube { background:none; & img { width:85%; height:auto; aspect-ratio:16/9; margin:auto; } & .play-badge { left:calc(7.5% + 20px); } }
-.spot article:first-child h2 { min-height:0; margin:18px 0 8px; font:900 clamp(38px,3.6vw,72px)/.95 var(--display); letter-spacing:-.008em; word-spacing:.06em; text-transform:uppercase; text-wrap:balance; }
+.spot article:first-child h2 { min-height:0; margin:16px 0 8px; font:900 clamp(38px,3.6vw,72px)/.95 var(--display); letter-spacing:-.008em; word-spacing:.06em; text-transform:uppercase; text-wrap:balance; }
 .spot article:first-child p { max-width:66ch; color:var(--muted); font-size:17px; }
+/* Keep the words level with the inset YouTube picture. */
+.spot article:first-child .pic-youtube ~ :is(h2,p) { margin-inline:7.5%; }
 .spot article:first-child .play-badge { left:20px; bottom:20px; width:56px; height:56px; & svg { width:20px; height:20px; margin-left:3px; } }
 
 /* Bush TV */
-.tv-band { display:grid; grid-template-columns:calc(var(--pad) + clamp(330px,20vw,440px)) minmax(0,1fr); height:clamp(332px,calc(212px + 8.3vw),420px); margin-top:48px; overflow:hidden; background:var(--purple); color:#fff; }
+.tv-band { display:grid; grid-template-columns:calc(var(--pad) + clamp(330px,20vw,440px)) minmax(0,1fr); height:clamp(332px,calc(212px + 8.3vw),420px); margin-top:60px; overflow:hidden; background:var(--purple); color:#fff; }
 .tv-band > div { align-self:center; padding-left:var(--pad); }
 .tv-band h2 { font-size:clamp(72px,5vw,104px); white-space:nowrap; }
 .tv-band p { max-width:290px; margin:12px 0 22px; font-size:17px; font-weight:600; }
@@ -57,35 +64,36 @@
 /* Schedule */
 .sched { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,3fr); gap:clamp(40px,3.6vw,72px); }
 .season { display:flex; flex-direction:column; }
-.next-date { display:grid; padding-bottom:26px; }
+.next-date { display:grid; padding-bottom:36px; }
 .next-date strong { font:900 clamp(80px,5.8vw,116px)/.95 var(--display); letter-spacing:-.02em; word-spacing:.06em; text-transform:uppercase; color:var(--cyan); white-space:nowrap; }
-.next-date span { margin-top:10px; font-size:19px; font-weight:700; letter-spacing:-.02em; line-height:1.3; }
-.next-date small { margin-top:3px; }
-.season h3 { padding:20px 0 8px; border-top:1px solid var(--line); }
-.season :is(th,td) { padding:11px 0; }
+.next-date span { margin-top:14px; font-size:19px; font-weight:700; letter-spacing:-.02em; line-height:1.3; }
+.next-date small { margin-top:6px; }
+.season h3 { padding:28px 0 10px; border-top:1px solid var(--line); }
+.season :is(th,td) { padding:12px 0; vertical-align:middle; }
+.season th { line-height:1.3; }
 .season th a:hover { color:var(--pink); }
 .season td { font:900 28px/.95 var(--display); text-align:right; }
-.season > small { margin-top:10px; }
+.season > small { margin-top:14px; }
 
 /* Community and The Cord */
-.two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(48px,4.5vw,92px); margin-top:60px; padding:60px var(--pad); background:var(--band); }
-.fresh { display:grid; gap:16px; }
-.fresh article { display:grid; grid-template-columns:clamp(176px,10.6vw,214px) minmax(0,1fr); gap:22px; align-items:center; }
+.two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(48px,5vw,96px); margin-top:var(--space-section); padding:var(--space-section) var(--pad); background:var(--band); }
+.fresh { display:grid; gap:var(--space-row); }
+.fresh article { display:grid; grid-template-columns:clamp(176px,10.6vw,214px) minmax(0,1fr); gap:22px; align-items:start; }
 .fresh article:not(:has(.pic)) { grid-template-columns:minmax(0,1fr); }
 .fresh h3 { font-size:19px; }
-.fresh p { overflow:hidden; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; margin:4px 0 5px; color:var(--muted); font-size:15px; line-height:1.45; }
+.fresh p { overflow:hidden; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; max-width:60ch; margin:6px 0 8px; color:var(--muted); font-size:15px; line-height:1.5; }
 .fresh small { display:block; }
-.cord-line { margin-bottom:26px; font-size:clamp(30px,2.1vw,40px); line-height:1.02; color:var(--pink); }
-.cord > div:not(.head) { display:grid; grid-template-columns:1fr 1fr; gap:26px clamp(30px,2.6vw,52px); margin-bottom:22px; }
+.cord-line { margin-bottom:var(--space-head); font-size:clamp(30px,2.1vw,40px); line-height:1.02; color:var(--pink); }
+.cord > div:not(.head) { display:grid; grid-template-columns:1fr 1fr; gap:32px clamp(32px,2.8vw,56px); margin-bottom:var(--space-row); }
 .cord h3 { font-size:clamp(18px,1vw,20px); }
-.cord article p { max-width:60ch; margin-top:6px; color:var(--muted); font-size:clamp(16px,.9vw,18px); line-height:1.55; }
+.cord article p { max-width:60ch; margin-top:8px; color:var(--muted); font-size:clamp(16px,.9vw,18px); line-height:1.6; }
 
 /* Projects */
-.made { --ph:clamp(140px,10vw,210px); display:grid; grid-template-columns:2fr 1fr 1fr; gap:10px 12px; }
+.made { --ph:clamp(140px,10vw,210px); display:grid; grid-template-columns:2fr 1fr 1fr; gap:16px var(--gap); }
 .made article { display:flex; flex-direction:column; min-width:0; }
 .made article:first-child { grid-row:span 2; }
 .made .pic { flex:1 1 var(--ph); aspect-ratio:auto; min-height:var(--ph); }
-.made h3 { padding:10px 0 12px; }
+.made h3 { padding:var(--space-caption) 0 8px; }
 
 @media (min-width:1650px) { .tv-band ul { grid-template-columns:repeat(4,1fr); } .tv-band li:nth-child(n+7) { display:block; } }
 @media (min-width:1081px) and (max-width:1380px) { .two h2 { font-size:40px; white-space:nowrap; } .cord-line { font-size:27px; } }
@@ -95,6 +103,7 @@
   .ticker .final { min-width:200px; }
 }
 @media (max-width:1080px) {
+  main { --space-section:64px; }
   .sched, .two { grid-template-columns:minmax(0,1fr); }
   .spot { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:none; }
   .spot .pic { flex:none; aspect-ratio:16/9; min-height:0; }
@@ -104,20 +113,20 @@
   .tv-band li:nth-child(n+5) { display:none; }
 }
 @media (max-width:700px) {
-  .pano { --h:158px; --col:50%; flex-wrap:wrap; }
+  main { --space-section:52px; --space-head:24px; --space-row:24px; --space-caption:12px; }
+  .pano { --h:158px; margin-top:16px; --col:50%; flex-wrap:wrap; }
   .pano > a, .pano > a:first-child, .pano > a:last-child { flex:0 0 50%; }
   .pano a:nth-child(odd) .shot { margin-left:-40px; border:0; }
   .pano a:nth-child(even) .shot { margin-right:-40px; }
   .pano strong { padding:10px 8px 18px; font-size:28px; }
   .pano a:nth-child(odd) strong { padding-left:var(--pad); }
-  .spot { padding-top:16px; }
+  .spot { padding-top:24px; }
   .spot h2 { min-height:0; font-size:15px; }
   .spot article:first-child h2 { margin-top:14px; font-size:44px; }
-  .tv-band { display:block; height:auto; }
+  .tv-band { display:block; height:auto; margin-top:var(--space-section); }
   .tv-band > div { padding:30px var(--pad) 24px; }
   .tv-band h2 { font-size:64px; }
   .tv-band ul { height:220px; margin:0 -26px; }
-  .two { margin-top:48px; padding-block:48px; }
   .fresh article { grid-template-columns:136px minmax(0,1fr); gap:14px; align-items:start; }
   .fresh h3 { font-size:16px; }
   .fresh p { display:none; }
