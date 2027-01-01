@@ -9,12 +9,12 @@ const library = JSON.stringify(videos).replace(/</g, '\\u003c');
 ---
 <Layout title="Bush TV">
   <div class="tv" data-tv data-state="idle">
-    <section class="tv-set" aria-label="Bush TV player">
+    <section class="tv-set" data-tv-set aria-label="Bush TV player">
       <div class="tv-rail">
         <h1 class="tv-mark">Bush <span>TV</span></h1>
         <p class="tv-notice" role="status" data-tv-notice></p>
       </div>
-      <div class="tv-screen" data-tv-screen>
+      <div class="tv-screen">
         <div class="tv-stage" data-tv-stage></div>
         <div class="tv-cover" data-tv-cover>
           <p class="tv-mark" aria-hidden="true">Bush <span>TV</span></p>
@@ -33,7 +33,7 @@ const library = JSON.stringify(videos).replace(/</g, '\\u003c');
           <button type="button" data-tv-previous disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5v14L8 12zM5 5h2v14H5z"/></svg><span>Previous</span></button>
           <button type="button" data-tv-next disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l11-7zM17 5h2v14h-2z"/></svg><span>Next</span></button>
           <button type="button" data-tv-shuffle disabled><svg class="tv-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3c5 0 6 10 11 10h4M3 17h3c1.7 0 2.9-1.1 4-2.7M13.5 9.5C14.5 8 15.6 7 17 7h4M18 4l3 3-3 3M18 14l3 3-3 3"/></svg><span>Shuffle</span></button>
-          <button type="button" data-tv-fullscreen hidden><svg class="tv-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>Fullscreen</span></button>
+          <button type="button" data-tv-fullscreen data-enter="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" data-exit="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5" hidden><svg class="tv-line" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>Fullscreen</span></button>
         </div>
       </div>
     </section>

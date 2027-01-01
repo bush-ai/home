@@ -4,8 +4,8 @@ import { platformNames } from '../media/resolve.js';
 
 const root = document.querySelector('[data-tv]');
 const part = name => root.querySelector(`[data-tv-${name}]`);
-const [screen, stage, message, start, notice, title, creator, source, list, previous, next, shuffle, fullscreen, autoplay] =
-  ['screen', 'stage', 'message', 'start', 'notice', 'title', 'creator', 'source', 'queue', 'previous', 'next', 'shuffle', 'fullscreen', 'autoplay'].map(part);
+const [stage, message, start, notice, title, creator, source, list, previous, next, shuffle, fullscreen, autoplay] =
+  ['stage', 'message', 'start', 'notice', 'title', 'creator', 'source', 'queue', 'previous', 'next', 'shuffle', 'fullscreen', 'autoplay'].map(part);
 const queue = createQueue(JSON.parse(document.querySelector('#tv-library').textContent));
 
 const VISIBLE_QUEUE = 30;
@@ -221,12 +221,25 @@ list.addEventListener('click', event => {
   next.focus({ preventScroll: true }); // The chosen row has moved.
 });
 
-// The screen goes fullscreen rather than the video, so it stays that way between videos.
+// The whole set goes fullscreen, not just the video. It stays that way between videos and keeps its
+// controls, including the way out: a video frame takes every click, so nothing over it could be relied on.
 if (document.fullscreenEnabled) {
+  const set = part('set');
+  const isFullscreen = () => document.fullscreenElement === set;
   fullscreen.hidden = false;
   fullscreen.addEventListener('click', () => {
-    if (document.fullscreenElement) document.exitFullscreen();
-    else screen.requestFullscreen().catch(() => {});
+    (isFullscreen() ? document.exitFullscreen() : set.requestFullscreen()).catch(() => {});
+  });
+  // Escape and the players' own buttons change this too, so follow the browser rather than the click.
+  document.addEventListener('fullscreenchange', () => {
+    // Pressing a player's own button while the set is fullscreen covers these controls, and the player
+    // is not told it is fullscreen, so its button cannot undo it. Treat that press as leaving.
+    if (!isFullscreen() && set.matches(':fullscreen')) {
+      document.exitFullscreen().then(() => document.fullscreenElement && document.exitFullscreen()).catch(() => {});
+      return;
+    }
+    fullscreen.querySelector('span').textContent = isFullscreen() ? 'Exit fullscreen' : 'Fullscreen';
+    fullscreen.querySelector('path').setAttribute('d', fullscreen.dataset[isFullscreen() ? 'exit' : 'enter']);
   });
 }
 
