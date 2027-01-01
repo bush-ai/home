@@ -15,7 +15,7 @@ BushAI looks like a professional sports publication: black or warm off-white pag
 
 **Type.** The wordmark and display type are static cuts of Archivo in `src/fonts/`, licensed in `public/archivo-license.txt`. The condensed cut is for page and section headings, lead stories, names, dates and scores. Everything else is Inter, including supporting headlines, copy and controls. Body copy is 16px and nothing readable goes below 13px.
 
-**Layout.** `--pad` is the side margin for every section and already widens with the screen. Use `.bleed` for parts that reach the screen edges. Sections are separated by space and thin rules, not boxed cards, glows or shadows. Corners are square, except for the main action pill. `--lean` is the only slant angle. Breakpoints are 1080px and 700px. Community and Media use equal cards in `.wall`, newest first. The Bush TV player keeps a slim dark frame in both themes.
+**Layout.** `--pad` is the side margin for every section and already widens with the screen. Use `.bleed` for parts that reach the screen edges. The `--space-*` tokens set the vertical rhythm between sections, under headings, between rows and under pictures, and tighten on smaller screens. Sections are separated by space and thin rules, not boxed cards, glows or shadows. Corners are square, except for the main action pill. `--lean` is the only slant angle. Breakpoints are 1080px and 700px. Community and Media use equal cards in `.wall`, newest first. The Bush TV player keeps a slim dark frame in both themes.
 
 **Pictures.** Files in `public/portraits`, `public/creators` and `public/project-thumbnails` are resized during the build, so add them at full size. `src/image-focus.json` holds optional framing:
 
