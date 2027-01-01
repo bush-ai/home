@@ -2,6 +2,519 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "youtube-z0jitl9ulyw",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:26Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=z0jItl9uLYw",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/z0jItl9uLYw/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "I didn’t hear no bell.",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=z0jItl9uLYw",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 85,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=z0jItl9uLYw",
+          "observedAt": "2027-01-01T04:15:26Z",
+          "views": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/z0jItl9uLYw/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=z0jItl9uLYw",
+        "verifiedAt": "2027-01-01T04:15:26Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-o8joujvpteo",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:26Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=O8jouJvPtEo",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/O8jouJvPtEo/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Lu After Dark",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=O8jouJvPtEo",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 50,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=O8jouJvPtEo",
+          "observedAt": "2027-01-01T04:15:26Z",
+          "views": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/O8jouJvPtEo/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=O8jouJvPtEo",
+        "verifiedAt": "2027-01-01T04:15:26Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-ekzcpwetxq0",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:26Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=EKzcPwETXq0",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/EKzcPwETXq0/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Burn This Shit Down",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=EKzcPwETXq0",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 113,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=EKzcPwETXq0",
+          "observedAt": "2027-01-01T04:15:26Z",
+          "views": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/EKzcPwETXq0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=EKzcPwETXq0",
+        "verifiedAt": "2027-01-01T04:15:26Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-xibfksmm-6c",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:26Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=xIbfKSmm_6c",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xIbfKSmm_6c/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Bush Fly Together",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=xIbfKSmm_6c",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 96,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=xIbfKSmm_6c",
+          "observedAt": "2027-01-01T04:15:26Z",
+          "views": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/xIbfKSmm_6c/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=xIbfKSmm_6c",
+        "verifiedAt": "2027-01-01T04:15:26Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-he6ytyb4tyc",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:26Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=he6ytYb4tyc",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/he6ytYb4tyc/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:26Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "COMË N GO",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=he6ytYb4tyc",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 104,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=he6ytYb4tyc",
+          "observedAt": "2027-01-01T04:15:26Z",
+          "views": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/he6ytYb4tyc/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=he6ytYb4tyc",
+        "verifiedAt": "2027-01-01T04:15:26Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-4aa29cdgvyy",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:28Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=4AA29CdgVyY",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/4AA29CdgVyY/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "2026: A Year in the Bush",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=4AA29CdgVyY",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 111,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=4AA29CdgVyY",
+          "observedAt": "2027-01-01T04:15:28Z",
+          "views": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/4AA29CdgVyY/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=4AA29CdgVyY",
+        "verifiedAt": "2027-01-01T04:15:28Z"
+      },
+      "playerIds": [],
+      "note": "Video library: coverage. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-b9wncpa3784",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:28Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=B9wNCPa3784",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/B9wNCPa3784/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Sweggy gets his shot in Bush scrims.",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=B9wNCPa3784",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 128,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=B9wNCPa3784",
+          "observedAt": "2027-01-01T04:15:28Z",
+          "views": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/B9wNCPa3784/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=B9wNCPa3784",
+        "verifiedAt": "2027-01-01T04:15:28Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-1btclzzq-zs",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:31Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=1bTclZZQ-Zs",
+          "checkedAt": "2027-01-01T04:15:31Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/1bTclZZQ-Zs/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:31Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "WHERE DID THE BALL GO?",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=1bTclZZQ-Zs",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 30,
+      "aspectRatio": "9:16",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=1bTclZZQ-Zs",
+          "observedAt": "2027-01-01T04:15:31Z",
+          "views": 7
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/1bTclZZQ-Zs/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=1bTclZZQ-Zs",
+        "verifiedAt": "2027-01-01T04:15:31Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Scope: challengers. Channel: DeepN The Bush."
+    },
+    {
+      "id": "youtube-ezk3bvkodeg",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:31Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=eZK3bvKodeg",
+          "checkedAt": "2027-01-01T04:15:31Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/eZK3bvKodeg/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:31Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "SPICYxNUGGETS ON oJOHNNY",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=eZK3bvKodeg",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 26,
+      "aspectRatio": "9:16",
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=eZK3bvKodeg",
+          "observedAt": "2027-01-01T04:15:31Z",
+          "views": 27
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/eZK3bvKodeg/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=eZK3bvKodeg",
+        "verifiedAt": "2027-01-01T04:15:31Z"
+      },
+      "playerIds": [
+        "ojohnny"
+      ],
+      "note": "Video library: highlights. Channel: DeepN The Bush."
+    },
+    {
+      "id": "twitch-sparklingmuddytoadanele-sfd2e88txkkwavs2",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:08Z",
+      "sources": [
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/SparklingMuddyToadANELE-sFD2e88txkkwaVS2",
+          "checkedAt": "2027-01-01T04:15:08Z",
+          "label": "Exact Twitch clip page HTTP 200; player playback not tested."
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2027-01-01T04:15:08Z",
+          "label": "Clip listing title, date, duration, views and exact thumbnail association."
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9db4b24b-5637-48aa-b68c-85a47c8615b4/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2027-01-01T04:15:08Z",
+          "label": "Exact associated JPEG thumbnail HTTP 200."
+        }
+      ],
+      "title": "Qualifier route",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/SparklingMuddyToadANELE-sFD2e88txkkwaVS2",
+      "publishedOn": "2026-12-31",
+      "playerIds": [],
+      "snapshots": [
+        {
+          "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "observedAt": "2027-01-01T04:15:08Z",
+          "views": 19
+        }
+      ],
+      "durationSeconds": 47,
+      "note": "Video library: coverage. Channel: Jersey Jerry.",
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9db4b24b-5637-48aa-b68c-85a47c8615b4/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2027-01-01T04:15:08Z"
+      }
+    },
+    {
+      "id": "youtube-xriafbpwu6s",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:28Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=XrIaFBpwU6s",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/XrIaFBpwU6s/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Bush vs Huntsmen Cup 2",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=XrIaFBpwU6s",
+      "publishedOn": "2026-11-22",
+      "durationSeconds": 100,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=XrIaFBpwU6s",
+          "observedAt": "2027-01-01T04:15:28Z",
+          "views": 7
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/XrIaFBpwU6s/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=XrIaFBpwU6s",
+        "verifiedAt": "2027-01-01T04:15:28Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-xancec-o5ee",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:33Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=xANCeC_o5EE",
+          "checkedAt": "2027-01-01T04:15:33Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/xANCeC_o5EE/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:33Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Buy Low. Sell Lu High.",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=xANCeC_o5EE",
+      "publishedOn": "2026-11-16",
+      "durationSeconds": 66,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=xANCeC_o5EE",
+          "observedAt": "2027-01-01T04:15:33Z",
+          "views": 9
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/xANCeC_o5EE/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=xANCeC_o5EE",
+        "verifiedAt": "2027-01-01T04:15:33Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-glb-8l-ufaa",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:28Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=GlB-8l_UfaA",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/GlB-8l_UfaA/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:28Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Dave Decides the Fate of the Bush",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=GlB-8l_UfaA",
+      "publishedOn": "2026-11-04",
+      "durationSeconds": 50,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=GlB-8l_UfaA",
+          "observedAt": "2027-01-01T04:15:28Z",
+          "views": 103
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/GlB-8l_UfaA/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=GlB-8l_UfaA",
+        "verifiedAt": "2027-01-01T04:15:28Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
+      "id": "youtube-3prlfhdgeg0",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:30Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=3PrlfhDgEG0",
+          "checkedAt": "2027-01-01T04:15:30Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/3PrlfhDgEG0/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:30Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "The $4,000 Problem",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=3PrlfhDgEG0",
+      "publishedOn": "2026-10-24",
+      "durationSeconds": 75,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=3PrlfhDgEG0",
+          "observedAt": "2027-01-01T04:15:30Z",
+          "views": 7
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/3PrlfhDgEG0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=3PrlfhDgEG0",
+        "verifiedAt": "2027-01-01T04:15:30Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
       "id": "youtube-v0-mh18srym",
       "status": "confirmed",
       "verifiedAt": "2026-12-31T18:45:55Z",

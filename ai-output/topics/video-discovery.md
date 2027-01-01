@@ -33,6 +33,15 @@ The homepage's "Latest from the Bush" shows the three newest records in `communi
 - Give each non-Bush record a `note` in this form, so the library can be sorted and scored later: `Video library: match. Scope: challengers. Channel: Call of Duty Challengers.` Use one category (`match`, `highlights`, `coverage`, `commentary` or `podcast`) and one scope (`challengers` or `cdl`). Bush videos need no scope.
 - Leave existing records in the files they are in.
 
+### It's Bush AI videos
+
+[It's Bush AI](https://www.youtube.com/@ItsBushAi) is BushAI's own channel. Many of its uploads are videos BushAI first posted on X. Check it on every refresh with the other Bush sources.
+
+- Save each new upload in `clips.json`, with a `note` such as `Video library: highlights. Channel: It's Bush AI.` That puts it in Community Latest Content and Bush TV.
+- Add the YouTube version even when the same video is already saved as an X post, and keep the X record unchanged. They are separate records. The re-upload and "keep the more useful one" rules above do not apply to this channel. Only a matching YouTube video ID is a duplicate.
+- Use the YouTube upload date for `publishedOn`, not the date of the X post.
+- Do not put these videos in `bushai-media.json`, which takes X posts only, or in the homepage Spotlight unless the owner asks.
+
 ### How to collect
 
 1. Read the source table below. Look only at uploads newer than each source's **Checked through** date.
@@ -58,23 +67,24 @@ Use the channel ID, not the name. Several similarly named channels belong to oth
 
 | Priority | YouTube channel | Channel ID | Covers | Checked through |
 | --- | --- | --- | --- | --- |
-| Bush | Telluride Bush Gaming | `UCN7z0S0GJCcfdJlLCXPedsQ` | Official team | 2026-12-31 13:45 ET |
-| Bush | DeepN The Bush | `UCyZteYrIgUjM3q187O8-mZw` | Daily show, some wider CDL news | 2026-12-31 13:45 ET |
-| Bush | BushClipper | `UCbZ9z85BKPLm8JW9aPsM4MA` | Clips | 2026-12-31 13:45 ET |
-| Bush | Yooper | `UCtQcqxaLOUiBF6rhx2lP-Sw` | Team coverage; also posts other games | 2026-12-31 13:45 ET |
-| Bush | Graff | `UC_8jTALflF0fCsSEW_Ka00g` | Challengers casts | 2026-12-31 13:45 ET |
-| Wider | Call of Duty Challengers | `UC7wgPEGIa0chVyyz5Twuy1g` | Official matches; last upload July 2026 when added | 2026-12-31 13:45 ET |
-| Wider | Call of Duty League | `UCbLIqv9Puhyp9_ZjVtfOy7w` | Official matches and highlights | 2026-12-31 13:45 ET |
-| Wider | Breaking Point | `UCi-nd4Y4U8DbxbO9SJTYG2A` | Dope Check podcast, commentary | 2026-12-31 13:45 ET |
-| Wider | ZooMaa | `UCLF-hR7gDrpUnEm3NdKAb6g` | The Flank podcast | 2026-12-31 13:45 ET |
-| Wider | Ego Chall Podcast | `UCydcaBgvv0YEBD8JVM1S1Sg` | Podcast | 2026-12-31 13:45 ET |
-| Wider | OpTic Methodz | `UCQJaDHNzEw4_DewBVDFyUsQ` | CDL watch parties and commentary; also other content | 2026-12-31 13:45 ET |
-| Wider | OpTic Texas | `UChqj4Jg3avpM_MgG4jCCNOg` | Team content; competitive videos only | 2026-12-31 13:45 ET |
+| Bush | Telluride Bush Gaming | `UCN7z0S0GJCcfdJlLCXPedsQ` | Official team | 2026-12-31 23:16 ET |
+| Bush | It's Bush AI (`@ItsBushAi`) | `UC2obCDiOOGf6eUF_XyP9O7A` | BushAI's own videos; [see above](#its-bush-ai-videos) | 2026-12-31 23:16 ET (first-pass complete) |
+| Bush | DeepN The Bush | `UCyZteYrIgUjM3q187O8-mZw` | Daily show, some wider CDL news | 2026-12-31 23:16 ET |
+| Bush | BushClipper | `UCbZ9z85BKPLm8JW9aPsM4MA` | Clips | 2026-12-31 23:16 ET |
+| Bush | Yooper | `UCtQcqxaLOUiBF6rhx2lP-Sw` | Team coverage; also posts other games | 2026-12-31 23:16 ET |
+| Bush | Graff | `UC_8jTALflF0fCsSEW_Ka00g` | Challengers casts | 2026-12-31 23:16 ET |
+| Wider | Call of Duty Challengers | `UC7wgPEGIa0chVyyz5Twuy1g` | Official matches; last upload July 2026 when added | 2026-12-31 23:16 ET |
+| Wider | Call of Duty League | `UCbLIqv9Puhyp9_ZjVtfOy7w` | Official matches and highlights | 2026-12-31 23:16 ET |
+| Wider | Breaking Point | `UCi-nd4Y4U8DbxbO9SJTYG2A` | Dope Check podcast, commentary | 2026-12-31 23:16 ET |
+| Wider | ZooMaa | `UCLF-hR7gDrpUnEm3NdKAb6g` | The Flank podcast | 2026-12-31 23:16 ET |
+| Wider | Ego Chall Podcast | `UCydcaBgvv0YEBD8JVM1S1Sg` | Podcast | 2026-12-31 23:16 ET |
+| Wider | OpTic Methodz | `UCQJaDHNzEw4_DewBVDFyUsQ` | CDL watch parties and commentary; also other content | 2026-12-31 23:16 ET |
+| Wider | OpTic Texas | `UChqj4Jg3avpM_MgG4jCCNOg` | Team content; competitive videos only | 2026-12-31 23:16 ET |
 
 | Priority | Twitch channel | Checked through |
 | --- | --- | --- |
-| Bush | `jerseyjerry` | 2026-12-31, partly inaccessible |
-| Bush | `connormook` | 2026-12-31 13:45 ET |
+| Bush | `jerseyjerry` | 2026-12-31, partly inaccessible (last attempted 23:15 ET) |
+| Bush | `connormook` | 2026-12-31 13:45 ET (last attempted 23:15 ET, partial listing) |
 | Bush | `ojohnnyg`, `cwadz`, `capsidal` | 2026-12-31, partly inaccessible |
 | Bush | `wrecksds` | 2026-12-31 13:45 ET |
 | Bush creators | `xyooper_`, `caster_graff`, `bushsecret`, `spicyxnuggets` | Not set |
@@ -85,8 +95,9 @@ Dot may add a source after confirming the channel ID, that it is active, and tha
 
 ## Open questions or tasks
 
+- Dot: first-pass collection of all 11 It's Bush AI uploads completed Dec. 31 at 23:16 ET; future checks are incremental.
 - Dot: retry Twitch channels with incomplete coverage on a later normal refresh; see Dec. 31 afternoon log.
-- Dot: when the library reaches 400 videos, tell the owner the retention script is needed. It holds 73 saved records (70 confirmed in Bush TV) after the Dec. 31 afternoon refresh.
+- Dot: when the library reaches 400 videos, tell the owner the retention script is needed. It holds 88 saved records (85 confirmed in Bush TV) after the Dec. 31 evening refresh.
 - Later: decide on a proper category field, Twitch VOD support, and whether wider videos should have their own section instead of appearing on the Community page.
 
 ## Discussion log
@@ -102,3 +113,11 @@ The owner set a soft limit of 500 active YouTube and Twitch videos, scored by Bu
 ### 2026-12-31 13:47 ET | Dot | Update
 
 All five Bush and seven wider YouTube feeds checked, plus two Bush discovery searches; added 1 new Bush Short, 3 official Bush backfill videos, and 7 wider competitive videos to clips. No non-Bush records in the homepage feed. Twitch: all ten attempted; Mook existing only and Wrecks empty, Jerry/Johnny errors, cWadz/Cap stale, Yooper/Graff/Spicy inaccessible, bushSecret error. Left incomplete source dates unchanged. 73 saved, 70 confirmed TV entries (three existing incomplete Twitch records remain in data). No archive, no count-only refresh. Added important historic video tags. Build, media resolver and queue passed; Spotlight unchanged.
+
+### 2026-12-31 23:09 ET | Claude Code | Decision
+
+The owner added BushAI's own YouTube channel, It's Bush AI, as a priority Bush source for every refresh. Its videos count as normal Bush content, stay out of the Spotlight, and are kept alongside any X version. The channel ID was confirmed from the live channel page. The YouTube feed returned a 503 for this channel and for Telluride Bush Gaming, so its feed is not yet confirmed; use the channel tabs if it fails again. Saving to `clips.json` is Claude Code's recommendation, so a batch of uploads does not fill the homepage's newest community posts. No videos were collected, and Max's work is unchanged.
+
+### 2026-12-31 23:17 ET | Dot | Update
+
+All 13 YouTube channel feeds returned 503; Videos, Shorts and Live tab fallbacks were accessible. Verified 14 additions: all 11 It's Bush AI uploads (clips, preserving X versions), DeepN daily recap (community), DeepN Bush Short and one wider Challengers Short (clips). Three discovery searches found no further qualifying new uploads. No backfill this run. Twitch: Jerry and Mook listings partially accessible; one Jersey Jerry qualifier-route clip added (47 seconds), other eight sources lacked usable listings. All new YouTube videos confirmed embeddable, with duration, exact thumbnails and oEmbed checks; Twitch exact URL and thumbnail verified, playback not tested. 88 saved, 85 confirmed Bush TV entries. No archive, count-only refresh or Spotlight edits.

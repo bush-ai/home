@@ -2,6 +2,44 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2138714263774511590",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:23Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2138714263774511590",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Public X post by @BushIntel1A. Published 2026-12-31 2:09 PM ET. Links https://tbushai.com/bush-tv/. Exact author, text, date and attachment verified through public FXTwitter metadata; original Max snapshot retained."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha49JZrXIAIHRSq.jpg",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Exact attached still image verified via HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Introducing Bush TV.",
+      "kind": "story",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2138714263774511590",
+      "publishedOn": "2026-12-31",
+      "summary": "BushAI introduces Bush TV, a continuous playlist of YouTube and Twitch videos at https://tbushai.com/bush-tv/.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138714263774511590",
+          "observedAt": "2027-01-01T04:12:00Z",
+          "views": 3017,
+          "likes": 12,
+          "reposts": 3,
+          "replies": 4
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha49JZrXIAIHRSq.jpg",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2138714263774511590",
+        "verifiedAt": "2027-01-01T04:15:23Z"
+      }
+    },
+    {
       "id": "x-2138527644693954751",
       "status": "confirmed",
       "verifiedAt": "2026-12-31T18:45:08Z",

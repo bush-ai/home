@@ -30,7 +30,8 @@ This block is the only place these values are set. The owner can change any of t
     "youtube-igbc788bmvi": "major",
     "youtube-xuhdf4zxuxy": "major",
     "youtube-v0-mh18srym": "major",
-    "youtube-dn56mbqn9y8": "notable"
+    "youtube-dn56mbqn9y8": "notable",
+    "youtube-4aa29cdgvyy": "notable"
   }
 }
 ```
@@ -48,7 +49,7 @@ Weights are relative, so they do not have to total 100.
 
 These are never archived automatically:
 
-1. **BushAI originals**, on any platform.
+1. **BushAI originals**, on any platform, including every video from the It's Bush AI YouTube channel.
 2. **Major videos:** significant Bush moments, important matches and historically important content, marked `major`.
 3. **Videos in use:** in the homepage carousel (`src/components/FeaturedCarousel.astro`), in a creator's `contentIds`, or linked from any other file in `data/`, such as events, results or player matches. The newest community posts and each creator's newest videos also count, because the homepage and Creator Spotlight show them.
 4. **Manually protected videos:** IDs in `protect.ids`. The owner can ask for any video to be added.

@@ -1,13 +1,14 @@
 ---
 import { sitePath } from '../base.js';
 import EventCalendar from '../components/EventCalendar.astro';
-import FeaturedCarousel from '../components/FeaturedCarousel.astro';
+import FeaturedCarousel, { featured } from '../components/FeaturedCarousel.astro';
 import MediaLink from '../components/MediaLink.astro';
 import PlayerShot from '../components/PlayerShot.astro';
 import ProjectThumbnail from '../components/ProjectThumbnail.astro';
 import Thumbnail from '../components/Thumbnail.astro';
 import Layout from '../layouts/Layout.astro';
 import { data, event, recent } from '../data.js';
+import { resolveMedia } from '../media/resolve.js';
 import { tvLibrary } from '../media/tv-library.js';
 import { dateRange, dayLabel, isLoss, latestResult as last, lineup, participation, seasonRecords, shortTitle, upcomingEvents } from '../season.js';
 import '../styles/home.css';
@@ -16,7 +17,14 @@ const upcoming = upcomingEvents();
 const [next] = upcoming;
 const records = seasonRecords();
 const videos = tvLibrary();
-const collage = videos.filter(video => video.thumbnail && video.media.ratio === '16:9').slice(0, 8);
+// The Bush TV preview draws from every widescreen video that is not already in the Spotlight, even under another link.
+const titleKey = title => title.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const spotlight = featured.flatMap(([items, id]) => items.find(item => item.id === id) || []);
+const spotlightVideos = new Set(spotlight.map(item => resolveMedia(item)).filter(Boolean).map(media => `${media.provider}:${media.id}`));
+const spotlightTitles = new Set(spotlight.map(item => titleKey(item.title)));
+const previews = [...new Set(videos
+  .filter(video => video.thumbnail && video.media.ratio === '16:9' && !spotlightVideos.has(video.id) && !spotlightTitles.has(titleKey(video.title)))
+  .map(video => video.thumbnail))];
 const latest = recent(data.community.filter(item => item.status === 'confirmed')).slice(0, 4);
 const [cord] = data.theCord;
 const projects = data.projects.filter(project => new URL(project.url).hostname !== 'github.com').slice(0, 5);
@@ -46,7 +54,18 @@ const projects = data.projects.filter(project => new URL(project.url).hostname !
 
   <section class="tv-band bleed">
     <div><h2>Bush TV</h2><p>{videos.length} videos, back to back. Press play and stay a while.</p><a class="button" href={sitePath('bush-tv/')}>Start watching</a></div>
-    <ul aria-hidden="true">{collage.map(video => <li><img src={video.thumbnail} alt="" loading="lazy" onerror="this.remove()" /></li>)}</ul>
+    <ul aria-hidden="true" data-previews={JSON.stringify(previews)}>{previews.slice(0, 8).map(src => <li><img src={src} alt="" loading="lazy" /></li>)}</ul>
+    <script is:inline>
+      // Runs before the pictures load, so each visit gets a new mix without a visible swap.
+      {
+        const grid = document.currentScript.previousElementSibling, pool = JSON.parse(grid.dataset.previews);
+        const draw = () => pool.splice(Math.floor(Math.random() * pool.length), 1)[0];
+        grid.querySelectorAll('img').forEach(img => {
+          img.onerror = () => pool.length ? img.src = draw() : img.remove();
+          img.src = draw();
+        });
+      }
+    </script>
   </section>
 
   <section class="section" id="schedule" aria-labelledby="calendar-heading">

@@ -15,7 +15,7 @@
 }
 html[data-theme=light] {
   color-scheme:light;
-  --bg:#f2eee6; --panel:#e7e1d6; --band:#ebe6dc; --text:#141216; --muted:#57525a; --line:#d0c8ba;
+  --bg:#ebe4d5; --panel:#e0d8c7; --band:#e4dccc; --text:#141216; --muted:#504b52; --line:#c9bfac;
   --cyan:#006f7d; --pink:#c2005c;
   --up:#00c4d2; --done:#d9d1c3; --donetext:#454049;
 }

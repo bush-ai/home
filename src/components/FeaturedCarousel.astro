@@ -8,12 +8,12 @@ import { focusStyle, localImage } from '../images.js';
 import { isVideo, resolveMedia } from '../media/resolve.js';
 
 const { nextEvent } = Astro.props;
-const featured = [
-  [data.community, 'x-2138700254094540949'],
-  [data.media, 'x-2138498818010468826'],
-  [data.media, 'x-2138467783222374836'],
-  [data.community, 'x-2138360420519879154'],
-  [data.community, 'x-2138359888237433015'],
+export const featured = [
+  [data.clips, 'youtube-o8joujvpteo'],
+  [data.clips, 'twitch-sparklingmuddytoadanele-sfd2e88txkkwavs2'],
+  [data.community, 'x-2138716310309879847'],
+  [data.media, 'x-2138714263774511590'],
+  [data.clips, 'youtube-xibfksmm-6c'],
 ] as const;
 const eventDateFormat = new Intl.DateTimeFormat('en-US', {
   month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC',

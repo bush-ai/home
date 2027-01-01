@@ -2,6 +2,213 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "youtube-pyfj-wagtj0",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:30Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=pyfj_wAgTJ0",
+          "checkedAt": "2027-01-01T04:15:30Z",
+          "label": "Exact YouTube watch page title, channel, publication date, duration and playability verified; embeddable and oEmbed HTTP 200."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/pyfj_wAgTJ0/hqdefault.jpg",
+          "checkedAt": "2027-01-01T04:15:30Z",
+          "label": "Exact video thumbnail from oEmbed; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Jersey Jerry Tells a Viewer to Quit His Desk Job",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=pyfj_wAgTJ0",
+      "publishedOn": "2026-12-31",
+      "durationSeconds": 796,
+      "snapshots": [
+        {
+          "sourceUrl": "https://www.youtube.com/watch?v=pyfj_wAgTJ0",
+          "observedAt": "2027-01-01T04:15:30Z",
+          "views": 7
+        }
+      ],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/pyfj_wAgTJ0/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=pyfj_wAgTJ0",
+        "verifiedAt": "2027-01-01T04:15:30Z"
+      },
+      "author": "DeepN The Bush",
+      "summary": "DeepN discusses Jersey Jerry's advice to a viewer, the text to Abe, BushAI's Duck Derby, the upcoming Minor 1 qualifier and a SPICYxNUGGETS creator spotlight."
+    },
+    {
+      "id": "x-2138758023434899684",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:23Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138758023434899684",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-31 5:03 PM ET. Exact author, text, date and attachment verified through public FXTwitter metadata; original Max snapshot retained."
+        }
+      ],
+      "title": "SET 2 VS @OMiTBrooklyn",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138758023434899684",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-31",
+      "summary": "Bush announced that its second New Year's Eve practice block against OMiT Brooklyn was underway. This was a scrim, not a tournament result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138758023434899684",
+          "observedAt": "2027-01-01T04:12:00Z",
+          "views": 4116,
+          "likes": 22,
+          "reposts": 2,
+          "replies": 1
+        }
+      ]
+    },
+    {
+      "id": "x-2138727883673620978",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:23Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138727883673620978",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-31 3:03 PM ET. Exact author, text, date and attachment verified through public FXTwitter metadata; original Max snapshot retained."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2138727800374755328/img/XkhTyQryBrCvD46_.jpg",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Exact attached still image verified via HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Mook & Jerry don’t know each other’s gender (technically)",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138727883673620978",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-31",
+      "summary": "Mook and Jersey Jerry get sidetracked by a technically complicated question in this official Bush clip.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138727883673620978",
+          "observedAt": "2027-01-01T04:12:00Z",
+          "views": 10287,
+          "likes": 98,
+          "reposts": 3,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2138727800374755328/img/XkhTyQryBrCvD46_.jpg",
+        "sourceUrl": "https://x.com/tBushGaming/status/2138727883673620978",
+        "verifiedAt": "2027-01-01T04:15:23Z"
+      },
+      "hasVideo": true
+    },
+    {
+      "id": "x-2138719910075228219",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:23Z",
+      "sources": [
+        {
+          "url": "https://x.com/tBushGaming/status/2138719910075228219",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Public X post by @tBushGaming. Published 2026-12-31 2:32 PM ET. Exact author, text, date and attachment verified through public FXTwitter metadata; original Max snapshot retained."
+        }
+      ],
+      "title": "BUSH SCRIMS",
+      "platform": "x",
+      "url": "https://x.com/tBushGaming/status/2138719910075228219",
+      "author": "tBushGaming",
+      "publishedOn": "2026-12-31",
+      "summary": "Bush announced New Year's Eve practice, with streams from Jersey Jerry, Mook and all four players: cWadz, Capsidal, Wrecks and oJohnny.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/tBushGaming/status/2138719910075228219",
+          "observedAt": "2027-01-01T04:12:00Z",
+          "views": 12067,
+          "likes": 26,
+          "reposts": 2,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2138716310309879847",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:23Z",
+      "sources": [
+        {
+          "url": "https://x.com/cWadz_/status/2138716310309879847",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Public X post by @cWadz_. Published 2026-12-31 2:17 PM ET. Exact author, text, date and attachment verified through public FXTwitter metadata; original Max snapshot retained."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha4_JolakAAOiv9.jpg",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Exact attached still image verified via HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "NYE SCRIMS W/@tBushGaming",
+      "platform": "x",
+      "url": "https://x.com/cWadz_/status/2138716310309879847",
+      "author": "cWadz_",
+      "publishedOn": "2026-12-31",
+      "summary": "cWadz announced his New Year's Eve Bush scrim stream, sharing a photo and his Twitch link.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/cWadz_/status/2138716310309879847",
+          "observedAt": "2027-01-01T04:12:00Z",
+          "views": 3074,
+          "likes": 26,
+          "reposts": 4,
+          "replies": 1
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha4_JolakAAOiv9.jpg",
+        "sourceUrl": "https://x.com/cWadz_/status/2138716310309879847",
+        "verifiedAt": "2027-01-01T04:15:23Z"
+      }
+    },
+    {
+      "id": "x-2138709037546139666",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-01T04:15:23Z",
+      "sources": [
+        {
+          "url": "https://x.com/Jerrythekid21/status/2138709037546139666",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Public X post by @Jerrythekid21. Published 2026-12-31 1:49 PM ET. Exact author, text, date and attachment verified through public FXTwitter metadata; original Max snapshot retained."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha44iHfW0AApFdk.jpg",
+          "checkedAt": "2027-01-01T04:15:23Z",
+          "label": "Exact attached still image verified via HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Live all day [BUSH] Scrims. 1:30 cst",
+      "platform": "x",
+      "url": "https://x.com/Jerrythekid21/status/2138709037546139666",
+      "author": "Jerrythekid21",
+      "publishedOn": "2026-12-31",
+      "summary": "Jersey Jerry announced a New Year's Eve Bush scrim watch party starting at 2:30 p.m. ET.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/Jerrythekid21/status/2138709037546139666",
+          "observedAt": "2027-01-01T04:12:00Z",
+          "views": 17767,
+          "likes": 34,
+          "reposts": 2,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha44iHfW0AApFdk.jpg",
+        "sourceUrl": "https://x.com/Jerrythekid21/status/2138709037546139666",
+        "verifiedAt": "2027-01-01T04:15:23Z"
+      }
+    },
+    {
       "id": "x-2138700254094540949",
       "status": "confirmed",
       "verifiedAt": "2026-12-31T18:45:16Z",

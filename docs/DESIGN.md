@@ -4,11 +4,11 @@ BushAI looks like a professional sports publication: black or warm off-white pag
 
 | Token | Dark | Light | Use |
 | --- | --- | --- | --- |
-| `--bg` | `#050506` | `#f2eee6` | Page |
-| `--panel` | `#141417` | `#e7e1d6` | Filters, strips, pop-ups |
-| `--band` | `#0e0e11` | `#ebe6dc` | Full-width shaded sections |
-| `--text` / `--muted` | `#fff` / `#b0b0b8` | `#141216` / `#57525a` | Copy |
-| `--line` | `#2b2b31` | `#d0c8ba` | Thin rules |
+| `--bg` | `#050506` | `#ebe4d5` | Page |
+| `--panel` | `#141417` | `#e0d8c7` | Filters, strips, pop-ups |
+| `--band` | `#0e0e11` | `#e4dccc` | Full-width shaded sections |
+| `--text` / `--muted` | `#fff` / `#b0b0b8` | `#141216` / `#504b52` | Copy |
+| `--line` | `#2b2b31` | `#c9bfac` | Thin rules |
 | `--pink` | `#ff2d91` | `#c2005c` | Emphasis, current page, link underlines, losses |
 | `--cyan` | `#00d9e8` | `#006f7d` | Next event, source links, focus, wins |
 | `--purple` | `#5b21d9` | `#5b21d9` | Homepage Bush TV band |

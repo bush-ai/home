@@ -49,7 +49,7 @@ Videos open in an on-page player, so each record must show whether it has one. S
 
 ## YouTube and Twitch discovery
 
-Dot collects YouTube and Twitch. Before each refresh, follow [the discovery guide](topics/video-discovery.md) for sources, search steps, limits and check dates. Bush content comes first. Save videos that are not about Bush in `clips.json` only, because new `community-posts.json` records appear on the homepage automatically. The library has a soft limit of 500 videos, and only the [retention policy](../docs/VIDEO_RETENTION.md) may archive any. Max's X and Discord collection is unchanged.
+Dot collects YouTube and Twitch. Before each refresh, follow [the discovery guide](topics/video-discovery.md) for sources, search steps, limits and check dates. Bush content comes first, including BushAI's own channel, It's Bush AI. Save videos that are not about Bush in `clips.json` only, because new `community-posts.json` records appear on the homepage automatically. The library has a soft limit of 500 videos, and only the [retention policy](../docs/VIDEO_RETENTION.md) may archive any. Max's X and Discord collection is unchanged.
 
 ## The Cord editorial approach
 
