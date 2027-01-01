@@ -4,88 +4,126 @@ import ExternalLink from '../components/ExternalLink.astro';
 import { socialIdentity } from '../social-identity.js';
 import SourceLinks from '../components/SourceLinks.astro';
 import EventCalendar from '../components/EventCalendar.astro';
-import MediaLink from '../components/MediaLink.astro';
-import Thumbnail from '../components/Thumbnail.astro';
+import MediaCard from '../components/MediaCard.astro';
 import ViewSwitch from '../components/ViewSwitch.astro';
 import CommunityNav from '../components/CommunityNav.astro';
 import ProjectThumbnail from '../components/ProjectThumbnail.astro';
 import RosterGroup from '../components/RosterGroup.astro';
 import StatsDashboard from '../components/StatsDashboard.astro';
-import ContentIcon from '../components/ContentIcon.astro';
 import Layout from '../layouts/Layout.astro';
-import {data,player,event,recent,seasonForResult} from '../data.js';
-export function getStaticPaths(){return ['events','roster','stats','media','community','projects'].map(page=>({params:{page}}))}
-const {page}=Astro.params;
-const titles={events:'Events & results',roster:'The roster',stats:'Player statistics',media:'BushAI media',community:'Community',projects:'Projects'};
+import { data, event, recent, seasonForResult } from '../data.js';
+import { dateRange, isLoss, isWin, participation, record, resultDate, upcomingEvents } from '../season.js';
+import '../styles/sections.css';
+export function getStaticPaths() { return ['events', 'roster', 'stats', 'media', 'community', 'projects'].map(page => ({ params: { page } })); }
+const { page } = Astro.params;
+const titles = { events: 'Events & results', roster: 'The roster', stats: 'Player statistics', media: 'BushAI media', community: 'Community', projects: 'Projects' };
+const decks = {
+  events: 'The Challengers calendar and every tracked Bush result.',
+  stats: 'Current season MW4 performance across teams. Averages use published map rows only, and the map counts show how many contribute.',
+  media: 'Videos, edits and posts from BushAI, newest first.',
+  projects: 'Games, stats tools and reports built by BushAI.',
+};
+const rosters = data.rosters.filter(roster => roster.state === 'current');
 
 const unique = (items) => [...new Map(recent(items).map(item => [socialIdentity(item.platform, item.url) || item.url, item])).values()];
 // X post IDs increase over time, so they order posts from the same day.
 const newestPost = (a, b) => (b.publishedOn || '').localeCompare(a.publishedOn || '') || b.id.localeCompare(a.id, 'en', { numeric: true });
 const clipIdentities = new Set(data.clips.map(item => socialIdentity(item.platform, item.url)).filter(Boolean));
 const communityFeed = recent([
-  ...data.clips.map(item => ({ ...item, feedKind: 'clip' })),
-  ...data.community.filter(item => !clipIdentities.has(socialIdentity(item.platform, item.url))).map(item => ({ ...item, feedKind: item.platform === 'youtube' ? 'video' : 'post' }))
+  ...data.clips,
+  ...data.community.filter(item => !clipIdentities.has(socialIdentity(item.platform, item.url)))
 ]);
-const resultGroups = new Map();
-for (const result of [...data.results].sort((a,b) => (b.playedOn || event(b.eventId)?.startDate || '').localeCompare(a.playedOn || event(a.eventId)?.startDate || ''))) {
-  const season = seasonForResult(result);
-  const team = data.rosters.find(r => r.id === result.rosterId)?.teamName || 'Bush';
-  const key = JSON.stringify([season, team, result.eventId]);
-  if (!resultGroups.has(key)) resultGroups.set(key, { season, team, eventId: result.eventId, results: [] });
-  resultGroups.get(key).results.push(result);
-}
-const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(url => ({
-  url,
-  rows: rows.filter(row => row.sourceUrl === url)
+// Results are archived by tournament ID, then by the team that played.
+const resultsByEvent = Map.groupBy([...data.results].sort((a, b) => resultDate(b).localeCompare(resultDate(a))), result => result.eventId);
+// Placements are recorded as a sentence in the event's verified note.
+const placement = item => item?.note?.split(/(?<=\.)\s+/).find(text => /\b(placements?|finished|won)\b/i.test(text))?.replace(/^Placements?:\s*/, '').replace(/\.$/, '');
+const tournaments = [...resultsByEvent].map(([id, results]) => ({
+  id, results, item: event(id), season: seasonForResult(results[0]), placement: placement(event(id)),
+  teams: [...Map.groupBy(results, result => data.rosters.find(roster => roster.id === result.rosterId)?.teamName || 'Bush')],
 }));
+const seasons = [...new Set(tournaments.map(tournament => tournament.season))];
+const score = results => { const { wins, losses } = record(results); return { text: `${wins}–${losses}`, label: `${wins} wins, ${losses} losses` }; };
+const upcoming = upcomingEvents();
+const listings = [...data.events].sort((a, b) => (b.startDate || '').localeCompare(a.startDate || ''));
+const startTime = item => item.startsAt && item.timeZone && new Intl.DateTimeFormat('en-US', { timeZone: item.timeZone, hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }).format(new Date(item.startsAt));
+const categories = [['game', 'Bush Arcade'], ['stats', 'Stats'], ['directory', 'Directories']]
+  .map(([kind, title]) => ({ kind, title, projects: data.projects.filter(project => project.kind === kind && new URL(project.url).hostname !== 'github.com') }))
+  .filter(category => category.projects.length > 0);
 ---
 <Layout title={titles[page]} events={page === 'events' ? data.events : undefined}>
-  {page === 'community' ? <CommunityNav active="latest" /> : <>
-    <div class="eyebrow" style="margin-top:28px">BushAI / {page}</div>
-    <h1>{titles[page]}</h1>
-  </>}
+  {page === 'community' ? <CommunityNav active="latest" title="Community">Clips, videos and posts from the people who follow the Bush.</CommunityNav>
+    : <div class="page-head"><div><h1>{titles[page]}</h1>
+      {decks[page] && <p>{decks[page]}</p>}
+      {page === 'roster' && rosters.map(roster => <p>{roster.teamName}, {roster.season} season</p>)}
+    </div></div>}
+
   {page === 'events' && <>
-    <div id="schedule"><EventCalendar /></div>
-    <details class="section results-disclosure" id="results"><summary>Tournament results</summary>
-      {[...resultGroups.values()].map(group => <details class="stats-tournament result-group">
-        <summary><span><span class="tag">{group.season} · {group.team}</span><strong>{event(group.eventId)?.title || group.eventId}</strong></span><span>{group.results.length} series</span></summary>
-        <div class="stats-tournament-body">{group.results.map(r => <article class="item result-row" id={`result-${r.id}`}>
-          <div><h3>vs. {r.opponent || 'Opponent unavailable'}</h3><small>{[r.outcome.replaceAll('-', ' '), r.playedOn].filter(Boolean).join(' · ')}</small></div>
-          <strong class="hub-number" data-outcome={r.outcome}>{r.score ? r.score.bush + ' – ' + r.score.opponent : '—'}</strong>
-          <details class="report-sources"><summary>Sources &amp; verification</summary><SourceLinks sources={r.sources} /><p>Verified {r.verifiedAt.slice(0,10)}</p>{r.note && <p class="muted">{r.note}</p>}</details>
+    {upcoming.length > 0 && <section class="dates" aria-label="Upcoming events">
+      {upcoming.slice(0, 4).map(item => <article><strong class="display">{dateRange(item)}</strong><h3>{item.title}</h3><small>{participation(item)}</small></article>)}
+    </section>}
+    <section class="section" id="schedule" aria-labelledby="schedule-heading">
+      <div class="head"><h2 id="schedule-heading">Schedule</h2><a href="#results">Results</a></div>
+      <EventCalendar />
+    </section>
+    <section class="section" id="results" aria-labelledby="results-heading">
+      <div class="head"><h2 id="results-heading">Tournament results</h2></div>
+      {seasons.map(season => <div class="result-season"><h3>{season}</h3><div class="results">
+        {tournaments.filter(tournament => tournament.season === season).map(({ id, item, results, teams, placement }) => <details class="fold fold-big" id={id} open={id === tournaments[0].id}>
+          <summary><span><strong>{item?.title || id}</strong><span class="tournament-facts">
+            {item?.startDate && <span>{dateRange(item)}, {(item.endDate || item.startDate).slice(0, 4)}</span>}
+            <span>{results.length} series</span>
+            {placement && <b>{placement}</b>}
+          </span></span><span class="score" aria-label={score(results).label}>{score(results).text}</span></summary>
+          <div class="fold-body">{teams.map(([team, matches]) => <>
+            <p class="result-team"><span>{team}</span>{teams.length > 1 && <span aria-label={score(matches).label}>{score(matches).text}</span>}</p>
+            <div class="result-list">{matches.map(result => <article class="result" id={`result-${result.id}`} data-outcome={result.outcome}>
+              <b><span class="sr">{result.outcome.replaceAll('-', ' ')}</span><span aria-hidden="true">{isWin(result) ? 'W' : isLoss(result) ? 'L' : '–'}</span></b>
+              <h4>vs. {result.opponent || 'Opponent unavailable'}{(result.playedOn || !['win', 'loss'].includes(result.outcome)) && <small> {[!['win', 'loss'].includes(result.outcome) && result.outcome.replaceAll('-', ' '), result.playedOn].filter(Boolean).join(' · ')}</small>}</h4>
+              <span class="score">{result.score ? `${result.score.bush}–${result.score.opponent}` : '—'}</span>
+              <details class="sources"><summary>Details</summary><SourceLinks sources={result.sources} /><p>Verified {result.verifiedAt.slice(0, 10)}</p>{result.note && <p>{result.note}</p>}</details>
+            </article>)}</div>
+          </>)}</div>
+        </details>)}
+      </div></div>)}
+    </section>
+    <section class="section" id="listings">
+      <details class="fold fold-big"><summary><span><strong>All event listings</strong></span></summary>
+        <div class="fold-body">{listings.map(item => <article class="listing">
+          <span>{item.startDate ? `${dateRange(item)}, ${item.startDate.slice(0, 4)}` : 'Date unavailable'}{startTime(item) && <small>{startTime(item)}</small>}</span>
+          <div><h3><ExternalLink href={item.sources[0].url}>{item.title}</ExternalLink></h3><small>{item.state} · Bush participation {item.bushParticipation}</small></div>
+          <details class="sources"><summary>Sources &amp; verification</summary><SourceLinks sources={item.sources} /><p>Verified {item.verifiedAt.slice(0, 10)}</p>{item.note && <p>{item.note}</p>}</details>
         </article>)}</div>
-      </details>)}
-    </details>
-    <details class="section report-sources"><summary>All event listings</summary>
-      {[...data.events].sort((a,b)=>(b.startDate||'').localeCompare(a.startDate||'')).map(e => <article class="item">
-        <ExternalLink class="title" href={e.sources[0].url}>{e.title}</ExternalLink>
-        <p>{e.startDate || 'Date unavailable'}{e.endDate && e.endDate !== e.startDate && ' – ' + e.endDate}{e.startsAt && e.timeZone && ' · ' + new Intl.DateTimeFormat('en-US', {timeZone:e.timeZone,hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(new Date(e.startsAt))} · {e.state} · Bush participation {e.bushParticipation}</p>
-        <details class="report-sources"><summary>Sources &amp; verification</summary><SourceLinks sources={e.sources} /><p>Verified {e.verifiedAt.slice(0,10)}</p>{e.note && <p class="muted">{e.note}</p>}</details>
-      </article>)}
-    </details>
+      </details>
+    </section>
   </>}
-  {page === 'roster' && data.rosters.filter(r=>r.state === 'current').map(r=><section class="section"><h2>{r.teamName} · {r.season}</h2>
-    <p>{r.state} · {r.status} · {r.startedOn||'Start unknown'} to {r.endedOn||'end unknown'} · <SourceLinks sources={r.sources} /></p>
-    {r.note&&<p class="muted">{r.note}</p>}
-    <ViewSwitch />
-    <RosterGroup title="Players" members={r.members.filter(m=>m.role==='player'||m.role==='substitute')} />
-    <RosterGroup title="Coaching staff" members={r.members.filter(m=>m.role==='coach')} />
-  </section>)}
-  {page === 'roster' && !data.rosters.some(r=>r.state === 'current') && <p class="muted">No current roster is available.</p>}
+
+  {page === 'roster' && <>
+    {rosters.map(roster => <section aria-label={`${roster.teamName} ${roster.season}`}>
+      <div class="tools"><ViewSwitch /></div>
+      <RosterGroup title="Players" stats members={roster.members.filter(member => member.role === 'player' || member.role === 'substitute')} />
+      <RosterGroup title="Coaching staff" members={roster.members.filter(member => member.role === 'coach')} />
+      <p class="muted roster-note">{[roster.state, roster.status, `${roster.startedOn || 'Start unknown'} to ${roster.endedOn || 'end unknown'}`].join(' · ')}{roster.note && <><br />{roster.note}</>}</p>
+      <SourceLinks sources={roster.sources} />
+    </section>)}
+    {rosters.length === 0 && <p class="muted">No current roster is available.</p>}
+  </>}
+
   {page === 'stats' && <StatsDashboard />}
+
   {page === 'media' && <>
-    <ViewSwitch />
-    <div class="grid media-grid" id="bushai-media">{unique(data.media).sort(newestPost).map(m=><article class="item media"><Thumbnail item={m} /><span class="tag">{m.publishedOn||'Date unavailable'}</span>
-        <h3><MediaLink item={m} class="title" mark>{m.title}</MediaLink></h3><p>{m.summary}</p>
-      </article>)}</div>
+    <div class="tools"><ViewSwitch /></div>
+    <div class="wall" id="bushai-media">{unique(data.media).sort(newestPost).map(item => <MediaCard item={item} />)}</div>
   </>}
+
   {page === 'community' && <>
-    <div class="filters community-filters" role="group" aria-label="Filter community by platform" hidden><button type="button" data-community-platform="all" aria-pressed="true">All</button><button type="button" data-community-platform="x" aria-pressed="false">X</button><button type="button" data-community-platform="youtube" aria-pressed="false">YouTube</button><button type="button" data-community-platform="twitch" aria-pressed="false">Twitch</button></div>
-    <ViewSwitch /><div class="grid media-grid community-grid">
-    {unique(communityFeed).map(c=><article class="item" data-community-item data-platform={c.platform}><Thumbnail item={c} type={c.feedKind} /><span class="community-kind" aria-label={c.feedKind} title={c.feedKind}><ContentIcon type={c.feedKind} /></span><span class="tag">{c.platform} · {c.publishedOn||'Date unavailable'}</span><h3><MediaLink item={c} class="title" mark>{c.title}</MediaLink></h3><p>{c.summary}</p>
-    </article>)}</div><p id="community-empty" hidden>No posts from this platform.</p>
+    <div class="tools">
+      <div class="filters" role="group" aria-label="Filter community by platform" data-community-filters hidden><button type="button" data-community-platform="all" aria-pressed="true">All</button><button type="button" data-community-platform="x" aria-pressed="false">X</button><button type="button" data-community-platform="youtube" aria-pressed="false">YouTube</button><button type="button" data-community-platform="twitch" aria-pressed="false">Twitch</button></div>
+      <ViewSwitch />
+    </div>
+    <div class="wall">{unique(communityFeed).map(item => <MediaCard item={item} data-community-item data-platform={item.platform} />)}</div>
+    <p id="community-empty" hidden>No posts from this platform.</p>
     <script>
-      const filters = document.querySelector('.community-filters');
+      const filters = document.querySelector('[data-community-filters]');
       const items = [...document.querySelectorAll('[data-community-item]')];
       const empty = document.querySelector('#community-empty');
       if (filters && empty) {
@@ -98,8 +136,13 @@ const statsBySource = rows => [...new Set(rows.map(row => row.sourceUrl))].map(u
       }
     </script>
   </>}
-  {page === 'projects' && <>{[['game','Bush Arcade'],['stats','Stats'],['directory','Directories']].map(([kind, title], index) => {
-    const projects = data.projects.filter(p => p.kind === kind && new URL(p.url).hostname !== 'github.com');
-    return projects.length > 0 && <section class="section" id={kind === 'game' ? 'arcade' : undefined}><h2>{title}</h2>{index === 0 && <ViewSwitch />}<div class="grid">{projects.map(p=><article class="item project-card"><ProjectThumbnail project={p} /><span class="tag">{p.kind}</span><h3><a class="title" href={sitePath(`projects/${p.id}/`)}>{p.title}</a></h3><p>{p.summary}</p><div class="project-actions"><a href={sitePath(`projects/${p.id}/`)}>Show details</a><ExternalLink class={p.kind === "game" ? "button" : undefined} href={p.url}>{p.kind === 'game' ? 'Play game' : 'Launch project'} ↗</ExternalLink></div></article>)}</div></section>;
-  })}</>}
+
+  {page === 'projects' && categories.map(({ kind, title, projects }, index) => <section class:list={['project-section', { section: index > 0 }]} id={kind === 'game' ? 'arcade' : undefined} aria-labelledby={`${kind}-heading`}>
+    <div class="head"><h2 id={`${kind}-heading`}>{title}</h2>{index === 0 && <ViewSwitch />}</div>
+    <div class="wall projects">{projects.map(project => <article class="card">
+      <ProjectThumbnail project={project} sizes="(max-width:700px) 100vw, 50vw" />
+      <div><h3><a href={sitePath(`projects/${project.id}/`)}>{project.title}</a></h3><p>{project.summary}</p>
+        <div class="project-actions"><ExternalLink class="more" href={project.url}>{kind === 'game' ? 'Play game' : 'Launch project'} ↗</ExternalLink><a href={sitePath(`projects/${project.id}/`)}>Details</a></div></div>
+    </article>)}</div>
+  </section>)}
 </Layout>

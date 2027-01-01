@@ -19,7 +19,7 @@ const polygon = amount => axes.map((_, index) => point(index, amount).join(','))
 const valuesPolygon = axes.map((axis, index) => point(index, axis.value / 100).join(',')).join(' ');
 ---
 <section class="section player-report" aria-labelledby={reportId}>
-  <div class="report-heading"><div><span class="eyebrow">{season || 'Performance report'}</span><h2 id={reportId}>Inside the numbers</h2></div>
+  <div class="report-heading"><div><h2 id={reportId}>Inside the numbers</h2><p class="muted">{season || 'Performance report'}</p></div>
     {series.length>0 && <p class="muted">Based on {series.length} recorded {series.length===1?'series':'series'} with player statistics. Coverage is incomplete.</p>}
   </div>
   {series.length === 0 ? <p class="report-empty">No recorded Bush series statistics are available for {Astro.props.name} yet.</p> : <>
@@ -28,10 +28,10 @@ const valuesPolygon = axes.map((axis, index) => point(index, axis.value / 100).j
       {ratio && <div><span class="report-label">Recorded K/D</span><strong>{ratio}</strong><small>{kills.toLocaleString()} kills / {deaths.toLocaleString()} deaths · {complete.length} series</small></div>}
       {highlights.length>0 && <div><span class="report-label">Best series K/D</span><strong>{highlights[0].metrics.kd.value.toFixed(2)}</strong><small>vs. {highlights[0].result.opponent || 'opponent not recorded'}</small><SourceLinks sources={[{url:highlights[0].metrics.kd.url}]} /></div>}
     </div>
-    {ratio && <details class="report-sources"><summary>Recorded K/D sources</summary><SourceLinks sources={ratioSources} /></details>}
+    {ratio && <details class="sources"><summary>Recorded K/D sources</summary><SourceLinks sources={ratioSources} /></details>}
     {axes.length>=3 ? <div class="report-breakdown">
       <div class="radar-panel">
-        <div class="report-panel-header"><span class="eyebrow">Bush lineup comparison</span><h3>Performance profile</h3></div>
+        <div class="report-panel-header"><h3>Performance profile</h3></div>
         <svg class="radar-chart" viewBox="-55 -30 410 360" role="img" aria-label="Recorded performance relative to Bush teammates">
           <title>Recorded performance relative to Bush teammates</title>
           <desc>Each axis is the average percentage of the highest recorded Bush value in the same series or map. Values and sample sizes follow the chart.</desc>
@@ -44,16 +44,16 @@ const valuesPolygon = axes.map((axis, index) => point(index, axis.value / 100).j
         <p class="radar-caption">Each axis compares this player to the highest recorded Bush value in the same series or map. 100% means they matched or led the recorded lineup.</p>
       </div>
       <div class="report-axes">
-        <div class="report-panel-header"><span class="eyebrow">What the chart shows</span><h3>Recorded comparisons</h3></div>
+        <div class="report-panel-header"><h3>Recorded comparisons</h3></div>
         {axes.map(axis=><div class="report-axis">
           <div class="axis-heading"><strong>{axis.label}</strong><span>{axis.value}%</span></div>
           <div class="axis-track" aria-hidden="true"><span style={`width:${axis.value}%`}></span></div>
           <small>{axis.count} {axis.scope==='series' ? (axis.count===1?'series':'series') : (axis.count===1?'map':'maps')} · average relative to the highest recorded Bush value</small>
-          <details class="report-sources"><summary>Sources</summary><SourceLinks sources={axis.sources.map(url=>({url}))} /></details>
+          <details class="sources"><summary>Sources</summary><SourceLinks sources={axis.sources.map(url=>({url}))} /></details>
         </div>)}
       </div>
     </div> : <p class="report-empty">Not enough comparable Bush lineup statistics are available for a performance profile.</p>}
-    {highlights.length>0 && <section class="report-highlights"><div class="section-heading"><span class="eyebrow">From the match archive</span><h3>Top recorded series</h3></div>
+    {highlights.length>0 && <section class="report-highlights"><div class="section-heading"><h3>Top recorded series</h3></div>
       <p class="muted">Highest published series K/D among the matches with available statistics.</p>
       <div class="highlight-grid">{highlights.map(item=><article class="highlight">
         <span class="report-label">{item.result.opponent ? 'vs. '+item.result.opponent : 'Opponent not recorded'}</span>

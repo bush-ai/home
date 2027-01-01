@@ -1,0 +1,24 @@
+{
+  "portraits": {
+    "capsidal": { "left": 0.13, "width": 0.605 },
+    "cwadz": { "left": 0.45, "width": 0.45 },
+    "wrecks": { "left": 0.1, "width": 0.455 },
+    "ojohnny": { "left": 0.484, "width": 0.516 },
+    "robstro": { "left": 0.6, "width": 0.4 },
+    "rayless": { "left": 0.64, "width": 0.36 },
+    "sweggy": { "left": 0, "width": 0.51 }
+  },
+  "banner": {
+    "capsidal": { "left": 0.277, "width": 0.513, "haze": { "sky": "#f9549c 40%, #fb469e 46%, #ea46ae 54%, #f048bf 62%", "across": "transparent 67.8%, #000 68.8%", "down": "transparent 38.5%, #000 41%" } },
+    "cwadz": { "left": 0.415, "width": 0.45, "haze": { "sky": "#097ee5 10%, #0f87f7 24%, #108bf2 36%, #3b89ed 47%", "across": "#000 45%, transparent 46.2%", "down": "transparent 8%, #000 14%, #000 47%, transparent 51%" } },
+    "ojohnny": { "left": 0.455, "width": 0.555, "haze": { "sky": "#d952b1 10%, #f95a94 16%, #fc5592 28%, #fd5f80 34%, #fc7565 42%, #fd8052 52%", "across": "#000 49.4%, transparent 50.8%", "down": "transparent 10%, #000 16%, #000 47%, transparent 52%" } }
+  },
+  "pictures": {
+    "x-2138700254094540949": { "position": "50% 38.5%" },
+    "x-2138467783222374836": { "position": "0 50%", "zoom": 1.5, "origin": "3% 96%" },
+    "x-2138360420519879154": { "position": "50% 15%" },
+    "youtube-v1jgijxuwbk": { "zoom": 1.3, "origin": "50% 22%" },
+    "x-2138433899613114764": { "position": "50% 35%" },
+    "duck-dash": { "position": "50% 42%" }
+  }
+}

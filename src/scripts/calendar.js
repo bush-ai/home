@@ -43,7 +43,7 @@ if (calendarElement && dataElement) {
         anchor.href = source.url;
         anchor.target = '_blank';
         anchor.rel = 'noopener noreferrer';
-        anchor.className = 'detail-source';
+        anchor.className = 'text-link';
         anchor.textContent = sourceLabel(source.url, source.label) + ' ↗';
         paragraph.append(' ', anchor);
       }
@@ -61,6 +61,7 @@ if (calendarElement && dataElement) {
       anchor.target = '_blank';
       anchor.rel = 'noopener noreferrer';
       anchor.textContent = sourceLabel(url, label) + ' ↗';
+      anchor.className = 'text-link';
       // Video links open in the shared player.
       if (['youtube', 'twitch'].includes(parseMediaUrl(url)?.provider)) anchor.dataset.media = label;
       const paragraph = document.createElement('p');
@@ -137,11 +138,15 @@ if (calendarElement && dataElement) {
         extendedProps: { record: result, kind: 'match', status: 'completed' }
       });
     }
+    // Open on the month of the next event, which may not be this month.
+    const next = items.filter(item => item.extendedProps.status === 'upcoming').map(item => item.extendedProps.record.startDate).sort()[0];
     const calendar = new Calendar(calendarElement, {
       plugins: [dayGridPlugin, listPlugin, luxonPlugin],
       initialView: matchMedia('(max-width: 760px)').matches ? 'listMonth' : 'dayGridMonth',
+      initialDate: next > today ? next : today,
       timeZone: 'America/New_York',
-      headerToolbar: { left: 'prev,next today', center: 'title', right: 'dayGridMonth,listMonth' },
+      fixedWeekCount: false,
+      headerToolbar: { left: 'title', right: 'dayGridMonth,listMonth today prev,next' },
       buttonText: { today: 'Today', month: 'Month', list: 'List' },
       height: 'auto',
       dayMaxEvents: true,
@@ -153,7 +158,9 @@ if (calendarElement && dataElement) {
       eventContent(info) {
         const label = document.createElement('span');
         label.className = 'calendar-event-label';
-        label.textContent = (info.timeText ? info.timeText + ' ET · ' : '') + info.event.title + ' · ' + info.event.extendedProps.status;
+        label.textContent = info.view.type === 'dayGridMonth'
+          ? (info.timeText ? info.timeText + ' ET · ' : '') + info.event.title.replace(/^MW4 (NA )?/, '')
+          : info.event.title + ' · ' + info.event.extendedProps.status;
         return { domNodes: [label] };
       },
       eventDidMount(info) {

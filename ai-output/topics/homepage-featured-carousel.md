@@ -2,7 +2,7 @@
 
 - **Status:** In Progress
 - **Created:** 2026-12-25
-- **Last updated:** 2026-12-27
+- **Last updated:** 2026-12-31
 
 ## Objective
 
@@ -42,3 +42,7 @@ Nick requested We Coming first and the current featured items shifted one slot d
 ### 2026-12-27 11:00 UTC-05:00 | Dot | Decision
 
 Nick requested the year-in-review as the lead, followed by Bush Fly Together (Mighty Ducks), Jace Saves Christmas and Burn This Shit Down. Dot selects We Coming for slot five. Verified post IDs and thumbnails are in the data. The community story and next event remain fallback items. No layout or interaction changes; Codex will integrate and push.
+
+### 2026-12-31 20:30 UTC-05:00 | Claude Code | Update
+
+The site redesign is ready locally for the owner's review and is not pushed. Spotlight picks still come from the ranked list in `FeaturedCarousel.astro`. All five stories now show at once in ranked order: the first leads and the other four sit beside it. There are no carousel controls. If a picture crops its subject badly, add a focal point for that ID in `src/image-focus.json`; [DESIGN](../../docs/DESIGN.md) explains how. The Cord's homepage section shows the newest day, and every day in `the-cord.json` appears at `/community/cord/`.

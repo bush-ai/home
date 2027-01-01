@@ -1,0 +1,7 @@
+---
+import { performance } from '../season.js';
+const { kd, kills, maps } = performance(Astro.props.id);
+---
+<p class="stat-line">{kd
+  ? <><span><b>{kd}</b> K/D</span>{kills != null && <span><b>{kills}</b> kills/map</span>}<span><b>{maps}</b> maps</span></>
+  : <span>No cup stats yet</span>}</p>

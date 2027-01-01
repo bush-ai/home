@@ -1,20 +1,20 @@
 ---
 import { sitePath } from '../base.js';
 import Portrait from './Portrait.astro';
+import StatLine from './StatLine.astro';
 import { player } from '../data.js';
 
-const { title, members } = Astro.props;
+const { title, members, stats = false } = Astro.props;
 ---
 {members.length > 0 && <section class="roster-group">
   <h3>{title}</h3>
-  <div class="roster-people">
+  <div class:list={['roster-people', { 'roster-players': stats }]}>
     {members.map(member => {
       const person = player(member.playerId);
       const name = person?.handle || member.playerId;
       return <a class="person-card" href={sitePath('players/' + member.playerId + '/')}>
-        <Portrait id={member.playerId} name={name} />
-        <span class="person-name">{name}</span>
-        <span class="person-role">{member.role}</span>
+        <Portrait id={member.playerId} name={name} sizes={stats ? '(max-width:700px) 100vw, 50vw' : '33vw'} />
+        <span><strong class="person-name display">{name}</strong>{stats && member.role === 'player' ? <StatLine id={member.playerId} /> : <span class="person-role">{member.role}</span>}</span>
       </a>;
     })}
   </div>

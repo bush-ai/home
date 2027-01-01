@@ -1,0 +1,18 @@
+---
+import ContentIcon from './ContentIcon.astro';
+import MediaLink from './MediaLink.astro';
+import Thumbnail from './Thumbnail.astro';
+import { platformNames } from '../media/resolve.js';
+import { dayLabel } from '../season.js';
+const { item, ...attributes } = Astro.props;
+const platform = platformNames[item.platform] || item.platform;
+const author = item.author && `@${item.author.replace(/^@/, '')}`;
+---
+<article class="card" {...attributes}>
+  {item.thumbnail ? <Thumbnail item={item} /> : <MediaLink item={item} class="pic pic-empty" aria-label={`View ${item.title} on ${platform}`}><ContentIcon type={item.platform === 'x' ? 'post' : 'video'} /></MediaLink>}
+  <div>
+    <h3><MediaLink item={item} mark={!item.thumbnail}>{item.title}</MediaLink></h3>
+    {item.summary && <p>{item.summary}</p>}
+    <small>{item.publishedOn ? <time datetime={item.publishedOn}>{dayLabel(item.publishedOn)}, {item.publishedOn.slice(0, 4)}</time> : 'Date unavailable'} · {[platform, author].filter(Boolean).join(' · ')}</small>
+  </div>
+</article>

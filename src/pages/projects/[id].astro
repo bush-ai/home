@@ -18,17 +18,23 @@ const image = new URL(sitePath(existsSync(join(process.cwd(), 'public', thumbnai
 const category = project.kind === 'game' ? 'Game' : project.kind === 'stats' ? 'Stats project' : 'Project';
 ---
 <Layout title={project.title} description={project.summary || `Explore ${project.title} on BushAI.`} canonical={canonical} image={image}>
+  <a class="project-back more" href={sitePath('projects/')}>&larr; All projects</a>
   <div class="project-detail">
-    <a class="project-back" href={sitePath('projects/')}>&larr; All projects</a>
-    <div class="project-detail-grid">
-      <div>
-        <div class="eyebrow">BushAI / {category}</div>
-        <h1>{project.title}</h1>
-        {(project.description || project.summary) && <p class="project-description">{project.description || project.summary}</p>}
-        <ExternalLink class="button" href={project.url}>{project.kind === 'game' ? 'Play game' : 'Launch project'} &nearr;</ExternalLink>
-        <p class="muted project-launch-note">Opens the project in a new tab.</p>
-      </div>
-      <ProjectThumbnail project={project} />
+    <div>
+      <p class="muted">{category}</p>
+      <h1>{project.title}</h1>
+      {(project.description || project.summary) && <p class="project-description">{project.description || project.summary}</p>}
+      <ExternalLink class="button" href={project.url}>{project.kind === 'game' ? 'Play game' : 'Launch project'} &nearr;</ExternalLink>
+      <small>Opens the project in a new tab.</small>
     </div>
+    <ProjectThumbnail project={project} link={false} sizes="(max-width:1080px) 100vw, 60vw" />
   </div>
 </Layout>
+<style>
+  .project-back { display:inline-block; margin-top:28px; }
+  .project-detail { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:clamp(32px,4.5vw,92px); align-items:center; padding:28px 0 20px; }
+  h1 { margin:6px 0 20px; font-size:clamp(46px,4.6vw,88px); overflow-wrap:anywhere; }
+  .project-description { max-width:56ch; margin-bottom:28px; font-size:18px; }
+  small { display:block; margin-top:14px; }
+  @media (max-width:1080px) { .project-detail { grid-template-columns:minmax(0,1fr); } .project-detail :global(.pic) { order:-1; } }
+</style>

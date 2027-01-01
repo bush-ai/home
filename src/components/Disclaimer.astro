@@ -7,15 +7,15 @@ const sections = [
   ['Accuracy', 'Statistics, results, schedules, and community information are provided for informational purposes and may be incomplete, inaccurate, or outdated.'],
 ];
 ---
-<button class="disclaimer-open" type="button" aria-haspopup="dialog" data-disclaimer-open>Disclaimer</button>
-<dialog class="disclaimer" aria-labelledby="disclaimer-title" data-disclaimer>
-  <div class="disclaimer-bar">
+<button type="button" aria-haspopup="dialog" data-disclaimer-open>Disclaimer</button>
+<dialog class="dialog" aria-labelledby="disclaimer-title" data-disclaimer>
+  <div class="dialog-bar">
     <h2 id="disclaimer-title">Disclaimer</h2>
-    <button class="disclaimer-close" type="button" aria-label="Close" autofocus>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+    <button class="icon" data-disclaimer-close type="button" aria-label="Close" autofocus>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
     </button>
   </div>
-  <div class="disclaimer-text" tabindex="0" role="region" aria-labelledby="disclaimer-title">
+  <div class="dialog-text" tabindex="0" role="region" aria-labelledby="disclaimer-title">
     <p>BushAI is an independent, unofficial fan project created for entertainment, informational purposes, and community engagement.</p>
     {sections.map(([heading, text]) => <><h3>{heading}</h3><p>{text}</p></>)}
   </div>
@@ -23,6 +23,6 @@ const sections = [
 <script>
   import { openModal, setupModal } from '../scripts/modal.js';
   const dialog = document.querySelector('[data-disclaimer]');
-  setupModal(dialog, dialog.querySelector('.disclaimer-close'));
+  setupModal(dialog, dialog.querySelector('[data-disclaimer-close]'));
   document.querySelector('[data-disclaimer-open]').addEventListener('click', () => openModal(dialog));
 </script>

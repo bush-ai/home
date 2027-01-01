@@ -1,25 +1,28 @@
 # BushAI design direction
 
-BushAI is an independent esports publication. Give the photography room, keep navigation quiet and reserve the heaviest type for the masthead, lead story and score. Use the original logo and Vice City palette in both themes.
+BushAI looks like a professional sports publication: black or warm off-white pages, heavy condensed headlines, large photography, and one slanted edge repeated across the site. Tokens and shared components live in `src/styles/site.css`. Page styles build on them: `home.css`, `sections.css` (events, roster, projects), `stats.css` (stats and player profiles), `calendar.css` and `bush-tv.css`. Change a token or shared rule before adding an override.
 
-| Token | Dark | Light |
-| --- | --- | --- |
-| Canvas | `#08090c` | `#f4ecdc` |
-| Surface | `#101116` | `#faf5eb` |
-| Raised surface | `#191a20` | `#eee6d7` |
-| Text | `#f4ecdc` | `#19171b` |
-| Pink action | `#ff2d91` | `#b90058` |
-| Cyan link | `#00d9e8` | `#006879` |
-| Muted text | `#a0a2aa` | `#625d62` |
-| Rule | `#36383e` | `#d3c9bc` |
-| Strong rule | `#78787a` | `#968b80` |
+| Token | Dark | Light | Use |
+| --- | --- | --- | --- |
+| `--bg` | `#050506` | `#f2eee6` | Page |
+| `--panel` | `#141417` | `#e7e1d6` | Filters, strips, pop-ups |
+| `--band` | `#0e0e11` | `#ebe6dc` | Full-width shaded sections |
+| `--text` / `--muted` | `#fff` / `#b0b0b8` | `#141216` / `#57525a` | Copy |
+| `--line` | `#2b2b31` | `#d0c8ba` | Thin rules |
+| `--pink` | `#ff2d91` | `#c2005c` | Emphasis, current page, link underlines, losses |
+| `--cyan` | `#00d9e8` | `#006f7d` | Next event, source links, focus, wins |
+| `--purple` | `#5b21d9` | `#5b21d9` | Homepage Bush TV band |
 
-Inter throughout, with Arial and sans-serif fallbacks. Self-host the necessary licensed font files and include their license. Use compact heavy editorial headlines (40–78 px for the lead, 25–29 px for section titles), readable body copy around 14–16 px, and tabular figures for statistics. Use 8, 16, 24, 32 and 48 px spacing steps, square corners, and thin rules. Pink marks actions or emphasis, cyan marks links, and checks for text and focus contrast apply in both themes.
+**Type.** The wordmark and display type are static cuts of Archivo in `src/fonts/`, licensed in `public/archivo-license.txt`. The condensed cut is for page and section headings, lead stories, names, dates and scores. Everything else is Inter, including supporting headlines, copy and controls. Body copy is 16px and nothing readable goes below 13px.
 
-Use a slim sticky masthead and a bold edition title. Pair a generous media frame with one headline, a short summary and one pink action. Keep the five spotlight controls together. Use the existing banner behind unavailable imagery. Align the schedule and latest score on one ruled strip, then let reporting, roster portraits, calendar and The Cord breathe. Separate sections with space and fine rules. Avoid glow, decorative shadows and layers of boxed panels.
+**Layout.** `--pad` is the side margin for every section and already widens with the screen. Use `.bleed` for parts that reach the screen edges. Sections are separated by space and thin rules, not boxed cards, glows or shadows. Corners are square, except for the main action pill. `--lean` is the only slant angle. Breakpoints are 1080px and 700px. Community and Media use equal cards in `.wall`, newest first. The Bush TV player keeps a slim dark frame in both themes.
 
-Keep the 1320 px maximum content width and roughly 48, 28 and 16 px side gutters at wide, medium and mobile widths. Use the prototype's 1050, 760 and 380 px breakpoints as starting points. Stack the lead and lower columns on mobile, use two roster columns, and reduce media columns as space allows. Let long team and event titles wrap. Keep schedule navigation available at narrow widths even when the ticker is compressed. Keep stats readable without dropping columns silently.
+**Pictures.** Files in `public/portraits`, `public/creators` and `public/project-thumbnails` are resized during the build, so add them at full size. `src/image-focus.json` holds optional framing:
 
-Default to dark, use `bushai-theme` in localStorage, apply the saved preference before paint, and keep switching usable if storage fails. Update the control's accessible action label and page theme color. Use a disclosure button for mobile navigation with accurate expanded state, Escape and focus return. Use pressed buttons for filter state and an accessible empty state. Render an initial sourced fact in HTML and announce manual fact changes politely. Honor reduced motion. Core content and links remain available without JavaScript.
+- `portraits`: the part of a wide portrait to keep in slanted frames, as `left` and `width` fractions. Leave out names painted into the picture. Without an entry, the middle 60% is used.
+- `banner`: the same for the homepage player banner, where it differs. `haze` paints sky over a name that would show at the edge.
+- `pictures`: a `position`, and optionally `zoom` and `origin`, for a content or project ID whose subject is cropped badly. Most pictures need none.
 
-Show a short coverage note beside incomplete match and map stats. Use a consistent “Unavailable” treatment for missing metrics and display verified zeros as numbers. Label engagement with its metric and observation date. Leave link cards usable when the source provides no thumbnail or embed.
+**Behavior.** Dark is the default and `bushai-theme` stores the choice, applied before paint. Filters use pressed buttons. Mobile navigation is a disclosure button that closes with Escape. Honor reduced motion, and keep content and links usable without JavaScript.
+
+**Data.** Tournament results group by `eventId`, then team. A placement shows when the event's `note` has a sentence with “Placement”, “finished” or “won”. Show a short coverage note beside incomplete stats, use “Unavailable” for missing metrics, and show verified zeros as numbers. Win and loss colors always appear with the score or the word.

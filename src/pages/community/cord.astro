@@ -1,0 +1,24 @@
+---
+import CommunityNav from '../../components/CommunityNav.astro';
+import Layout from '../../layouts/Layout.astro';
+import { data } from '../../data.js';
+const dateLabel = date => new Intl.DateTimeFormat('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(date));
+---
+<Layout title="The Cord" description="Daily highlights from the Bush Discord, newest first.">
+  <CommunityNav active="cord" title="The Cord">Daily highlights from the Bush Discord.</CommunityNav>
+  {data.theCord.map(day => <article class="day" id={day.id}>
+    <header><time datetime={day.date}>{dateLabel(day.date)}</time><h2>{day.headline}</h2></header>
+    <ul>{day.highlights.map(({ title, summary }) => <li><h3>{title}</h3><p>{summary}</p></li>)}</ul>
+  </article>)}
+  {data.theCord.length === 0 && <p class="muted">No digests yet.</p>}
+</Layout>
+<style>
+  .day { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:20px clamp(32px,4.5vw,92px); padding:36px 0 44px; border-top:1px solid var(--line); }
+  .day:first-of-type { border:0; padding-top:10px; }
+  time { color:var(--muted); font-size:15px; font-weight:600; }
+  h2 { margin-top:8px; color:var(--pink); }
+  ul { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px clamp(30px,2.6vw,52px); }
+  p { max-width:60ch; margin-top:6px; color:var(--muted); line-height:1.55; }
+  @media (max-width:1080px) { .day { grid-template-columns:minmax(0,1fr); } }
+  @media (max-width:700px) { ul { grid-template-columns:minmax(0,1fr); gap:20px; } }
+</style>

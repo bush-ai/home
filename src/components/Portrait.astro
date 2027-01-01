@@ -1,13 +1,10 @@
 ---
-import { assetPath } from '../asset-path.js';
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { Image } from 'astro:assets';
+import { localImage } from '../images.js';
 
-const { id, name } = Astro.props;
-const extensions = ['webp', 'jpg', 'png'];
-const extension = extensions.find(ext => existsSync(join(process.cwd(), 'public', 'portraits', `${id}.${ext}`)));
-const portrait = extension ? assetPath(`portraits/${id}.${extension}`) : assetPath('portraits/default.jpeg');
+const { id, name, sizes = '50vw' } = Astro.props;
+const image = localImage(`portraits/${id}`);
 ---
-<div class:list={['portrait', { 'portrait-fallback': !extension }]}>
-  <img src={portrait} alt={extension ? `Portrait of ${name}` : ''} loading="lazy" />
+<div class:list={['portrait', { 'portrait-fallback': !image }]}>
+  <Image src={image || localImage('portraits/default')} alt={image ? `Portrait of ${name}` : ''} widths={[400, 800, 1200]} sizes={sizes} loading="eager" decoding="sync" />
 </div>

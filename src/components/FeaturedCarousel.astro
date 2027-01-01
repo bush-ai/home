@@ -3,8 +3,8 @@ import ExternalLink from './ExternalLink.astro';
 import MediaLink from './MediaLink.astro';
 import PlayBadge from './PlayBadge.astro';
 import { sitePath } from '../base.js';
-import { assetPath } from '../asset-path.js';
 import { data } from '../data.js';
+import { focusStyle, localImage } from '../images.js';
 import { isVideo, resolveMedia } from '../media/resolve.js';
 
 const { nextEvent } = Astro.props;
@@ -24,57 +24,24 @@ const eventSummary = nextEvent && [
 ].join('. ');
 const slides = featured.flatMap(([records, id]) => {
   const item = records.find(item => item.id === id && item.status === 'confirmed');
-  return item ? [{ item, media: resolveMedia(item), date: item.publishedOn, title: item.title, summary: item.summary, href: item.url, image: records === data.projects ? assetPath(`project-thumbnails/${id}.webp`) : item.thumbnail?.url }] : [];
+  return item ? [{ item, media: resolveMedia(item), date: item.publishedOn, title: item.title, summary: item.summary, href: item.url, focus: focusStyle(id), image: records === data.projects ? localImage(`project-thumbnails/${id}`)?.src : item.thumbnail?.url }] : [];
 });
 if (nextEvent && slides.length < 5) {
-  slides.push({ date: nextEvent.startDate, title: nextEvent.title, summary: eventSummary, href: sitePath('events/'), image: undefined });
+  slides.push({ date: nextEvent.startDate, title: nextEvent.title, summary: eventSummary, href: sitePath('events/'), image: undefined, focus: undefined });
 }
 const visibleSlides = slides.slice(0, 5);
 ---
-{visibleSlides.length > 0 && <section class="featured-carousel" aria-label="Featured stories" aria-roledescription="carousel" data-carousel>
-  <noscript><style>.featured-carousel .featured-slides { display:block; }.featured-carousel [data-slide][hidden] { visibility:visible; pointer-events:auto; }</style></noscript>
-  <div class="featured-slides" aria-live="polite">
-    {visibleSlides.map((slide, index) => <article class:list={['featured-slide', { 'featured-slide-art': slide.image }]} aria-roledescription="slide" aria-label={`${index + 1} of ${visibleSlides.length}`} data-slide hidden={index !== 0}>
-      {slide.image && <div class="featured-image">
-        <img src={slide.image} alt="" loading={index === 0 ? 'eager' : 'lazy'} onerror="this.hidden=true" />
-        {slide.media && <MediaLink item={slide.item} class="featured-play" aria-label={`${isVideo(slide.media) ? 'Play' : 'View'} ${slide.title}`}>{isVideo(slide.media) && <PlayBadge />}</MediaLink>}
-      </div>}
-      <div class="featured-copy">
-        {slide.date && <time class="eyebrow" datetime={slide.date}>{slide.date}</time>}
-        <h2>{slide.media
-          ? <MediaLink item={slide.item} mark>{slide.title}</MediaLink>
-          : <ExternalLink href={slide.href}>{slide.title}{slide.href.startsWith('https://') && <span aria-hidden="true"> ↗</span>}</ExternalLink>}</h2>
-        {slide.summary && <p>{slide.summary}</p>}
+{visibleSlides.length > 0 && <section class="spot" aria-label="Spotlight">
+    {visibleSlides.map((slide, index) => <article>
+      <div class="pic">
+        {slide.image && <img src={slide.image} alt="" loading={index === 0 ? 'eager' : 'lazy'} style={slide.focus} onerror="this.hidden=true" />}
+        {slide.media
+          ? <MediaLink item={slide.item} class="spot-play" aria-label={`${isVideo(slide.media) ? 'Play' : 'View'} ${slide.title}`}>{isVideo(slide.media) && <PlayBadge />}</MediaLink>
+          : <ExternalLink href={slide.href} class="spot-play" aria-label={`Open ${slide.title}`} />}
       </div>
+      <h2>{slide.media
+        ? <MediaLink item={slide.item}>{slide.title}</MediaLink>
+        : <ExternalLink href={slide.href}>{slide.title}{slide.href.startsWith('https://') && <span aria-hidden="true"> ↗</span>}</ExternalLink>}</h2>
+      {slide.summary && <p>{slide.summary}</p>}
     </article>)}
-  </div>
-  {visibleSlides.length > 1 && <div class="featured-controls" hidden data-controls>
-    <button type="button" data-previous aria-label="Previous featured item">&#8592;</button>
-    <div class="featured-indicators" role="group" aria-label="Choose a featured item">
-      {visibleSlides.map(slide => <button type="button" data-indicator aria-label={`Show ${slide.title}`} aria-pressed="false"><span></span></button>)}
-    </div>
-    <button type="button" data-next aria-label="Next featured item">&#8594;</button>
-  </div>}
 </section>}
-<script>
-  const carousel = document.querySelector('[data-carousel]');
-  if (carousel) {
-    const slides = [...carousel.querySelectorAll<HTMLElement>('[data-slide]')];
-    const controls = carousel.querySelector('[data-controls]');
-    if (slides.length > 1 && controls) {
-      const previous = controls.querySelector('[data-previous]');
-      const next = controls.querySelector('[data-next]');
-      const indicators = [...controls.querySelectorAll('[data-indicator]')];
-      let index = 0;
-      const show = () => {
-        slides.forEach((slide, i) => { slide.hidden = i !== index; });
-        indicators.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
-      };
-      previous.addEventListener('click', () => { index = (index + slides.length - 1) % slides.length; show(); });
-      next.addEventListener('click', () => { index = (index + 1) % slides.length; show(); });
-      indicators.forEach((button, i) => button.addEventListener('click', () => { index = i; show(); }));
-      show();
-      controls.hidden = false;
-    }
-  }
-</script>

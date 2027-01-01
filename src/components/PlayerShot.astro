@@ -1,0 +1,14 @@
+---
+import { Image } from 'astro:assets';
+import { localImage, portraitCrop } from '../images.js';
+
+// A portrait cropped to the player and cut on the site's angle. The frame sets --h.
+const { id, sizes, loading = 'lazy', banner = false } = Astro.props;
+const image = localImage(`portraits/${id}`);
+const { left, width, haze } = portraitCrop(id, banner);
+---
+<span class="shot">
+  <span>{image
+    ? <Image src={image} alt="" widths={[480, 800, 1200, image.width]} sizes={sizes} loading={loading} decoding="sync" style={`--left:${left};--crop:${width}`} />
+    : <Image src={localImage('portraits/default')} alt="" widths={[480, 800]} sizes={sizes} loading={loading} class="shot-logo" />}{image && haze && <i class="shot-haze" style={`--left:${left};--crop:${width};--sky:${haze.sky};--across:${haze.across};--down:${haze.down}`}></i>}</span>
+</span>

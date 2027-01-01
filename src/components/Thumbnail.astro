@@ -1,13 +1,13 @@
 ---
 import MediaLink from './MediaLink.astro';
 import PlayBadge from './PlayBadge.astro';
+import { focusStyle } from '../images.js';
 import { isVideo, platformNames, resolveMedia } from '../media/resolve.js';
-const { item, type } = Astro.props;
-const category = type || (item.kind === 'video' ? 'video' : item.kind === 'story' ? 'story' : item.platform === 'twitch' ? 'clip' : 'post');
+const { item, loading = 'lazy' } = Astro.props;
 const platform = platformNames[item.platform] || (item.platform === 'reddit' ? 'Reddit' : item.platform);
 const playable = isVideo(resolveMedia(item));
 ---
-{item.thumbnail && <MediaLink item={item} class={`thumbnail-link thumbnail-${category}`} aria-label={playable ? `Play ${item.title}` : `View ${item.title} on ${platform}`}>
-  <img src={item.thumbnail.url} alt={item.thumbnail.alt || ''} loading="lazy" onerror="this.parentElement.remove()" />
+{item.thumbnail && <MediaLink item={item} class="pic" aria-label={playable ? `Play ${item.title}` : `View ${item.title} on ${platform}`}>
+  <img src={item.thumbnail.url} alt={item.thumbnail.alt || ''} loading={loading} style={focusStyle(item.id)} onerror="this.parentElement.remove()" />
   {playable && <PlayBadge />}
 </MediaLink>}

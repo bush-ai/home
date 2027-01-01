@@ -1,55 +1,93 @@
 ---
 import { sitePath } from '../base.js';
-import MediaLink from '../components/MediaLink.astro';
 import EventCalendar from '../components/EventCalendar.astro';
-import Thumbnail from '../components/Thumbnail.astro';
-import Portrait from '../components/Portrait.astro';
-import Layout from '../layouts/Layout.astro';
-import TheCord from '../components/TheCord.astro';
 import FeaturedCarousel from '../components/FeaturedCarousel.astro';
-import CreatorBanner from '../components/CreatorBanner.astro';
-import { data, event, player, recent } from '../data.js';
-
+import MediaLink from '../components/MediaLink.astro';
+import PlayerShot from '../components/PlayerShot.astro';
+import ProjectThumbnail from '../components/ProjectThumbnail.astro';
+import Thumbnail from '../components/Thumbnail.astro';
+import Layout from '../layouts/Layout.astro';
+import { data, event, recent } from '../data.js';
+import { tvLibrary } from '../media/tv-library.js';
+import { dateRange, dayLabel, isLoss, latestResult as last, lineup, participation, seasonRecords, shortTitle, upcomingEvents } from '../season.js';
 import '../styles/home.css';
 
-const today = new Date().toISOString().slice(0, 10);
-const updates = recent(data.community.filter(item => item.status === 'confirmed')).slice(0, 3);
-const next = data.events.filter(e => e.state === 'scheduled' && e.startDate && (e.endDate || e.startDate) >= today && e.bushParticipation !== 'not-entered').sort((a, b) => a.startDate.localeCompare(b.startDate))[0];
-const result = data.results.filter(r => r.score && (r.playedOn || event(r.eventId)?.startDate)).sort((a, b) => {
-  const date = r => r.playedOn || event(r.eventId).startDate;
-  return date(b).localeCompare(date(a));
-})[0];
-const lineup = data.rosters.filter(r => r.state === 'current').flatMap(r => r.members.filter(m => m.role === 'player').map(m => m.playerId));
-const dateLabel = date => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(date));
+const upcoming = upcomingEvents();
+const [next] = upcoming;
+const records = seasonRecords();
+const videos = tvLibrary();
+const collage = videos.filter(video => video.thumbnail && video.media.ratio === '16:9').slice(0, 8);
+const latest = recent(data.community.filter(item => item.status === 'confirmed')).slice(0, 4);
+const [cord] = data.theCord;
+const projects = data.projects.filter(project => new URL(project.url).hostname !== 'github.com').slice(0, 5);
 ---
 <Layout title="Home">
-  <div class="home-intro">
-    <div><span class="eyebrow">Call of Duty Challengers</span><h1>THE BUSH</h1><p class="home-deck">Independent coverage of Bush esports.</p></div>
-  </div>
+  <h1 class="sr">BushAI: independent coverage of Bush esports</h1>
+
+  <section class="ticker bleed" aria-label="Scores and schedule">
+    {last && <a class="final" href={sitePath(`events/#result-${last.id}`)}>
+      <small>Final{event(last.eventId) && `, ${shortTitle(event(last.eventId).title)}`}</small>
+      <span class:list={{ lost: isLoss(last) }}>Bush<b>{last.score.bush}</b></span>
+      <span class:list={{ lost: !isLoss(last) }}>{last.opponent || 'Opponent unavailable'}<b>{last.score.opponent}</b></span>
+    </a>}
+    {upcoming.slice(0, 4).map((item, index) => <a href="#schedule" class:list={{ next: index === 0 }}>
+      <small>{index ? 'Upcoming' : 'Next up'}</small><strong>{dateRange(item)}</strong><span>{shortTitle(item.title)}</span>
+    </a>)}
+  </section>
+
+  {lineup.length > 0 && <section class="pano bleed" aria-label="The roster" style={`--n:${lineup.length}`}>
+    {lineup.map(person => <a href={sitePath(`players/${person.id}/`)}>
+      <PlayerShot id={person.id} banner sizes="(max-width:700px) 90vw, 65vw" loading="eager" />
+      <strong>{person.handle}</strong>
+    </a>)}
+  </section>}
+
   <FeaturedCarousel nextEvent={next} />
-  <div class="hub-strip">
-    <article class="card">
-      <span class="eyebrow">Upcoming event</span>
-      {next ? <><strong class="hub-number">{dateLabel(next.startDate)}{next.endDate && next.endDate !== next.startDate && ` – ${dateLabel(next.endDate)}`}</strong><h3>{next.title}</h3><p>Bush participation {next.bushParticipation}</p></> : <p>No upcoming event dates available.</p>}
-      <a href="#schedule">Full calendar</a>
-    </article>
-    <article class="card">
-      <span class="eyebrow">Recent result</span>
-      {result ? <><strong class="hub-number" data-outcome={result.outcome}>{result.score.bush} – {result.score.opponent}</strong><h3>Bush vs. {result.opponent || 'opponent unavailable'}</h3><p>{event(result.eventId)?.title}</p></> : <p>No scored results available.</p>}
-      <a href={sitePath('events/#results')}>Tournament results</a>
-    </article>
-  </div>
-  <CreatorBanner />
-  <div class="hub-editorial">
-    <section class="section" aria-labelledby="updates-heading">
-      <div class="home-section-heading"><h2 id="updates-heading">Latest from the Bush</h2><a href={sitePath('community/')}>Community</a></div>
-      {updates.map(item => <article class="hub-update"><Thumbnail item={item} /><div><small>{item.publishedOn || 'Date unavailable'}{item.author && ` · @${item.author.replace(/^@/, '')}`}</small><h3><MediaLink item={item}>{item.title}</MediaLink></h3>{item.summary && <p>{item.summary}</p>}</div></article>)}
+
+  <section class="tv-band bleed">
+    <div><h2>Bush TV</h2><p>{videos.length} videos, back to back. Press play and stay a while.</p><a class="button" href={sitePath('bush-tv/')}>Start watching</a></div>
+    <ul aria-hidden="true">{collage.map(video => <li><img src={video.thumbnail} alt="" loading="lazy" onerror="this.remove()" /></li>)}</ul>
+  </section>
+
+  <section class="section" id="schedule" aria-labelledby="calendar-heading">
+    <div class="head"><h2 id="calendar-heading">Schedule</h2><a href={sitePath('events/')}>All events</a></div>
+    <div class="sched">
+      <div class="season">
+        {next ? <div class="next-date"><strong>{dateRange(next)}</strong><span>{next.title}</span><small>{participation(next)}</small></div>
+          : <p class="muted">No upcoming event dates available.</p>}
+        {records.length > 0 && <>
+          <h3>This season</h3>
+          <table><thead class="sr"><tr><th>Event</th><th>Record</th></tr></thead><tbody>
+            {records.map(({ event: item, wins, losses }) => <tr><th><a href={sitePath(`events/#${item.id}`)}>{shortTitle(item.title)}</a></th><td>{wins}–{losses}</td></tr>)}
+          </tbody></table>
+          <small>Tracked Bush results.</small>
+        </>}
+      </div>
+      <EventCalendar />
+    </div>
+  </section>
+
+  <div class="two bleed">
+    <section aria-labelledby="crowd-heading">
+      <div class="head"><h2 id="crowd-heading">Fresh from the crowd</h2><a href={sitePath('community/')}>Community</a></div>
+      <div class="fresh">{latest.map(item => <article>
+        <Thumbnail item={item} />
+        <div><h3><MediaLink item={item}>{item.title}</MediaLink></h3>{item.summary && <p>{item.summary}</p>}<small>{[item.publishedOn && dayLabel(item.publishedOn), item.author?.replace(/^@/, '')].filter(Boolean).join(', ')}</small></div>
+      </article>)}</div>
     </section>
-    <section class="section" aria-labelledby="lineup-heading">
-      <div class="home-section-heading"><h2 id="lineup-heading">The roster</h2><a href={sitePath('roster/')}>Full roster</a></div>
-      <div class="hub-roster">{[...new Set(lineup)].map(id => <a href={sitePath(`players/${id}/`)}><Portrait id={id} name={player(id).handle} /><strong>{player(id).handle}</strong></a>)}</div>
-    </section>
+    {cord && <section class="cord" aria-labelledby="cord-heading">
+      <div class="head"><h2 id="cord-heading">The Cord</h2><a href={sitePath('community/cord/')}>Past days</a></div>
+      <p class="cord-line display"><a href={sitePath(`community/cord/#${cord.id}`)}>{cord.headline}</a></p>
+      <div>{cord.highlights.slice(0, 4).map(({ title, summary }) => <article><h3>{title}</h3><p>{summary}</p></article>)}</div>
+      {cord.highlights.length > 4 && <a class="more" href={sitePath(`community/cord/#${cord.id}`)}>Read all {cord.highlights.length} highlights</a>}
+    </section>}
   </div>
-  <div id="schedule"><EventCalendar /></div>
-  <TheCord days={data.theCord} />
+
+  <section class="section" aria-labelledby="projects-heading">
+    <div class="head"><h2 id="projects-heading">Play and explore</h2><a href={sitePath('projects/')}>All projects</a></div>
+    <div class="made">{projects.map((project, index) => <article>
+      <ProjectThumbnail project={project} sizes={index ? '25vw' : '50vw'} />
+      <h3><a href={sitePath(`projects/${project.id}/`)}>{project.title}</a></h3>
+    </article>)}</div>
+  </section>
 </Layout>

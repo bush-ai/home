@@ -1,28 +1,25 @@
 ---
+import { sitePath } from '../base.js';
 import { data } from '../data.js';
 const records = {
   events: data.events,
   results: data.results.map(({id,eventId,opponent,playedOn,outcome,score,status,note,sources,location,onlineStatus,bracketUrl,broadcastUrl}) => ({id,eventId,opponent,playedOn,outcome,score,status,note,sources,location,onlineStatus,bracketUrl,broadcastUrl}))
 };
 ---
-<section class="section calendar-section" aria-labelledby="calendar-heading">
-  <div class="calendar-intro">
-    <div><span class="eyebrow">The Bush calendar</span><h2 id="calendar-heading">Schedule</h2></div>
-    <p class="muted">Times shown in Eastern Time. Dates without a time are shown as date-only entries.</p>
-  </div>
-  <div class="calendar-legend" aria-label="Event status">
-    <span class="legend-upcoming">Upcoming</span>
-    <span class="legend-completed">Completed</span>
-  </div>
+<div class="calendar">
   <div id="calendar" aria-label="Tournament and match calendar"></div>
-  <p id="calendar-error" class="muted" hidden>Calendar unavailable. The schedule and results are listed below.</p>
-  <noscript><style>#calendar:empty { min-height: 0; }</style><p class="muted">Enable JavaScript for the interactive calendar. The schedule and results are listed below.</p></noscript>
+  <div class="calendar-notes">
+    <p>Times are Eastern. Events without a time show the date only.</p>
+    <p class="calendar-legend"><span class="legend-upcoming">Upcoming</span><span>Completed</span></p>
+  </div>
+  <p id="calendar-error" class="muted" hidden>Calendar unavailable. See <a class="text-link" href={sitePath('events/#listings')}>all event listings</a>.</p>
+  <noscript><style>#calendar:empty { min-height:0 !important; }</style><p class="muted">The interactive calendar needs JavaScript. See <a class="text-link" href={sitePath('events/#listings')}>all event listings</a>.</p></noscript>
   <script id="calendar-data" type="application/json" set:html={JSON.stringify(records).replace(/</g, '\\u003c')}></script>
-  <dialog id="event-details" class="event-details" aria-labelledby="event-details-title">
-    <div class="details-heading"><div><span class="eyebrow">Event details</span><h2 id="event-details-title"></h2></div><button type="button" id="close-event" aria-label="Close event details">✕</button></div>
-    <div id="event-details-content"></div>
+  <dialog id="event-details" class="dialog" aria-labelledby="event-details-title">
+    <div class="dialog-bar"><h2 id="event-details-title"></h2><button class="icon" type="button" id="close-event" aria-label="Close event details"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <div class="dialog-text" id="event-details-content" tabindex="0" role="region" aria-labelledby="event-details-title"></div>
   </dialog>
-</section>
+</div>
 <script>
   import '../scripts/calendar.js';
 </script>
