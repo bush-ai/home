@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "cord-2027-01-01",
+      "date": "2027-01-01",
+      "headline": "New year, scrim suspense and Rayless on a roll",
+      "highlights": [
+        {
+          "title": "Happy New Bush",
+          "summary": "The Cord rang in 2027 with New Year greetings and a late-night search for a ranked squad. Apparently even the holiday countdown needs a four-stack."
+        },
+        {
+          "title": "A day off or homework?",
+          "summary": "Fans wondered whether the boys would get New Year’s Day off after the previous night’s practices. One theory was that Kremer might have assigned homework instead."
+        },
+        {
+          "title": "The scrim schedule mystery",
+          "summary": "By afternoon, fans were asking whether practice was happening at all. The chat discussed a possible cancellation, but no official reason was confirmed. Even a day off can turn into a scouting report."
+        },
+        {
+          "title": "Rayless gets his flowers",
+          "summary": "The chat briefly switched to League of Legends and had plenty of love for Rayless, with some fans impressed by his top-lane play. The unofficial Bush MVP race apparently spans multiple games."
+        },
+        {
+          "title": "The late-night watch party watch",
+          "summary": "After talk of a possible evening tournament, fans kept checking whether Jerry would go live again and asked Sweggy for an update. No tournament was confirmed."
+        }
+      ],
+      "sourceLabel": "Bush Discord #general (curated community discussion)",
+      "reviewedAt": "2027-01-02T05:08:33Z",
+      "coverageNote": "Partial New Year’s Day capture from 12:21 a.m. through 10:57 p.m. ET (last captured 10:57:29 p.m.). Later discussion not checked."
+    },
+    {
       "id": "cord-2026-12-31",
       "date": "2026-12-31",
       "headline": "Snow angels, New Year's scrims and Bully Bush",
@@ -40,8 +70,8 @@
         }
       ],
       "sourceLabel": "Bush Discord #general (curated community discussion)",
-      "reviewedAt": "2027-01-01T04:15:23Z",
-      "coverageNote": "New Year's Eve recap through 11:08 p.m. ET (last captured discussion at 11:08:50 p.m.); later messages not checked."
+      "reviewedAt": "2027-01-02T05:08:33Z",
+      "coverageNote": "New Year’s Eve recap, with follow-up capture through 11:48 p.m. ET (last captured message 11:48:44 p.m.). Later messages not checked; no additional team highlights."
     },
     {
       "id": "cord-2026-12-30",
@@ -250,23 +280,6 @@
       ],
       "sourceLabel": "Bush Discord #general (curated community discussion)",
       "reviewedAt": "2026-12-27T16:40:33Z"
-    },
-    {
-      "id": "cord-2026-12-25",
-      "date": "2026-12-25",
-      "headline": "Christmas at the Bush",
-      "highlights": [
-        {
-          "title": "Merry Bushmas",
-          "summary": "Holiday greetings and GIFs took over the chat, with some good-natured Rayless banter along the way."
-        },
-        {
-          "title": "Christmas dinner rankings",
-          "summary": "Lasagna, chicken parm and prime rib all made appearances in the holiday dinner discussion. No official leaderboard, unfortunately."
-        }
-      ],
-      "sourceLabel": "Bush Discord #general (curated community discussion)",
-      "reviewedAt": "2026-12-27T01:53:27Z"
     }
   ]
 }

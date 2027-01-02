@@ -2,6 +2,82 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "x-2139090640541798755",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2139090640541798755",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Public X post by @BushIntel1A. Published 2027-01-01 3:05 PM ET. Exact author and text confirmed via official X oEmbed."
+        },
+        {
+          "url": "https://pbs.twimg.com/amplify_video_thumb/2139090101258846209/img/e6NyfetD_9EtO8HO.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Media URL recorded in Max handoff, independently checked HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "The Bush Is Getting Stronger",
+      "kind": "video",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2139090640541798755",
+      "publishedOn": "2027-01-01",
+      "summary": "BushAI video post captioned \"The Bush Is Getting Stronger\", tagging @tBushGaming.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2139090640541798755",
+          "observedAt": "2027-01-02T04:59:38Z",
+          "views": 417,
+          "likes": 12,
+          "reposts": 1,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2139090101258846209/img/e6NyfetD_9EtO8HO.jpg",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2139090640541798755",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      }
+    },
+    {
+      "id": "x-2138870822446248000",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/BushIntel1A/status/2138870822446248000",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Public X post by @BushIntel1A. Published 2027-01-01 12:31 AM ET. Links https://tbushai.com/. Exact author and text confirmed via official X oEmbed."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha7LZ-fXcAAPhkz.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Media URL recorded in Max handoff, independently checked HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "New year. New look. Same Bush.",
+      "kind": "story",
+      "platform": "x",
+      "url": "https://x.com/BushIntel1A/status/2138870822446248000",
+      "publishedOn": "2027-01-01",
+      "summary": "BushAI image post \"New year. New look. Same Bush.\" with three photos, linking https://tbushai.com/.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/BushIntel1A/status/2138870822446248000",
+          "observedAt": "2027-01-02T04:59:38Z",
+          "views": 1157,
+          "likes": 22,
+          "reposts": 3,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha7LZ-fXcAAPhkz.jpg",
+        "sourceUrl": "https://x.com/BushIntel1A/status/2138870822446248000",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      }
+    },
+    {
       "id": "x-2138714263774511590",
       "status": "confirmed",
       "verifiedAt": "2027-01-01T04:15:23Z",

@@ -191,7 +191,7 @@
       "title": "MW4 NA Challengers Cup 5",
       "region": "NA",
       "status": "confirmed",
-      "verifiedAt": "2026-12-23T03:56:10Z",
+      "verifiedAt": "2027-01-02T05:08:33Z",
       "sources": [
         {
           "url": "https://www.faceit.com/en/codmw4/tournaments",
@@ -200,6 +200,11 @@
         {
           "url": "https://www.callofdutyleague.com/en-us/challengers/schedule",
           "checkedAt": "2026-12-23T03:56:10Z"
+        },
+        {
+          "url": "https://www.faceit.com/en/championship/ff2811cb-099f-41bd-82f3-71b84f06bd70/Call%20of%20Duty%20NA%20Challengers%20Cup%205%20Day%201/rules",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Official FACEIT Cup 5 Day 1 listing: registration opens Jan 2 02:30 UTC; event Jan 23 17:00 UTC."
         }
       ],
       "startDate": "2027-01-23",
@@ -208,7 +213,7 @@
       "timeZone": "UTC",
       "state": "scheduled",
       "bushParticipation": "unconfirmed",
-      "note": "Bush entry and match details are not confirmed."
+      "note": "FACEIT lists registration opening Jan 1 at 9:30 p.m. ET and the Day 1 start at noon ET January 23. Bush entry and match details remain unconfirmed."
     },
     {
       "id": "mw4-na-cup-6",

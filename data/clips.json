@@ -2,6 +2,311 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "twitch-litigiouspiercingthymefloof-cl9sa-lp0or-qwa",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:10:27Z",
+      "sources": [
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/LitigiousPiercingThymeFloof-_cl9SA_lP0oR_Qwa",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Exact public Twitch clip link returned HTTP 200; playback not tested."
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Public ClipRadar Jersey Jerry listing: exact clip slug, title, date, displayed duration and thumbnail; not persisted from API output."
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6a8f88a9-a50d-4ea7-8df5-fb7b3a590f36/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Matched public thumbnail returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "JJ hype + Tarps off",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/LitigiousPiercingThymeFloof-_cl9SA_lP0oR_Qwa",
+      "publishedOn": "2026-12-29",
+      "playerIds": [],
+      "durationSeconds": 60,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6a8f88a9-a50d-4ea7-8df5-fb7b3a590f36/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2027-01-02T05:10:27Z"
+      },
+      "note": "Video library: highlights. Channel: Jersey Jerry."
+    },
+    {
+      "id": "twitch-triangularinspiringkuducurselit-q-8t3jkdv-ghmghh",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:10:27Z",
+      "sources": [
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/TriangularInspiringKuduCurseLit-Q_8T3JKdV_GhMGHh",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Exact public Twitch clip link returned HTTP 200; playback not tested."
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Public ClipRadar Jersey Jerry listing: exact clip slug, title, date, displayed duration and thumbnail; not persisted from API output."
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/def35e6b-7d18-430a-bba7-0327ea6d6e49/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Matched public thumbnail returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Byron blicks Johnny",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/TriangularInspiringKuduCurseLit-Q_8T3JKdV_GhMGHh",
+      "publishedOn": "2026-12-29",
+      "playerIds": [
+        "ojohnny"
+      ],
+      "durationSeconds": 12,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/def35e6b-7d18-430a-bba7-0327ea6d6e49/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2027-01-02T05:10:27Z"
+      },
+      "note": "Video library: highlights. Channel: Jersey Jerry."
+    },
+    {
+      "id": "twitch-grotesqueyawningcrabkapow-hhcochbsrh3c6ofd",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:10:27Z",
+      "sources": [
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/GrotesqueYawningCrabKAPOW-hHCoCHBsrH3c6OFD",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Exact public Twitch clip link returned HTTP 200; playback not tested."
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Public ClipRadar Jersey Jerry listing: exact clip slug, title, date, displayed duration and thumbnail; not persisted from API output."
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/81e5302d-f18e-4f23-8538-472d66716d11/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Matched public thumbnail returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Bush lobbying up with Empire",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/GrotesqueYawningCrabKAPOW-hHCoCHBsrH3c6OFD",
+      "publishedOn": "2026-12-29",
+      "playerIds": [],
+      "durationSeconds": 50,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/81e5302d-f18e-4f23-8538-472d66716d11/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2027-01-02T05:10:27Z"
+      },
+      "note": "Video library: highlights. Channel: Jersey Jerry."
+    },
+    {
+      "id": "twitch-savageimpartialgoblinbiblethump-skft9l-0uwkmodov",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:10:27Z",
+      "sources": [
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/SavageImpartialGoblinBibleThump-Skft9l-0uwkmOdov",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Exact public Twitch clip link returned HTTP 200; playback not tested."
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Public ClipRadar Jersey Jerry listing: exact clip slug, title, date, displayed duration and thumbnail; not persisted from API output."
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ffc11184-de29-4818-be02-6f9e880b155c/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Matched public thumbnail returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Jerry excited for today",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/SavageImpartialGoblinBibleThump-Skft9l-0uwkmOdov",
+      "publishedOn": "2026-12-29",
+      "playerIds": [],
+      "durationSeconds": 60,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ffc11184-de29-4818-be02-6f9e880b155c/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2027-01-02T05:10:27Z"
+      },
+      "note": "Video library: highlights. Channel: Jersey Jerry."
+    },
+    {
+      "id": "twitch-boringsmellyapepraiseit-vug7xvgvmursm2bu",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:10:27Z",
+      "sources": [
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/BoringSmellyApePraiseIt-VUG7XvgvmURSM2Bu",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Exact public Twitch clip link returned HTTP 200; playback not tested."
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Public ClipRadar Jersey Jerry listing: exact clip slug, title, date, displayed duration and thumbnail; not persisted from API output."
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a1d3d291-0523-45bd-b6f3-9d5b3d852118/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Matched public thumbnail returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "complete DOMINATION today",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/BoringSmellyApePraiseIt-VUG7XvgvmURSM2Bu",
+      "publishedOn": "2026-12-29",
+      "playerIds": [],
+      "durationSeconds": 39,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a1d3d291-0523-45bd-b6f3-9d5b3d852118/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2027-01-02T05:10:27Z"
+      },
+      "note": "Video library: highlights. Channel: Jersey Jerry."
+    },
+    {
+      "id": "twitch-carelessoptimisticcurrykappaross-jcpax8fiv-w0hgcj",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:10:27Z",
+      "sources": [
+        {
+          "url": "https://www.twitch.tv/jerseyjerry/clip/CarelessOptimisticCurryKappaRoss-Jcpax8fIv-w0HGcJ",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Exact public Twitch clip link returned HTTP 200; playback not tested."
+        },
+        {
+          "url": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Public ClipRadar Jersey Jerry listing: exact clip slug, title, date, displayed duration and thumbnail; not persisted from API output."
+        },
+        {
+          "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ed878107-53b9-4b3e-b837-d980ec5d5043/landscape/thumb/thumb-0000000000-480x272.jpg",
+          "checkedAt": "2027-01-02T05:10:27Z",
+          "label": "Matched public thumbnail returned HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Cap must've cold plunged this morning",
+      "platform": "twitch",
+      "url": "https://www.twitch.tv/jerseyjerry/clip/CarelessOptimisticCurryKappaRoss-Jcpax8fIv-w0HGcJ",
+      "publishedOn": "2026-12-28",
+      "playerIds": [
+        "capsidal"
+      ],
+      "durationSeconds": 44,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ed878107-53b9-4b3e-b837-d980ec5d5043/landscape/thumb/thumb-0000000000-480x272.jpg",
+        "sourceUrl": "https://clipradar.tv/jerseyjerry/week?sort=newest",
+        "verifiedAt": "2027-01-02T05:10:27Z"
+      },
+      "note": "Video library: highlights. Channel: Jersey Jerry."
+    },
+    {
+      "id": "youtube-xelhg0vh9ow",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=XelhG0vh9Ow",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Official YouTube API candidate, exact video title and channel independently verified by public oEmbed HTTP 200; duration and publication time from collection."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/XelhG0vh9Ow/hqdefault.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Exact oEmbed thumbnail; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "The Story of Scump: The King of Call of Duty",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=XelhG0vh9Ow",
+      "publishedOn": "2027-01-01",
+      "durationSeconds": 1780,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/XelhG0vh9Ow/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=XelhG0vh9Ow",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      },
+      "playerIds": [],
+      "note": "Video library: commentary. Scope: cdl. Channel: Breaking Point."
+    },
+    {
+      "id": "youtube-amsa0uu0cem",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=aMSa0UU0CeM",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Official YouTube API candidate, exact video title and channel independently verified by public oEmbed HTTP 200; duration and publication time from collection."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/aMSa0UU0CeM/hqdefault.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Exact oEmbed thumbnail; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "BUSH WIN ELITE SEASON 4",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=aMSa0UU0CeM",
+      "publishedOn": "2027-01-01",
+      "durationSeconds": 34,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/aMSa0UU0CeM/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=aMSa0UU0CeM",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      },
+      "aspectRatio": "9:16",
+      "playerIds": [],
+      "note": "Historical Bush Elite Season 4 win over Cabal, shared by DeepN The Bush."
+    },
+    {
+      "id": "youtube-351ufbxrzu8",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=351UFBxRZu8",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Official YouTube API candidate, exact video title and channel independently verified by public oEmbed HTTP 200; duration and publication time from collection."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/351UFBxRZu8/hqdefault.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Exact oEmbed thumbnail; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "The Bush Is Getting Stronger",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=351UFBxRZu8",
+      "publishedOn": "2027-01-01",
+      "durationSeconds": 142,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/351UFBxRZu8/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=351UFBxRZu8",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      },
+      "playerIds": [],
+      "note": "Video library: highlights. Channel: It's Bush AI."
+    },
+    {
       "id": "youtube-z0jitl9ulyw",
       "status": "confirmed",
       "verifiedAt": "2027-01-01T04:15:26Z",

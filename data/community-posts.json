@@ -2,6 +2,168 @@
   "schemaVersion": 1,
   "records": [
     {
+      "id": "youtube-d1enqxqr64u",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=D1eNqxqr64U",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Official YouTube API candidate, exact video title and channel independently verified by public oEmbed HTTP 200; duration and publication time from collection."
+        },
+        {
+          "url": "https://i.ytimg.com/vi/D1eNqxqr64U/hqdefault.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Exact oEmbed thumbnail; HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Telluride Bush 2026 Year in Review: Top 7 Moments",
+      "platform": "youtube",
+      "url": "https://www.youtube.com/watch?v=D1eNqxqr64U",
+      "publishedOn": "2027-01-01",
+      "durationSeconds": 606,
+      "snapshots": [],
+      "thumbnail": {
+        "url": "https://i.ytimg.com/vi/D1eNqxqr64U/hqdefault.jpg",
+        "sourceUrl": "https://www.youtube.com/watch?v=D1eNqxqr64U",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      },
+      "author": "DeepN The Bush",
+      "summary": "DeepN counts down seven memorable Bush moments from 2026, names Prolute his MVP and looks ahead to the new year."
+    },
+    {
+      "id": "x-2139198179807547745",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2139198179807547745",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Public X post by @DeepN_TheBush. Published 2027-01-01 10:12 PM ET. Exact author and text confirmed via official X oEmbed."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha_1aKYXQAA2OlV.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Media URL recorded in Max handoff, independently checked HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "DeepN reports a 9-0 New Year’s Eve scrim sweep",
+      "platform": "x",
+      "url": "https://x.com/DeepN_TheBush/status/2139198179807547745",
+      "author": "DeepN_TheBush",
+      "publishedOn": "2027-01-01",
+      "summary": "DeepN reported a 9-0 practice sweep against FeLonY, peel, PaulEhx and andi, crediting Jersey Jerry. This is creator-reported scrim coverage, not an official tournament result.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/DeepN_TheBush/status/2139198179807547745",
+          "observedAt": "2027-01-02T04:59:38Z",
+          "views": 6,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha_1aKYXQAA2OlV.jpg",
+        "sourceUrl": "https://x.com/DeepN_TheBush/status/2139198179807547745",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      }
+    },
+    {
+      "id": "x-2139136200787050629",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/DeepN_TheBush/status/2139136200787050629",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Public X post by @DeepN_TheBush. Published 2027-01-01 6:06 PM ET. Quotes official post x-2138758023434899684. Exact author and text confirmed via official X oEmbed."
+        }
+      ],
+      "title": "Telluride Bush closed out 2026 in the lab",
+      "platform": "x",
+      "url": "https://x.com/DeepN_TheBush/status/2139136200787050629",
+      "author": "DeepN_TheBush",
+      "publishedOn": "2027-01-01",
+      "summary": "DeepN The Bush quoted the official \"SET 2 VS @OMiTBrooklyn\" post and described NYE scrims.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/DeepN_TheBush/status/2139136200787050629",
+          "observedAt": "2027-01-02T04:59:38Z",
+          "views": 10,
+          "likes": 0,
+          "reposts": 0,
+          "replies": 0
+        }
+      ]
+    },
+    {
+      "id": "x-2139055668854485337",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/Jerrythekid21/status/2139055668854485337",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Public X post by @Jerrythekid21. Published 2027-01-01 12:46 PM ET. Exact author and text confirmed via official X oEmbed."
+        },
+        {
+          "url": "https://pbs.twimg.com/media/Ha9zyw2XgAMZjWH.jpg",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Media URL recorded in Max handoff, independently checked HTTP 200 image/jpeg."
+        }
+      ],
+      "title": "Just went live on twitch. Possible Tourney",
+      "platform": "x",
+      "url": "https://x.com/Jerrythekid21/status/2139055668854485337",
+      "author": "Jerrythekid21",
+      "publishedOn": "2027-01-01",
+      "summary": "Jersey Jerry announced his Twitch stream and mentioned a possible tournament. No tournament or participation was confirmed.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/Jerrythekid21/status/2139055668854485337",
+          "observedAt": "2027-01-02T04:59:38Z",
+          "views": 26442,
+          "likes": 38,
+          "reposts": 1,
+          "replies": 2
+        }
+      ],
+      "thumbnail": {
+        "url": "https://pbs.twimg.com/media/Ha9zyw2XgAMZjWH.jpg",
+        "sourceUrl": "https://x.com/Jerrythekid21/status/2139055668854485337",
+        "verifiedAt": "2027-01-02T05:08:33Z"
+      }
+    },
+    {
+      "id": "x-2138863101206204912",
+      "status": "confirmed",
+      "verifiedAt": "2027-01-02T05:08:33Z",
+      "sources": [
+        {
+          "url": "https://x.com/SweggyCOD/status/2138863101206204912",
+          "checkedAt": "2027-01-02T05:08:33Z",
+          "label": "Public X post by @SweggyCOD. Published 2027-01-01 12:01 AM ET. Exact author and text confirmed via official X oEmbed."
+        }
+      ],
+      "title": "Happy New Years Everyone",
+      "platform": "x",
+      "url": "https://x.com/SweggyCOD/status/2138863101206204912",
+      "author": "SweggyCOD",
+      "publishedOn": "2027-01-01",
+      "summary": "Bush coach Sweggy posted a New Year message shouting out @tBushGaming. @tBushGaming reposted it.",
+      "snapshots": [
+        {
+          "sourceUrl": "https://x.com/SweggyCOD/status/2138863101206204912",
+          "observedAt": "2027-01-02T04:59:38Z",
+          "views": 4714,
+          "likes": 81,
+          "reposts": 2,
+          "replies": 4
+        }
+      ]
+    },
+    {
       "id": "youtube-pyfj-wagtj0",
       "status": "confirmed",
       "verifiedAt": "2027-01-01T04:15:30Z",
